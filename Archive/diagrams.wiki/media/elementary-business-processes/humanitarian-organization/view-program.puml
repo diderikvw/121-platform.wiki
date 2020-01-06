@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) View program
-
-: Humanitarian organization : -> (View program)
-
-@enduml

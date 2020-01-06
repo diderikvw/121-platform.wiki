@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Remove person affected from included list
-
-: Administrator : -> (Remove person affected from included list)
-
-@enduml

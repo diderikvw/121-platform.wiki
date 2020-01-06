@@ -1,1 +1,0 @@
-Elementary business processes for privacy officer

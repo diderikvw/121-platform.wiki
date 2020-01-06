@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Add Aid worker
-
-: Humanitarian organization : -> (Add aid worker)
-
-@enduml

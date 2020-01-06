@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Assign Aid worker to program
-
-: Humanitarian organization : -> (Assign Aid worker to program)
-
-@enduml

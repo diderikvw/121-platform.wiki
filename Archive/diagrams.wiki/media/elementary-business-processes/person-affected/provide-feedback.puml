@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Provide feedback
-
-: Person affected : -> (Provide feedback)
-
-@enduml

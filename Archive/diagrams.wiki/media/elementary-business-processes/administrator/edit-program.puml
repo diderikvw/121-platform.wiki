@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Edit program
-
-: Administrator : -> (Edit program)
-
-@enduml

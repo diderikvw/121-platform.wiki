@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Register for identity and program
-
-: Person affected : -> (Register for identity and program)
-
-@enduml

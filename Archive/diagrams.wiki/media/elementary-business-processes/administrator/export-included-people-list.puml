@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Export included people list
-
-: Administrator : -> (Export included people list)
-
-@enduml

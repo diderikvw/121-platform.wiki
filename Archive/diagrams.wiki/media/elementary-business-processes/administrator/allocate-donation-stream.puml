@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Allocate donation stream to program
-
-: Administrator : -> (Allocate donation stream to program)
-
-@enduml

@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Receive cash
-
-: Person affected : -> (Receive cash)
-
-@enduml

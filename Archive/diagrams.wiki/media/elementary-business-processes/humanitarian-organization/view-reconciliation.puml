@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) View reconciliation
-
-: Humanitarian organization : -> (View reconciliation)
-
-@enduml

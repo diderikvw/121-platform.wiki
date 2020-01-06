@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Publish program
-
-: Humanitarian organization : -> (Publish program)
-
-@enduml

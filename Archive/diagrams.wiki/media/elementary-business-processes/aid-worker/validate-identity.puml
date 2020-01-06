@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Validate identity
-
-: Aid Worker : -> (Validate identity)
-
-@enduml

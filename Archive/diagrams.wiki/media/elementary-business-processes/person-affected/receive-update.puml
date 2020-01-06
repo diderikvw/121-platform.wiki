@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Receive update
-
-: Person affected : -> (Receive update)
-
-@enduml

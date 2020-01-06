@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Delete account
-
-: Person affected : -> (Delete account)
-
-@enduml

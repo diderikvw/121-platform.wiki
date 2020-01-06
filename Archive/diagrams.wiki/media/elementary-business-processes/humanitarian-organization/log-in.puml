@@ -1,6 +1,0 @@
-@startuml
-
-title (ebp) Log in
-: Humanitarian organization : -> (Log in)
-
-@enduml

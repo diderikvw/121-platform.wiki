@@ -1,7 +1,0 @@
-@startuml
-
-title (ebp) Receive request
-
-: Person affected : -> (Receive request)
-
-@enduml
