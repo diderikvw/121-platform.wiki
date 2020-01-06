@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Create program 
+
+: Administrator : -> (Create program)
+
+@enduml

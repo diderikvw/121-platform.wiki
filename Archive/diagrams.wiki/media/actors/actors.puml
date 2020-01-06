@@ -1,0 +1,19 @@
+@startuml
+
+title Actors
+
+: Person affected :
+
+: Aid worker : 
+
+: Humanitarian organization :
+
+: Financial service provider :
+
+: Disberse platform :
+
+: Privacy officer :
+
+: Administrator :
+
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Receive payment details
+
+: Financial Service Provider : -> (Receive payment details)
+
+@enduml

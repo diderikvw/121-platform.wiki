@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) View funds overview
+
+: Humanitarian organization : -> (View funds overview)
+
+@enduml

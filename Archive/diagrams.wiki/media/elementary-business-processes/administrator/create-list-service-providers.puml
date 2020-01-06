@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Create list protection service providers
+
+: Administrator : -> (Create list protection service providers)
+
+@enduml

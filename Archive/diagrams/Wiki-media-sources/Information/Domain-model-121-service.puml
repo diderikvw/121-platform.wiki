@@ -1,0 +1,20 @@
+@startuml
+
+title Domain model 121 service
+
+class Connection {
+    DId : number
+    Phone number : text
+    Programs enrolled : list
+    Programs included : list
+    Programs excluded : list
+}
+
+class Appointment {
+    DId : number
+    TimeslotId : number
+    Status : text
+}
+
+
+@enduml

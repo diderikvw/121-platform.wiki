@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Send reconciliation data
+
+: Financial Service Provider : -> (Send reconciliation data)
+
+@enduml

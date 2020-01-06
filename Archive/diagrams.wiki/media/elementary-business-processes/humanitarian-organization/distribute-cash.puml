@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Distribute cash
+
+: Humanitarian organization : -> (Distribute cash)
+
+@enduml

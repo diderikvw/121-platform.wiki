@@ -1,0 +1,34 @@
+@startuml
+
+start
+
+:User selects button to
+send payment intructions;
+
+:Platform gets transfer
+value from Program
+(which service call?);
+
+:How does the platform know which
+Financial Service Provider
+(endpoint) to use?;
+
+:How does the platform know if to send
+as batch or not?;
+
+if () then (batch)
+    :Platform calls Financial Service 
+    Provider endpoint and sends
+    all info at once;
+else (individually)
+    :Platform calls Financial Service
+    Provider endpoint per person;
+endif 
+
+:Platform records instruction has been made to pay 
+installment per Person affected
+(which service to call?);
+
+stop
+
+@enduml

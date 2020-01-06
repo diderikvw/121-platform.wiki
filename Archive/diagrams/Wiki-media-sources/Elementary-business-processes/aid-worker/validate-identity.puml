@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Validate identity
+
+: Aid worker : -> (Validate identity)
+
+@enduml

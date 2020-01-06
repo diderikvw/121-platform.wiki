@@ -1,0 +1,86 @@
+@startuml
+
+title 121 - PA-accounts-service - Version 1.0
+
+skinparam stereotypeCBackgroundColor<<representation>> DimGray
+skinparam stereotypeCBackgroundColor<<api>> Red
+skinparam stereotypeCBackgroundColor<<resource>> SpringGreen
+skinparam class {
+BackgroundColor<<api>> Yellow
+BackgroundColor<<representation>> Silver
+BackgroundColor<<resource>> YellowGreen
+}
+
+class "121 - PA-accounts-service" <<api>>
+
+class "api" <<resource>> {
+__ http __
+get()
+}
+
+"121 - PA-accounts-service" --> "api"
+
+class "user" <<resource>> {
+__ http __
+get()
+post(CreateUserDto)
+}
+
+"121 - PA-accounts-service" --> "user"
+
+class "login" <<resource>> {
+__ http __
+post(LoginUserDto)
+}
+
+"user" --> "login"
+
+class "change-password" <<resource>> {
+__ http __
+post(UpdateUserDto)
+}
+
+"user" --> "change-password"
+
+class "data-storage" <<resource>> {
+__ http __
+post(StoreDataDto)
+}
+
+"121 - PA-accounts-service" --> "data-storage"
+
+class "{type}" <<resource>> {
+__ http __
+get(type)
+}
+
+"data-storage" --> "{type}"
+
+package Representations/Messages <<Folder>> {
+class "CreateUserDto" <<representation>> { 
+__properties__
+username
+password
+}
+class "LoginUserDto" <<representation>> { 
+__properties__
+username
+password
+}
+class "UpdateUserDto" <<representation>> { 
+__properties__
+password
+}
+class "StoreDataDto" <<representation>> { 
+__properties__
+type
+data
+}
+}
+
+legend left
+created with pikturr (https://github.com/nrekretep/pikturr)
+2019-11-19T11:40:34.214Z
+endlegend
+
+@enduml

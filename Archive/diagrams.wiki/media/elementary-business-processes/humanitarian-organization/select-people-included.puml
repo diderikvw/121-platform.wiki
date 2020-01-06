@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Select people included
+
+: Humanitarian organization : -> (Select people included)
+
+@enduml

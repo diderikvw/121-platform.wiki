@@ -1,0 +1,7 @@
+@startuml
+
+title (ebp) Validate program registration
+
+: Aid Worker : -> (Validate program registration)
+
+@enduml

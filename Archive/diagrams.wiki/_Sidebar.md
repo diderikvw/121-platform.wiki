@@ -1,0 +1,20 @@
+(system) 121 platform
+* [Home](Home)
+* [Additional requirements](Additional-requirements)
+* [Actors](Actors)
+* [Elementary business processes](Elementary-business-processes)   
+  * [For Person affected](Elementary-business-processes-Person-affected)
+  * [For Aid worker](Elementary-business-processes-Aid-worker)
+  * [For Humanitarian organization](Elementary-business-processes-Humanitarian-organization)
+  * [For Financial service provider](Elementary-business-processes-Financial-service-provider)
+  * [For Disberse platform](Elementary-business-processes-Disberse-platform)
+  * [For Privacy officer](Elementary-business-processes-Privacy-officer)
+  * [For Administrator](Elementary-business-processes-Administrator)
+* [Use cases](Use-cases)
+* [Structural platform overview](Structural-platform-overview)
+* [Services](Services)
+* [Information](Information)
+
+HOWTO:
+* [Add diagrams with PlantUML](HOWTO-add-diagrams-with-PlantUML)
+* [HOWTO update specifications in this wiki](HOWTO-update-specifications-in-this-wiki)

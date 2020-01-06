@@ -1,0 +1,23 @@
+@startuml
+title View funds overview
+
+start
+
+: User clicks button "View funds overview" ;
+: Platform calls Funding service to get amounts ;
+
+fork 
+: 1. Platform shows amount of total 
+ funds raised so far, with timestamp ;
+ fork again 
+: 2. Platform shows how much already
+transferred to account at FSP, 
+with timestamp ;
+fork again 
+: 3. Platform shows how much is 
+left of 1 and 2, with timestamp ;
+end fork 
+
+stop
+
+@enduml 
