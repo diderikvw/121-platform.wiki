@@ -1,1 +1,1 @@
-Welcome to the 121-platform wiki!
+This Wiki contains the software architecture documentation and specifications of the 121 Platform.
