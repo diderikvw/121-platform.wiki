@@ -4,7 +4,7 @@ This Wiki contains the software architecture documentation of the 121 Platform.
 
 For creating the software architecture documentation the tool Sparx Enterprise Architect is used. This is a comprehensive proprietary (non-open source) tool to create documentation based on (amongst others) UML and is regarded as 'best of breed' in the sector. Open source alternatives have been evaluated, but at the moment none have been proven fit-for-purpose as an integrated high-productivity tool.
 
-The documentation that Enterprise Architect creates is contained in a single file in proprietary format. To edit this documentation a license needs to be purchased. However, Sparx provides a free (as in gratis) to use tool for viewing the file: (EA Lite)[https://www.sparxsystems.eu/enterprise-architect/ea-lite-edition/]. You can install EA Lite to be able to view.
+The documentation that Enterprise Architect creates is contained in a single file in proprietary format. To edit this documentation a license needs to be purchased. However, Sparx provides a free (as in gratis) to use tool for viewing the file: [EA Lite](https://www.sparxsystems.eu/enterprise-architect/ea-lite-edition/). You can install EA Lite to be able to view.
 
 The Enterprise Architect documentation file is called 121 platform.eapx and is contained in this repository. You can access (and update) the file by cloning this wiki repository locally or download the file with (this link)[/121 platform.eapx].
 
