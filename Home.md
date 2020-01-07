@@ -9,4 +9,4 @@ The documentation that Enterprise Architect creates is contained in a single fil
 The Enterprise Architect documentation file is called 121 platform.eapx and is contained in this repository. You can access (and update) the file by cloning this wiki repository locally or download the file with 
 [this link](files/121-platform.eapx).
 
-Alternatively, you can read the documentation in Microsoft Word. The Enterprise Architect plug-in eaDocX is used to generate an updated version of this document with the push of a button. eaDocX is also a proprietary (non-open source) tool and a license is needed to use this plug-in in Enterprise Architect.
+Alternatively, you can [read the documentation in Microsoft Word](files/121-platform-specifications.docx). The Enterprise Architect plug-in eaDocX is used to generate an updated version of this document with the push of a button. eaDocX is also a proprietary (non-open source) tool and a license is needed to use this plug-in in Enterprise Architect. You can update the Word file by cloning this wiki repository locally and pushing the changes.
