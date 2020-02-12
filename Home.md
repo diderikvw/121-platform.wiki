@@ -4,7 +4,7 @@ This Wiki contains the software architecture documentation of the 121 Platform.
 
 Quick access:
 - Download [121-platform.eapx](files/121-platform.eapx)
-- Download [121-platform-sad.docx](files/121-platform-sad.docx)
+- Download [121-platform-arch-doc.docx](files/121-platform-arch-doc.docx)
 
 For creating the software architecture documentation the tool [Sparx Enterprise Architect](https://www.sparxsystems.eu/) is used. This is a comprehensive proprietary (non-open source) tool to create documentation based on (amongst others) UML and is regarded as 'best of breed' in the sector. Open source alternatives have been evaluated, but at the moment none have been proven fit-for-purpose as an integrated high-productivity tool.
 
