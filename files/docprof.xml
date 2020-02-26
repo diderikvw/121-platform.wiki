@@ -1,0 +1,200 @@
+<EADocumentProfile fileUpdate="2020-02-26T11:37:30.1139749+01:00">
+  <!--eaDocX Profile is (c) eaDocX Ltd, 2017-->
+  <source name="(source)" Model_GUID="{28910743-DE0D-43ad-9A83-5E1CCDA2BAF6}" />
+  <version versionGUID="" documentGUID="" />
+  <bookmarkDefinitions>
+    <bookmarkDefinition bookmark="Requirements" elementName="Requirements" GUID="{9DCF2732-957B-4243-8DEF-9272E2AC97F1}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="SUC" elementName="Smart use cases" GUID="{42E455A5-AE10-4192-A5B0-2B0098701217}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="Structure" elementName="Structural overview" GUID="{521791F7-C89E-4e87-9FB8-D20C35C4B526}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="PA_app" elementName="Person affected app" GUID="{C8816CB1-7340-411a-99EF-231CBBB6E83F}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="AW_app" elementName="Aid worker app" GUID="{0F3177C7-8741-4658-92E9-A44433027A17}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="HO_portal" elementName="Humanitarian organization portal" GUID="{5B53C154-8061-4b51-A4D5-D4DCBCDD91E7}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="121service" elementName="121 service" GUID="{F386D30D-3BED-4794-B06A-B2AF8B84DB20}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="PA_acc_serv" elementName="Person affected accounts service" GUID="{C05F67C2-33C6-4457-942C-1B8935109008}" elementType="package" headingLevel="1" />
+    <bookmarkDefinition bookmark="HC" elementName="Health check" GUID="{E5652D28-7C06-444d-83D7-9AE9392022CA}" elementType="package" headingLevel="1" />
+  </bookmarkDefinitions>
+  <exclusions />
+  <formatOptions>
+    <formatOption elementType="Actor" stereotype="role" attributeName="Name" title="Actor" columnWidth="100" format="table" />
+    <formatOption elementType="Actor" stereotype="Aid worker app" attributeName="Name" title="Actor" columnWidth="100" format="table" />
+    <formatOption elementType="Actor" attributeName="Name" title="Actor" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" stereotype="121 service" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" stereotype="humanitarian organization portal" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" stereotype="person affected accounts service" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" stereotype="person affected app" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="Actor" stereotype="humanitarian organization portal" attributeName="Name" title="Actor" columnWidth="100" format="table" />
+    <formatOption elementType="Actor" stereotype="person affected app" attributeName="Name" title="Actor" columnWidth="100" format="table" />
+    <formatOption elementType="Component" stereotype="510" attributeName="Name" title="Component" columnWidth="100" format="table" />
+    <formatOption elementType="Component" stereotype="tykn" attributeName="Name" title="Component" columnWidth="100" format="table" />
+    <formatOption elementType="UseCase" stereotype="aid worker app" attributeName="Name" title="UseCase" columnWidth="100" format="table" />
+    <formatOption elementType="StateNode" attributeName="Name" title="StateNode" columnWidth="100" format="table" />
+    <formatOption elementType="Activity" attributeName="Name" title="Activity" columnWidth="100" format="table" />
+    <formatOption elementType="Class" attributeName="Name" position="sectionTitle" format="inline" />
+    <formatOption elementType="Attribute" attributeName="Name" title="Attribute" columnWidth="200" format="table" />
+    <formatOption elementType="State" attributeName="Name" title="State" columnWidth="100" format="table" />
+    <formatOption elementType="Decision" attributeName="Name" title="Decision" columnWidth="100" format="table" />
+    <formatOption elementType="Activity" stereotype="use case" attributeName="Name" title="Activity" columnWidth="100" format="table" />
+    <formatOption elementType="Class" stereotype="api" attributeName="Name" title="Class" columnWidth="100" format="table" />
+    <formatOption elementType="Method" attributeName="Name" title="Method" columnWidth="200" format="table" />
+    <formatOption elementType="DataType" attributeName="Name" position="sectionTitle" format="inline" />
+    <formatOption elementType="Requirement" attributeName="Stereotype" title="Type" columnWidth="100" format="table" />
+    <formatOption elementType="Requirement" attributeName="Name" title="Requirement" columnWidth="250" format="table" />
+    <formatOption elementType="Requirement" attributeName="Description" title="Description" columnWidth="250" format="table" />
+    <formatOption elementType="Package" attributeName="Name" position="sectionTitle" format="inline" />
+    <formatOption elementType="Package" attributeName="Diagrams" title="Diagrams" format="inline" />
+  </formatOptions>
+  <formatSettings />
+  <reports />
+  <matrixReports />
+  <xlReports />
+  <settings>
+    <GeneralSettings>
+      <compactDocument>False</compactDocument>
+      <hideSectionMarks>False</hideSectionMarks>
+      <useEAAttributeColors>False</useEAAttributeColors>
+      <A>50</A>
+      <B>100</B>
+      <C>150</C>
+      <D>200</D>
+      <E>300</E>
+      <F>400</F>
+      <usingIndentedInlineBullets>False</usingIndentedInlineBullets>
+      <enableDM>False</enableDM>
+    </GeneralSettings>
+    <ChangeMarkSettings>
+      <changeMarkEnabled>False</changeMarkEnabled>
+      <changeMarkColor>Yellow</changeMarkColor>
+      <changeMarkDate>25-2-2020</changeMarkDate>
+    </ChangeMarkSettings>
+    <TableSettings>
+      <tableHeadStyle>Normal</tableHeadStyle>
+      <tableBodyStyle>Normal</tableBodyStyle>
+      <tableBulletStyle>Normal</tableBulletStyle>
+      <tableNumberedBulletStyle>Normal</tableNumberedBulletStyle>
+      <tableCellPadding>3</tableCellPadding>
+      <tableVJustify>middle</tableVJustify>
+      <tableHeadingRowColour>#EEEEEE</tableHeadingRowColour>
+      <tableBodyColor>White</tableBodyColor>
+      <vInlineHeadingStyle>
+      </vInlineHeadingStyle>
+      <vInlineBodyStyle>
+      </vInlineBodyStyle>
+      <vInlineWordCellPadding>3</vInlineWordCellPadding>
+      <hInlineHeadingStyle>
+      </hInlineHeadingStyle>
+      <hInlineBodyStyle>
+      </hInlineBodyStyle>
+      <hInlineWordCellPadding>3</hInlineWordCellPadding>
+      <printTableNumber>False</printTableNumber>
+      <use2Partnumber>False</use2Partnumber>
+      <headingLevel>1</headingLevel>
+      <delimiter>.</delimiter>
+      <useAutoNaming>False</useAutoNaming>
+      <useAliasForTableAutoNaming>False</useAliasForTableAutoNaming>
+      <resizeAllToPage>False</resizeAllToPage>
+    </TableSettings>
+    <InlineSettings>
+      <normal>
+      </normal>
+      <bullet>
+      </bullet>
+      <numbered>
+      </numbered>
+    </InlineSettings>
+    <MatrixSettings>
+      <matrixHeadingColor>#EEEEEE</matrixHeadingColor>
+      <matrixBodyColor>White</matrixBodyColor>
+      <matrixTargetStyle>
+      </matrixTargetStyle>
+      <matrixSourceStyle>
+      </matrixSourceStyle>
+      <matrixTitleStyle>
+      </matrixTitleStyle>
+      <matrixCellStyle>
+      </matrixCellStyle>
+    </MatrixSettings>
+    <DiagramSettings>
+      <diagramPrintNotes>True</diagramPrintNotes>
+      <diagramTitleStyle>
+      </diagramTitleStyle>
+      <diagramPictureStyle>
+      </diagramPictureStyle>
+      <diagramTextStyle>
+      </diagramTextStyle>
+      <diagramBulletStyle>
+      </diagramBulletStyle>
+      <diagramNumberedStyle>
+      </diagramNumberedStyle>
+      <addSpaceAfterDiagramText>True</addSpaceAfterDiagramText>
+      <diagramTitleAsHeading>False</diagramTitleAsHeading>
+      <diagramTitleAsHeadingContentsOnly>True</diagramTitleAsHeadingContentsOnly>
+      <autoPrintLandscape>True</autoPrintLandscape>
+      <maxPortaitHeight>0</maxPortaitHeight>
+      <maxLandscapeHeight>0</maxLandscapeHeight>
+      <printFigureNumber>True</printFigureNumber>
+      <use2Partnumber>False</use2Partnumber>
+      <headingLevel>1</headingLevel>
+      <delimiter>.</delimiter>
+    </DiagramSettings>
+    <ElementSettings>
+      <printInheritedAttributes>False</printInheritedAttributes>
+      <printInheritedMethods>False</printInheritedMethods>
+      <addSuperclassToMethods>False</addSuperclassToMethods>
+      <addSuperclassToAttributes>False</addSuperclassToAttributes>
+    </ElementSettings>
+    <FixedSettings />
+    <AuditSettings>
+      <startDate>
+      </startDate>
+      <endDate>
+      </endDate>
+      <printAuditInline>False</printAuditInline>
+    </AuditSettings>
+    <ApplicationSettings>
+      <TVURLString>
+      </TVURLString>
+      <noTaggedValuePresentString>n/a</noTaggedValuePresentString>
+      <noRelationshipPresentString>(none)</noRelationshipPresentString>
+      <noAttributePresentString>(none)</noAttributePresentString>
+      <titleDelimitterString> : </titleDelimitterString>
+      <noSubElementPresentString>(none)</noSubElementPresentString>
+      <noHyperlinkTextPresentString>
+      </noHyperlinkTextPresentString>
+      <alternateName>Alternate</alternateName>
+      <exceptionName>Exception</exceptionName>
+      <traceEnabled>False</traceEnabled>
+      <traceLevel>All</traceLevel>
+      <strictRepositoryCheck>False</strictRepositoryCheck>
+      <defaultWordStyle>
+      </defaultWordStyle>
+      <approverRoleName>Approver</approverRoleName>
+      <ownerRoleName>Owner</ownerRoleName>
+      <authorRoleName>Author</authorRoleName>
+      <reviewerRoleName>Reviewer</reviewerRoleName>
+      <workingDocumentFolder>
+      </workingDocumentFolder>
+      <commentValues>
+      </commentValues>
+      <actionValues>
+      </actionValues>
+      <diagramDefaultText>Figure </diagramDefaultText>
+      <tableDefaultText>Table </tableDefaultText>
+      <approved>Approved</approved>
+      <partApproved>Partialy approved</partApproved>
+      <unApproved>Unapproved</unApproved>
+      <templateLocation>
+      </templateLocation>
+      <scenarioCrossReferenceText>see </scenarioCrossReferenceText>
+      <htmlUseDefaultPath>False</htmlUseDefaultPath>
+      <EnableAutoTabName>False</EnableAutoTabName>
+      <DisplayAttributeTypeRow>False</DisplayAttributeTypeRow>
+      <EnableImportCheckMessage>True</EnableImportCheckMessage>
+      <QDCreateReverseRelationships>False</QDCreateReverseRelationships>
+      <QDCreateTVs>False</QDCreateTVs>
+      <QDAddDocInfo>True</QDAddDocInfo>
+      <QDShowCompleteMessage>True</QDShowCompleteMessage>
+      <QDUseInheritedClassifierFormatting>False</QDUseInheritedClassifierFormatting>
+    </ApplicationSettings>
+  </settings>
+</EADocumentProfile>
