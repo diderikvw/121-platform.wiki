@@ -9,7 +9,7 @@ Transifex (https://www.transifex.com/redcrossnl/121-platform/)
   - Developers write English copy in JSON-file (en.json)
   - This is possibly based on copywriter-input, but moving that into JSON is left out of this process.
   - Developers also add necessary HTML-tags (new-lines or bullet-lists). This is done manually; or if tools/processes are used, that is not documented here.
-- An English audio-recording is made per JSON-entry. It is stored as .mp3 with the name exactly matching the JSON-entry (e.g. ‘account.change-password.mp3’)
+  - An English audio-recording is made per JSON-entry. It is stored as .mp3 with the name exactly matching the JSON-entry (e.g. ‘account.change-password.mp3’)
 2. Get English written text translated in Transifex
 - Upload en.json in Transifex (manually: this could be automated, but updating it manually sometimes matches better with the translate-in-batches-cycle referred to under ‘Triggers’ later)
 - Inform translators of new content
