@@ -21,9 +21,9 @@ Date: 6 May 2020
    - Developer does quick review in Transifex, especially relating to special things like HTML-characters/variables. Developer fixes this themselves.
    - If deemed necessary, developer gives feedback to translator/reviewer for next iteration
 4. Incorporate translated text into 121-platform code
-  - Export translations from Transifex and save as e.g. `ny_MW.json` (for Nyanja/Chichewa language in Malawi) or `om_ET.json` (for Oromo language in Ethiopia) in local code.
-  - Developers run PA-App locally and checks flow.
-  - Commit+push to GitHub (and thus to test-environment)
+   - Export translations from Transifex and save as e.g. `ny_MW.json` (for Nyanja/Chichewa language in Malawi) or `om_ET.json` (for Oromo language in Ethiopia) in local code.
+   - Developers run PA-App locally and checks flow.
+   - Commit+push to GitHub (and thus to test-environment)
 5. Local language User test
    - Test with local language Tester (new person if possible, otherwise reviewer again)
    - Go through whole PA-App flow
