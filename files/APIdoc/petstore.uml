@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:openapi_profile="http://edu.uoc.som/openapi/profile/2.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <uml:Model xmi:id="_yYLQELbpEeqGQbIpnESbCw">
+    <packagedElement xmi:type="uml:Package" xmi:id="_zIaaMrbpEeqGQbIpnESbCw" name="petstore">
+      <packagedElement xmi:type="uml:Class" xmi:id="_zJ7dI7bpEeqGQbIpnESbCw" name="ApiResponse">
+        <ownedAttribute xmi:id="_zJ_HgLbpEeqGQbIpnESbCw" name="code" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zJ_HgbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKCK0LbpEeqGQbIpnESbCw" name="type" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKCK0bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKDY8LbpEeqGQbIpnESbCw" name="message" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKDY8bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKEnELbpEeqGQbIpnESbCw" name="Category">
+        <ownedAttribute xmi:id="_zKGcQLbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKGcQbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKHqYLbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKHqYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKI4gLbpEeqGQbIpnESbCw" name="Pet">
+        <ownedAttribute xmi:id="_zKJfkbbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKJfkrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKKtsbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKKtsrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKNJ8LbpEeqGQbIpnESbCw" name="photoUrls" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKNJ8bbpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zKNJ8rbpEeqGQbIpnESbCw" value="*"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKRbYLbpEeqGQbIpnESbCw" name="status" type="_zKQNQLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKRbYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zK2DILbpEeqGQbIpnESbCw" name="uploadFile">
+          <ownedParameter xmi:id="_zK34U7bpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK34VLbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK5GcLbpEeqGQbIpnESbCw" name="additionalMetadata" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK5GcbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK67oLbpEeqGQbIpnESbCw" name="file" type="_zK5tgbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK67obbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK7isbbpEeqGQbIpnESbCw" type="_zJ7dI7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zK8JwbbpEeqGQbIpnESbCw" name="updatePet">
+          <ownedParameter xmi:id="_zK9X4rbpEeqGQbIpnESbCw" name="body" type="_zKI4gLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zK9-8LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zK-mAbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zK_NEbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zK_0IbbpEeqGQbIpnESbCw" name="addPet">
+          <ownedParameter xmi:id="_zLBpU7bpEeqGQbIpnESbCw" name="body" type="_zKI4gLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLCQYbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLC3cbbpEeqGQbIpnESbCw" name="findPetsByStatus">
+          <ownedParameter xmi:id="_zLFTsrbpEeqGQbIpnESbCw" name="status" type="_zKQNQLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLFTs7bpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLFTtLbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLF6wbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLF6wrbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLF6w7bpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLHI4LbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLHv8LbpEeqGQbIpnESbCw" name="findPetsByTags">
+          <ownedParameter xmi:id="_zLI-E7bpEeqGQbIpnESbCw" name="tags" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLI-FLbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLI-FbbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLKMMbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLKMMrbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLKMM7bpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLKzQbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLMBYLbpEeqGQbIpnESbCw" name="getPetById">
+          <ownedParameter xmi:id="_zLNPg7bpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLNPhLbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLN2kbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLOdobbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLPrwLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLQS0LbpEeqGQbIpnESbCw" name="updatePetWithForm">
+          <ownedParameter xmi:id="_zLSvErbpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLSvE7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLTWIbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLTWIrbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLUkQLbpEeqGQbIpnESbCw" name="status" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLUkQbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLVLUbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLWZcLbpEeqGQbIpnESbCw" name="deletePet">
+          <ownedParameter xmi:id="_zLXnkrbpEeqGQbIpnESbCw" name="api_key" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLXnk7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLYOobbpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLYOorbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLY1sbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLZcwbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKSpgbbpEeqGQbIpnESbCw" name="Tag">
+        <ownedAttribute xmi:id="_zKT3oLbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKT3obbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKUesbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKUesrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKVs0LbpEeqGQbIpnESbCw" name="Order">
+        <ownedAttribute xmi:id="_zKWT4bbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKWT4rbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKYJEbbpEeqGQbIpnESbCw" name="quantity" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKYJErbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKZ-QbbpEeqGQbIpnESbCw" name="shipDate" type="_zKZXMLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKZ-QrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKbzcbbpEeqGQbIpnESbCw" name="status" type="_zKbMYLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKbzcrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKdoobbpEeqGQbIpnESbCw" name="complete" type="_zKdBkLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKdoorbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zLaD0bbpEeqGQbIpnESbCw" name="placeOrder">
+          <ownedParameter xmi:id="_zLbR8LbpEeqGQbIpnESbCw" name="body" type="_zKVs0LbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLb5AbbpEeqGQbIpnESbCw" type="_zKVs0LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLcgEbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLdHIbbpEeqGQbIpnESbCw" name="getOrderById">
+          <ownedRule xmi:id="_zLe8ULbpEeqGQbIpnESbCw" name="getOrderById-orderId-maximumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLe8UbbpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId &lt;= 10.0</body>
+            </specification>
+          </ownedRule>
+          <ownedRule xmi:id="_zLe8UrbpEeqGQbIpnESbCw" name="getOrderById-orderId-minimumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLe8U7bpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId >= 1.0</body>
+            </specification>
+          </ownedRule>
+          <ownedParameter xmi:id="_zLe8VLbpEeqGQbIpnESbCw" name="orderId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLe8VbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLgKcbbpEeqGQbIpnESbCw" type="_zKVs0LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLgxgbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLh_oLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLimsLbpEeqGQbIpnESbCw" name="deleteOrder">
+          <ownedRule xmi:id="_zLjNwLbpEeqGQbIpnESbCw" name="deleteOrder-orderId-minimumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLjNwbbpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId >= 1.0</body>
+            </specification>
+          </ownedRule>
+          <ownedParameter xmi:id="_zLjNwrbpEeqGQbIpnESbCw" name="orderId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLjNw7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLj00bbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLlC8LbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKe2wLbpEeqGQbIpnESbCw" name="User">
+        <ownedAttribute xmi:id="_zKfd0bbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKfd0rbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKgr8LbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKgr8bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKh6ELbpEeqGQbIpnESbCw" name="firstName" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKh6EbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKihIbbpEeqGQbIpnESbCw" name="lastName" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKihIrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKjvQLbpEeqGQbIpnESbCw" name="email" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKjvQbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKuuYLbpEeqGQbIpnESbCw" name="password" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKuuYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKwjkLbpEeqGQbIpnESbCw" name="phone" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKwjkbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKxxsLbpEeqGQbIpnESbCw" name="userStatus" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKxxsbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zLnfMbbpEeqGQbIpnESbCw" name="createUsersWithArrayInput">
+          <ownedParameter xmi:id="_zLotULbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLotUbbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLotUrbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLpUYbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLqigbbpEeqGQbIpnESbCw" name="createUsersWithListInput">
+          <ownedParameter xmi:id="_zLrJkLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLrJkbbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLrJkrbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLrwobbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLsXsbbpEeqGQbIpnESbCw" name="getUserByName">
+          <ownedParameter xmi:id="_zLs-wbbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLs-wrbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLtl0bbpEeqGQbIpnESbCw" type="_zKe2wLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLuM4bbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLuz8bbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLvbAbbpEeqGQbIpnESbCw" name="updateUser">
+          <ownedParameter xmi:id="_zLwCEbbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLwCErbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLxQMLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLyeULbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLzscLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL0TgbbpEeqGQbIpnESbCw" name="deleteUser">
+          <ownedParameter xmi:id="_zL1hobbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL1horbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL2vwLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zL3W0bbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL394bbpEeqGQbIpnESbCw" name="loginUser">
+          <ownedParameter xmi:id="_zL5MALbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL5MAbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL5zEbbpEeqGQbIpnESbCw" name="password" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL5zErbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL6aIbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zL7BM7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL7oQbbpEeqGQbIpnESbCw" name="logoutUser">
+          <ownedParameter xmi:id="_zL82YbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL-EgbbpEeqGQbIpnESbCw" name="createUser">
+          <ownedParameter xmi:id="_zL_SoLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zL_5sbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zKy_0LbpEeqGQbIpnESbCw" name="Pet_category" memberEnd="_zKy_0bbpEeqGQbIpnESbCw _zKy_0rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zKy_0rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zKy_0bbpEeqGQbIpnESbCw" name="Pet" type="_zKI4gLbpEeqGQbIpnESbCw" association="_zKy_0LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zKy_0rbpEeqGQbIpnESbCw" name="category" type="_zKEnELbpEeqGQbIpnESbCw" aggregation="composite" association="_zKy_0LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKy_07bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zKy_1LbpEeqGQbIpnESbCw" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zK0N8LbpEeqGQbIpnESbCw" name="Pet_tags" memberEnd="_zK0N8bbpEeqGQbIpnESbCw _zK0N8rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zK0N8rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zK0N8bbpEeqGQbIpnESbCw" name="Pet" type="_zKI4gLbpEeqGQbIpnESbCw" association="_zK0N8LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zK0N8rbpEeqGQbIpnESbCw" name="tags" type="_zKSpgbbpEeqGQbIpnESbCw" aggregation="composite" association="_zK0N8LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK0N87bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zK0N9LbpEeqGQbIpnESbCw" value="*"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zLlqALbpEeqGQbIpnESbCw" name="Inventory">
+        <ownedOperation xmi:id="_zLlqAbbpEeqGQbIpnESbCw" name="getInventory">
+          <ownedParameter xmi:id="_zLm4I7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zMBu4LbpEeqGQbIpnESbCw" name="Order_petId" memberEnd="_zMBu4bbpEeqGQbIpnESbCw _zMBu4rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zMBu4rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zMBu4bbpEeqGQbIpnESbCw" name="Order" type="_zKVs0LbpEeqGQbIpnESbCw" association="_zMBu4LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zMBu4rbpEeqGQbIpnESbCw" name="petId" type="_zKI4gLbpEeqGQbIpnESbCw" aggregation="shared" association="_zMBu4LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zMBu47bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zMBu5LbpEeqGQbIpnESbCw" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_zIaaM7bpEeqGQbIpnESbCw" name="types">
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zJ9SUbbpEeqGQbIpnESbCw" name="Integer"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKAVoLbpEeqGQbIpnESbCw" name="String"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKFOIbbpEeqGQbIpnESbCw" name="Long"/>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_zKQNQLbpEeqGQbIpnESbCw" name="PetStatus">
+        <ownedLiteral xmi:id="_zKQNQbbpEeqGQbIpnESbCw" name="available"/>
+        <ownedLiteral xmi:id="_zKQNQrbpEeqGQbIpnESbCw" name="pending"/>
+        <ownedLiteral xmi:id="_zKQNQ7bpEeqGQbIpnESbCw" name="sold"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKZXMLbpEeqGQbIpnESbCw" name="DateTime"/>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_zKbMYLbpEeqGQbIpnESbCw" name="OrderStatus">
+        <ownedLiteral xmi:id="_zKbMYbbpEeqGQbIpnESbCw" name="placed"/>
+        <ownedLiteral xmi:id="_zKbMYrbpEeqGQbIpnESbCw" name="approved"/>
+        <ownedLiteral xmi:id="_zKbMY7bpEeqGQbIpnESbCw" name="delivered"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKdBkLbpEeqGQbIpnESbCw" name="Boolean"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zK5tgbbpEeqGQbIpnESbCw" name="File"/>
+    </packagedElement>
+    <profileApplication xmi:id="_zIaaMLbpEeqGQbIpnESbCw">
+      <eAnnotations xmi:id="_zIaaMbbpEeqGQbIpnESbCw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://edu.uoc.som/openapi/profile/2.0#/"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://OPENAPI_PROFILES/openapi.profile.uml#_8zK3wHyGEemaV87q0fd26g"/>
+    </profileApplication>
+  </uml:Model>
+  <openapi_profile:API xmi:id="_zJyTMLbpEeqGQbIpnESbCw" host="petstore.swagger.io" basePath="/v2" base_Model="_yYLQELbpEeqGQbIpnESbCw">
+    <schemes>https</schemes>
+    <schemes>http</schemes>
+  </openapi_profile:API>
+  <openapi_profile:APIInfo xmi:id="_zJzhULbpEeqGQbIpnESbCw" title="Swagger Petstore" description="This is a sample server Petstore server.  You can find out more about Swagger at [http://swagger.io](http://swagger.io) or on [irc.freenode.net, #swagger](http://swagger.io/irc/).  For this sample, you can use the api key `special-key` to test the authorization filters." termsOfService="http://swagger.io/terms/" version="1.0.5" base_Model="_yYLQELbpEeqGQbIpnESbCw">
+    <license xmi:id="_zJ1WgLbpEeqGQbIpnESbCw" name="Apache 2.0" url="http://www.apache.org/licenses/LICENSE-2.0.html"/>
+    <contact xmi:id="_zJ0vcLbpEeqGQbIpnESbCw" email="apiteam@swagger.io"/>
+  </openapi_profile:APIInfo>
+  <openapi_profile:ExternalDocs xmi:id="_zJ3LsLbpEeqGQbIpnESbCw" description="Find out more about Swagger" url="http://swagger.io" base_Model="_yYLQELbpEeqGQbIpnESbCw"/>
+  <openapi_profile:SecurityDefinitions xmi:id="_zJ4Z0LbpEeqGQbIpnESbCw" base_Model="_yYLQELbpEeqGQbIpnESbCw">
+    <securitySchemes xmi:id="_zJ4Z0bbpEeqGQbIpnESbCw" name="api_key" type="apiKey" location="header" key="api_key"/>
+    <securitySchemes xmi:id="_zJ5n8LbpEeqGQbIpnESbCw" type="oauth2" flow="implicit" authorizationURL="https://petstore.swagger.io/oauth/authorize" key="petstore_auth">
+      <scopes xmi:id="_zJ5n8bbpEeqGQbIpnESbCw" name="read:pets" description="read your pets"/>
+      <scopes xmi:id="_zJ5n8rbpEeqGQbIpnESbCw" name="write:pets" description="modify pets in your account"/>
+    </securitySchemes>
+  </openapi_profile:SecurityDefinitions>
+  <openapi_profile:Tags xmi:id="_zJ62ELbpEeqGQbIpnESbCw" base_Model="_yYLQELbpEeqGQbIpnESbCw">
+    <tags xmi:id="_zJ7dILbpEeqGQbIpnESbCw" externalDocsURL="http://swagger.io" externalDocsDescription="Find out more" name="pet" description="Everything about your Pets"/>
+    <tags xmi:id="_zJ7dIbbpEeqGQbIpnESbCw" name="store" description="Access to Petstore orders"/>
+    <tags xmi:id="_zJ7dIrbpEeqGQbIpnESbCw" externalDocsURL="http://swagger.io" externalDocsDescription="Find out more about our store" name="user" description="Operations about user"/>
+  </openapi_profile:Tags>
+  <openapi_profile:Schema xmi:id="_zJ9SULbpEeqGQbIpnESbCw" base_Class="_zJ7dI7bpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zJ-gcLbpEeqGQbIpnESbCw" type="integer" format="int32" base_PrimitiveType="_zJ9SUbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zJ_ukLbpEeqGQbIpnESbCw" base_Property="_zJ_HgLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zKA8sLbpEeqGQbIpnESbCw" type="string" base_PrimitiveType="_zKAVoLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKCx4LbpEeqGQbIpnESbCw" base_Property="_zKCK0LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKEAALbpEeqGQbIpnESbCw" base_Property="_zKDY8LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Schema xmi:id="_zKFOILbpEeqGQbIpnESbCw" base_Class="_zKEnELbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zKF1MLbpEeqGQbIpnESbCw" type="integer" format="int64" base_PrimitiveType="_zKFOIbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKHDULbpEeqGQbIpnESbCw" base_Property="_zKGcQLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKIRcLbpEeqGQbIpnESbCw" base_Property="_zKHqYLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Schema xmi:id="_zKJfkLbpEeqGQbIpnESbCw" base_Class="_zKI4gLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKKtsLbpEeqGQbIpnESbCw" base_Property="_zKJfkbbpEeqGQbIpnESbCw" isID="true"/>
+  <openapi_profile:APIProperty xmi:id="_zKLUwLbpEeqGQbIpnESbCw" required="true" base_Property="_zKKtsbbpEeqGQbIpnESbCw" example="&quot;doggie&quot;"/>
+  <openapi_profile:APIProperty xmi:id="_zKOYELbpEeqGQbIpnESbCw" required="true" base_Property="_zKNJ8LbpEeqGQbIpnESbCw">
+    <xml xmi:id="_zKPmMLbpEeqGQbIpnESbCw" wrapped="true"/>
+  </openapi_profile:APIProperty>
+  <openapi_profile:APIDataType xmi:id="_zKQ0ULbpEeqGQbIpnESbCw" type="string" base_Enumeration="_zKQNQLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKSpgLbpEeqGQbIpnESbCw" base_Property="_zKRbYLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Schema xmi:id="_zKTQkLbpEeqGQbIpnESbCw" base_Class="_zKSpgbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKUesLbpEeqGQbIpnESbCw" base_Property="_zKT3oLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKVFwLbpEeqGQbIpnESbCw" base_Property="_zKUesbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Schema xmi:id="_zKWT4LbpEeqGQbIpnESbCw" base_Class="_zKVs0LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKW68LbpEeqGQbIpnESbCw" base_Property="_zKWT4bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKYJELbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKYwILbpEeqGQbIpnESbCw" base_Property="_zKYJEbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zKZ-QLbpEeqGQbIpnESbCw" type="string" format="date-time" base_PrimitiveType="_zKZXMLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKalULbpEeqGQbIpnESbCw" base_Property="_zKZ-QbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zKbzcLbpEeqGQbIpnESbCw" type="string" base_Enumeration="_zKbMYLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKcagLbpEeqGQbIpnESbCw" base_Property="_zKbzcbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIDataType xmi:id="_zKdooLbpEeqGQbIpnESbCw" type="boolean" base_PrimitiveType="_zKdBkLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKePsLbpEeqGQbIpnESbCw" base_Property="_zKdoobbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Schema xmi:id="_zKfd0LbpEeqGQbIpnESbCw" base_Class="_zKe2wLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKgE4LbpEeqGQbIpnESbCw" base_Property="_zKfd0bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKhTALbpEeqGQbIpnESbCw" base_Property="_zKgr8LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKihILbpEeqGQbIpnESbCw" base_Property="_zKh6ELbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKjIMLbpEeqGQbIpnESbCw" base_Property="_zKihIbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKuHULbpEeqGQbIpnESbCw" base_Property="_zKjvQLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKv8gLbpEeqGQbIpnESbCw" base_Property="_zKuuYLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKxKoLbpEeqGQbIpnESbCw" base_Property="_zKwjkLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIProperty xmi:id="_zKyYwLbpEeqGQbIpnESbCw" base_Property="_zKxxsLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Serialization xmi:id="_zKzm4LbpEeqGQbIpnESbCw" includesTarget="true" base_Association="_zKy_0LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:Serialization xmi:id="_zK01ALbpEeqGQbIpnESbCw" includesTarget="true" base_Association="_zK0N8LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zK2qMLbpEeqGQbIpnESbCw" relativePath="/pet/{petId}/uploadImage" method="post" summary="uploads an image" description="" base_Operation="_zK2DILbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <consumes>multipart/form-data</consumes>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zK34ULbpEeqGQbIpnESbCw" base_Operation="_zK2DILbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zK34UbbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zK34UrbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zK4fYLbpEeqGQbIpnESbCw" description="ID of pet to update" location="path" base_Parameter="_zK34U7bpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIParameter xmi:id="_zK5tgLbpEeqGQbIpnESbCw" description="Additional data to pass to server" location="formData" base_Parameter="_zK5GcLbpEeqGQbIpnESbCw" required="false"/>
+  <openapi_profile:APIDataType xmi:id="_zK6UkLbpEeqGQbIpnESbCw" type="file" base_PrimitiveType="_zK5tgbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIParameter xmi:id="_zK7isLbpEeqGQbIpnESbCw" description="file to upload" location="formData" base_Parameter="_zK67oLbpEeqGQbIpnESbCw" required="false"/>
+  <openapi_profile:APIResponse xmi:id="_zK8JwLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zK7isbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zK8w0LbpEeqGQbIpnESbCw" relativePath="/pet" method="put" summary="Update an existing pet" description="" base_Operation="_zK8JwbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <consumes>application/xml</consumes>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zK8w0bbpEeqGQbIpnESbCw" base_Operation="_zK8JwbbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zK9X4LbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zK9X4bbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zK9X47bpEeqGQbIpnESbCw" description="Pet object that needs to be added to the store" location="body" base_Parameter="_zK9X4rbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zK-mALbpEeqGQbIpnESbCw" description="Invalid ID supplied" code="400" base_Parameter="_zK9-8LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zK_NELbpEeqGQbIpnESbCw" description="Pet not found" code="404" base_Parameter="_zK-mAbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zK_0ILbpEeqGQbIpnESbCw" description="Validation exception" code="405" base_Parameter="_zK_NEbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLAbMLbpEeqGQbIpnESbCw" relativePath="/pet" method="post" summary="Add a new pet to the store" description="" base_Operation="_zK_0IbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <consumes>application/xml</consumes>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLBpULbpEeqGQbIpnESbCw" base_Operation="_zK_0IbbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLBpUbbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLBpUrbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLCQYLbpEeqGQbIpnESbCw" description="Pet object that needs to be added to the store" location="body" base_Parameter="_zLBpU7bpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLC3cLbpEeqGQbIpnESbCw" description="Invalid input" code="405" base_Parameter="_zLCQYbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLDegLbpEeqGQbIpnESbCw" relativePath="/pet/findByStatus" method="get" summary="Finds Pets by status" description="Multiple status values can be provided with comma separated strings" base_Operation="_zLC3cbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLEsoLbpEeqGQbIpnESbCw" base_Operation="_zLC3cbbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLFTsLbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLFTsbbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLF6wLbpEeqGQbIpnESbCw" description="Status values that need to be considered for filter" location="query" collectionFormat="multi" base_Parameter="_zLFTsrbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLGh0LbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLF6wbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLHI4bbpEeqGQbIpnESbCw" description="Invalid status value" code="400" base_Parameter="_zLHI4LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLHv8bbpEeqGQbIpnESbCw" relativePath="/pet/findByTags" method="get" summary="Finds Pets by tags" description="Multiple tags can be provided with comma separated strings. Use tag1, tag2, tag3 for testing." base_Operation="_zLHv8LbpEeqGQbIpnESbCw" deprecated="true">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLI-ELbpEeqGQbIpnESbCw" base_Operation="_zLHv8LbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLI-EbbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLI-ErbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLKMMLbpEeqGQbIpnESbCw" description="Tags to filter by" location="query" collectionFormat="multi" base_Parameter="_zLI-E7bpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLKzQLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLKMMbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLLaULbpEeqGQbIpnESbCw" description="Invalid tag value" code="400" base_Parameter="_zLKzQbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLMBYbbpEeqGQbIpnESbCw" relativePath="/pet/{petId}" method="get" summary="Find pet by ID" description="Returns a single pet" base_Operation="_zLMBYLbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLNPgLbpEeqGQbIpnESbCw" base_Operation="_zLMBYLbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLNPgbbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLNPgrbpEeqGQbIpnESbCw" key="api_key"/>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLN2kLbpEeqGQbIpnESbCw" description="ID of pet to return" location="path" base_Parameter="_zLNPg7bpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLOdoLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLN2kbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLPEsLbpEeqGQbIpnESbCw" description="Invalid ID supplied" code="400" base_Parameter="_zLOdobbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLPrwbbpEeqGQbIpnESbCw" description="Pet not found" code="404" base_Parameter="_zLPrwLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLQ54LbpEeqGQbIpnESbCw" relativePath="/pet/{petId}" method="post" summary="Updates a pet in the store with form data" description="" base_Operation="_zLQS0LbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/x-www-form-urlencoded</consumes>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLSIALbpEeqGQbIpnESbCw" base_Operation="_zLQS0LbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLSvELbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLSvEbbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLTWILbpEeqGQbIpnESbCw" description="ID of pet that needs to be updated" location="path" base_Parameter="_zLSvErbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIParameter xmi:id="_zLT9MLbpEeqGQbIpnESbCw" description="Updated name of the pet" location="formData" base_Parameter="_zLTWIbbpEeqGQbIpnESbCw" required="false"/>
+  <openapi_profile:APIParameter xmi:id="_zLVLULbpEeqGQbIpnESbCw" description="Updated status of the pet" location="formData" base_Parameter="_zLUkQLbpEeqGQbIpnESbCw" required="false"/>
+  <openapi_profile:APIResponse xmi:id="_zLVyYLbpEeqGQbIpnESbCw" description="Invalid input" code="405" base_Parameter="_zLVLUbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLWZcbbpEeqGQbIpnESbCw" relativePath="/pet/{petId}" method="delete" summary="Deletes a pet" description="" base_Operation="_zLWZcLbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>pet</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLXAgLbpEeqGQbIpnESbCw" base_Operation="_zLWZcLbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLXnkLbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLXnkbbpEeqGQbIpnESbCw" key="petstore_auth">
+        <scopes>read:pets</scopes>
+        <scopes>write:pets</scopes>
+      </securitySchemes>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIParameter xmi:id="_zLYOoLbpEeqGQbIpnESbCw" location="header" base_Parameter="_zLXnkrbpEeqGQbIpnESbCw" required="false"/>
+  <openapi_profile:APIParameter xmi:id="_zLY1sLbpEeqGQbIpnESbCw" description="Pet id to delete" location="path" base_Parameter="_zLYOobbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLZcwLbpEeqGQbIpnESbCw" description="Invalid ID supplied" code="400" base_Parameter="_zLY1sbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLaD0LbpEeqGQbIpnESbCw" description="Pet not found" code="404" base_Parameter="_zLZcwbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLaq4LbpEeqGQbIpnESbCw" relativePath="/store/order" method="post" summary="Place an order for a pet" description="" base_Operation="_zLaD0bbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <tags>store</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLb5ALbpEeqGQbIpnESbCw" description="order placed for purchasing the pet" location="body" base_Parameter="_zLbR8LbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLcgELbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLb5AbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLdHILbpEeqGQbIpnESbCw" description="Invalid Order" code="400" base_Parameter="_zLcgEbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLeVQLbpEeqGQbIpnESbCw" relativePath="/store/order/{orderId}" method="get" summary="Find purchase order by ID" description="For valid response try integer IDs with value >= 1 and &lt;= 10. Other values will generated exceptions" base_Operation="_zLdHIbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>store</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLgKcLbpEeqGQbIpnESbCw" maximum="10.0" minimum="1.0" description="ID of pet that needs to be fetched" location="path" base_Parameter="_zLe8VLbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLgxgLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLgKcbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLhYkLbpEeqGQbIpnESbCw" description="Invalid ID supplied" code="400" base_Parameter="_zLgxgbbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLh_obbpEeqGQbIpnESbCw" description="Order not found" code="404" base_Parameter="_zLh_oLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLimsbbpEeqGQbIpnESbCw" relativePath="/store/order/{orderId}" method="delete" summary="Delete purchase order by ID" description="For valid response try integer IDs with positive integer value. Negative or non-integer values will generate API errors" base_Operation="_zLimsLbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>store</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLj00LbpEeqGQbIpnESbCw" minimum="1.0" description="ID of the order that needs to be deleted" location="path" base_Parameter="_zLjNwrbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLkb4LbpEeqGQbIpnESbCw" description="Invalid ID supplied" code="400" base_Parameter="_zLj00bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLlC8bbpEeqGQbIpnESbCw" description="Order not found" code="404" base_Parameter="_zLlC8LbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLmRELbpEeqGQbIpnESbCw" relativePath="/store/inventory" method="get" summary="Returns pet inventories by status" description="Returns a map of status codes to quantities" base_Operation="_zLlqAbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <tags>store</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:Security xmi:id="_zLm4ILbpEeqGQbIpnESbCw" base_Operation="_zLlqAbbpEeqGQbIpnESbCw">
+    <securityRequirements xmi:id="_zLm4IbbpEeqGQbIpnESbCw">
+      <securitySchemes xmi:id="_zLm4IrbpEeqGQbIpnESbCw" key="api_key"/>
+    </securityRequirements>
+  </openapi_profile:Security>
+  <openapi_profile:APIResponse xmi:id="_zLnfMLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLm4I7bpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLoGQLbpEeqGQbIpnESbCw" relativePath="/user/createWithArray" method="post" summary="Creates list of users with given input array" description="" base_Operation="_zLnfMbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLpUYLbpEeqGQbIpnESbCw" description="List of user object" location="body" base_Parameter="_zLotULbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLqigLbpEeqGQbIpnESbCw" description="successful operation" base_Parameter="_zLpUYbbpEeqGQbIpnESbCw" default="true"/>
+  <openapi_profile:APIOperation xmi:id="_zLqigrbpEeqGQbIpnESbCw" relativePath="/user/createWithList" method="post" summary="Creates list of users with given input array" description="" base_Operation="_zLqigbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLrwoLbpEeqGQbIpnESbCw" description="List of user object" location="body" base_Parameter="_zLrJkLbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLsXsLbpEeqGQbIpnESbCw" description="successful operation" base_Parameter="_zLrwobbpEeqGQbIpnESbCw" default="true"/>
+  <openapi_profile:APIOperation xmi:id="_zLs-wLbpEeqGQbIpnESbCw" relativePath="/user/{username}" method="get" summary="Get user by user name" description="" base_Operation="_zLsXsbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLtl0LbpEeqGQbIpnESbCw" description="The name that needs to be fetched. Use user1 for testing. " location="path" base_Parameter="_zLs-wbbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLuM4LbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zLtl0bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLuz8LbpEeqGQbIpnESbCw" description="Invalid username supplied" code="400" base_Parameter="_zLuM4bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zLvbALbpEeqGQbIpnESbCw" description="User not found" code="404" base_Parameter="_zLuz8bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zLwCELbpEeqGQbIpnESbCw" relativePath="/user/{username}" method="put" summary="Updated user" description="This can only be done by the logged in user." base_Operation="_zLvbAbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zLwpILbpEeqGQbIpnESbCw" description="name that need to be updated" location="path" base_Parameter="_zLwCEbbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIParameter xmi:id="_zLx3QLbpEeqGQbIpnESbCw" description="Updated user object" location="body" base_Parameter="_zLxQMLbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zLzFYLbpEeqGQbIpnESbCw" description="Invalid user supplied" code="400" base_Parameter="_zLyeULbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zL0TgLbpEeqGQbIpnESbCw" description="User not found" code="404" base_Parameter="_zLzscLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zL1hoLbpEeqGQbIpnESbCw" relativePath="/user/{username}" method="delete" summary="Delete user" description="This can only be done by the logged in user." base_Operation="_zL0TgbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zL2IsLbpEeqGQbIpnESbCw" description="The name that needs to be deleted" location="path" base_Parameter="_zL1hobbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zL3W0LbpEeqGQbIpnESbCw" description="Invalid username supplied" code="400" base_Parameter="_zL2vwLbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIResponse xmi:id="_zL394LbpEeqGQbIpnESbCw" description="User not found" code="404" base_Parameter="_zL3W0bbpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zL4k8LbpEeqGQbIpnESbCw" relativePath="/user/login" method="get" summary="Logs user into the system" description="" base_Operation="_zL394bbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zL5zELbpEeqGQbIpnESbCw" description="The user name for login" location="query" base_Parameter="_zL5MALbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIParameter xmi:id="_zL6aILbpEeqGQbIpnESbCw" description="The password for login in clear text" location="query" base_Parameter="_zL5zEbbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zL7BMLbpEeqGQbIpnESbCw" description="successful operation" code="200" base_Parameter="_zL6aIbbpEeqGQbIpnESbCw">
+    <headers xmi:id="_zL7BMbbpEeqGQbIpnESbCw" name="X-Expires-After" description="date in UTC when token expires" type="string" format="date-time"/>
+    <headers xmi:id="_zL7BMrbpEeqGQbIpnESbCw" name="X-Rate-Limit" description="calls per hour allowed by the user" type="integer" format="int32"/>
+  </openapi_profile:APIResponse>
+  <openapi_profile:APIResponse xmi:id="_zL7oQLbpEeqGQbIpnESbCw" description="Invalid username/password supplied" code="400" base_Parameter="_zL7BM7bpEeqGQbIpnESbCw"/>
+  <openapi_profile:APIOperation xmi:id="_zL82YLbpEeqGQbIpnESbCw" relativePath="/user/logout" method="get" summary="Logs out current logged in user session" description="" base_Operation="_zL7oQbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIResponse xmi:id="_zL-EgLbpEeqGQbIpnESbCw" description="successful operation" base_Parameter="_zL82YbbpEeqGQbIpnESbCw" default="true"/>
+  <openapi_profile:APIOperation xmi:id="_zL-rkLbpEeqGQbIpnESbCw" relativePath="/user" method="post" summary="Create user" description="This can only be done by the logged in user." base_Operation="_zL-EgbbpEeqGQbIpnESbCw">
+    <produces>application/json</produces>
+    <produces>application/xml</produces>
+    <consumes>application/json</consumes>
+    <tags>user</tags>
+  </openapi_profile:APIOperation>
+  <openapi_profile:APIParameter xmi:id="_zL_5sLbpEeqGQbIpnESbCw" description="Created user object" location="body" base_Parameter="_zL_SoLbpEeqGQbIpnESbCw" required="true"/>
+  <openapi_profile:APIResponse xmi:id="_zMAgwLbpEeqGQbIpnESbCw" description="successful operation" base_Parameter="_zL_5sbbpEeqGQbIpnESbCw" default="true"/>
+  <openapi_profile:Serialization xmi:id="_zMCV8LbpEeqGQbIpnESbCw" includesTarget="false" base_Association="_zMBu4LbpEeqGQbIpnESbCw"/>
+</xmi:XMI>

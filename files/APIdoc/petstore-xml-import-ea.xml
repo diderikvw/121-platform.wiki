@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:umldi="http://www.omg.org/spec/UML/20131001/UMLDI" xmlns:dc="http://www.omg.org/spec/UML/20131001/UMLDC">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:id="_Gyo8oLFZEeqlU-Q5jl6VFw" name="petstore">
+    <packagedElement xmi:type="uml:Package" xmi:id="_zIaaMrbpEeqGQbIpnESbCw" name="petstore">
+      <packagedElement xmi:type="uml:Class" xmi:id="_zJ7dI7bpEeqGQbIpnESbCw" name="ApiResponse">
+        <ownedAttribute xmi:id="_zJ_HgLbpEeqGQbIpnESbCw" name="code" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zJ_HgbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKCK0LbpEeqGQbIpnESbCw" name="type" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKCK0bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKDY8LbpEeqGQbIpnESbCw" name="message" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKDY8bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKEnELbpEeqGQbIpnESbCw" name="Category">
+        <ownedAttribute xmi:id="_zKGcQLbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKGcQbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKHqYLbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKHqYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKI4gLbpEeqGQbIpnESbCw" name="Pet">
+        <ownedAttribute xmi:id="_zKJfkbbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKJfkrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKKtsbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKKtsrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKNJ8LbpEeqGQbIpnESbCw" name="photoUrls" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKNJ8bbpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zKNJ8rbpEeqGQbIpnESbCw" value="*"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKRbYLbpEeqGQbIpnESbCw" name="status" type="_zKQNQLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKRbYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zK2DILbpEeqGQbIpnESbCw" name="uploadFile">
+          <ownedParameter xmi:id="_zK34U7bpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK34VLbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK5GcLbpEeqGQbIpnESbCw" name="additionalMetadata" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK5GcbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK67oLbpEeqGQbIpnESbCw" name="file" type="_zK5tgbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK67obbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zK7isbbpEeqGQbIpnESbCw" type="_zJ7dI7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zK8JwbbpEeqGQbIpnESbCw" name="updatePet">
+          <ownedParameter xmi:id="_zK9X4rbpEeqGQbIpnESbCw" name="body" type="_zKI4gLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zK9-8LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zK-mAbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zK_NEbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zK_0IbbpEeqGQbIpnESbCw" name="addPet">
+          <ownedParameter xmi:id="_zLBpU7bpEeqGQbIpnESbCw" name="body" type="_zKI4gLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLCQYbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLC3cbbpEeqGQbIpnESbCw" name="findPetsByStatus">
+          <ownedParameter xmi:id="_zLFTsrbpEeqGQbIpnESbCw" name="status" type="_zKQNQLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLFTs7bpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLFTtLbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLF6wbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLF6wrbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLF6w7bpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLHI4LbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLHv8LbpEeqGQbIpnESbCw" name="findPetsByTags">
+          <ownedParameter xmi:id="_zLI-E7bpEeqGQbIpnESbCw" name="tags" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLI-FLbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLI-FbbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLKMMbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLKMMrbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLKMM7bpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLKzQbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLMBYLbpEeqGQbIpnESbCw" name="getPetById">
+          <ownedParameter xmi:id="_zLNPg7bpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLNPhLbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLN2kbbpEeqGQbIpnESbCw" type="_zKI4gLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLOdobbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLPrwLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLQS0LbpEeqGQbIpnESbCw" name="updatePetWithForm">
+          <ownedParameter xmi:id="_zLSvErbpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLSvE7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLTWIbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLTWIrbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLUkQLbpEeqGQbIpnESbCw" name="status" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLUkQbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLVLUbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLWZcLbpEeqGQbIpnESbCw" name="deletePet">
+          <ownedParameter xmi:id="_zLXnkrbpEeqGQbIpnESbCw" name="api_key" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLXnk7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLYOobbpEeqGQbIpnESbCw" name="petId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLYOorbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLY1sbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLZcwbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKSpgbbpEeqGQbIpnESbCw" name="Tag">
+        <ownedAttribute xmi:id="_zKT3oLbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKT3obbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKUesbbpEeqGQbIpnESbCw" name="name" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKUesrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKVs0LbpEeqGQbIpnESbCw" name="Order">
+        <ownedAttribute xmi:id="_zKWT4bbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKWT4rbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKYJEbbpEeqGQbIpnESbCw" name="quantity" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKYJErbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKZ-QbbpEeqGQbIpnESbCw" name="shipDate" type="_zKZXMLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKZ-QrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKbzcbbpEeqGQbIpnESbCw" name="status" type="_zKbMYLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKbzcrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKdoobbpEeqGQbIpnESbCw" name="complete" type="_zKdBkLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKdoorbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zLaD0bbpEeqGQbIpnESbCw" name="placeOrder">
+          <ownedParameter xmi:id="_zLbR8LbpEeqGQbIpnESbCw" name="body" type="_zKVs0LbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLb5AbbpEeqGQbIpnESbCw" type="_zKVs0LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLcgEbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLdHIbbpEeqGQbIpnESbCw" name="getOrderById">
+          <ownedRule xmi:id="_zLe8ULbpEeqGQbIpnESbCw" name="getOrderById-orderId-maximumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLe8UbbpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId &lt;= 10.0</body>
+            </specification>
+          </ownedRule>
+          <ownedRule xmi:id="_zLe8UrbpEeqGQbIpnESbCw" name="getOrderById-orderId-minimumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLe8U7bpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId >= 1.0</body>
+            </specification>
+          </ownedRule>
+          <ownedParameter xmi:id="_zLe8VLbpEeqGQbIpnESbCw" name="orderId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLe8VbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLgKcbbpEeqGQbIpnESbCw" type="_zKVs0LbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLgxgbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLh_oLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLimsLbpEeqGQbIpnESbCw" name="deleteOrder">
+          <ownedRule xmi:id="_zLjNwLbpEeqGQbIpnESbCw" name="deleteOrder-orderId-minimumConstraint">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_zLjNwbbpEeqGQbIpnESbCw">
+              <language>OCL</language>
+              <body>self.orderId >= 1.0</body>
+            </specification>
+          </ownedRule>
+          <ownedParameter xmi:id="_zLjNwrbpEeqGQbIpnESbCw" name="orderId" type="_zKFOIbbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLjNw7bpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLj00bbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLlC8LbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zKe2wLbpEeqGQbIpnESbCw" name="User">
+        <ownedAttribute xmi:id="_zKfd0bbpEeqGQbIpnESbCw" name="id" type="_zKFOIbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKfd0rbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKgr8LbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKgr8bbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKh6ELbpEeqGQbIpnESbCw" name="firstName" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKh6EbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKihIbbpEeqGQbIpnESbCw" name="lastName" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKihIrbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKjvQLbpEeqGQbIpnESbCw" name="email" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKjvQbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKuuYLbpEeqGQbIpnESbCw" name="password" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKuuYbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKwjkLbpEeqGQbIpnESbCw" name="phone" type="_zKAVoLbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKwjkbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:id="_zKxxsLbpEeqGQbIpnESbCw" name="userStatus" type="_zJ9SUbbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKxxsbbpEeqGQbIpnESbCw"/>
+        </ownedAttribute>
+        <ownedOperation xmi:id="_zLnfMbbpEeqGQbIpnESbCw" name="createUsersWithArrayInput">
+          <ownedParameter xmi:id="_zLotULbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLotUbbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLotUrbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLpUYbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLqigbbpEeqGQbIpnESbCw" name="createUsersWithListInput">
+          <ownedParameter xmi:id="_zLrJkLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLrJkbbpEeqGQbIpnESbCw"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zLrJkrbpEeqGQbIpnESbCw" value="*"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLrwobbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLsXsbbpEeqGQbIpnESbCw" name="getUserByName">
+          <ownedParameter xmi:id="_zLs-wbbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLs-wrbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLtl0bbpEeqGQbIpnESbCw" type="_zKe2wLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLuM4bbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLuz8bbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zLvbAbbpEeqGQbIpnESbCw" name="updateUser">
+          <ownedParameter xmi:id="_zLwCEbbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zLwCErbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zLxQMLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zLyeULbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zLzscLbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL0TgbbpEeqGQbIpnESbCw" name="deleteUser">
+          <ownedParameter xmi:id="_zL1hobbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL1horbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL2vwLbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zL3W0bbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL394bbpEeqGQbIpnESbCw" name="loginUser">
+          <ownedParameter xmi:id="_zL5MALbpEeqGQbIpnESbCw" name="username" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL5MAbbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL5zEbbpEeqGQbIpnESbCw" name="password" type="_zKAVoLbpEeqGQbIpnESbCw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zL5zErbpEeqGQbIpnESbCw"/>
+          </ownedParameter>
+          <ownedParameter xmi:id="_zL6aIbbpEeqGQbIpnESbCw" direction="return"/>
+          <ownedParameter xmi:id="_zL7BM7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL7oQbbpEeqGQbIpnESbCw" name="logoutUser">
+          <ownedParameter xmi:id="_zL82YbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:id="_zL-EgbbpEeqGQbIpnESbCw" name="createUser">
+          <ownedParameter xmi:id="_zL_SoLbpEeqGQbIpnESbCw" name="body" type="_zKe2wLbpEeqGQbIpnESbCw"/>
+          <ownedParameter xmi:id="_zL_5sbbpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zKy_0LbpEeqGQbIpnESbCw" name="Pet_category" memberEnd="_zKy_0bbpEeqGQbIpnESbCw _zKy_0rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zKy_0rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zKy_0bbpEeqGQbIpnESbCw" name="Pet" type="_zKI4gLbpEeqGQbIpnESbCw" association="_zKy_0LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zKy_0rbpEeqGQbIpnESbCw" name="category" type="_zKEnELbpEeqGQbIpnESbCw" aggregation="composite" association="_zKy_0LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zKy_07bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zKy_1LbpEeqGQbIpnESbCw" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zK0N8LbpEeqGQbIpnESbCw" name="Pet_tags" memberEnd="_zK0N8bbpEeqGQbIpnESbCw _zK0N8rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zK0N8rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zK0N8bbpEeqGQbIpnESbCw" name="Pet" type="_zKI4gLbpEeqGQbIpnESbCw" association="_zK0N8LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zK0N8rbpEeqGQbIpnESbCw" name="tags" type="_zKSpgbbpEeqGQbIpnESbCw" aggregation="composite" association="_zK0N8LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zK0N87bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zK0N9LbpEeqGQbIpnESbCw" value="*"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_zLlqALbpEeqGQbIpnESbCw" name="Inventory">
+        <ownedOperation xmi:id="_zLlqAbbpEeqGQbIpnESbCw" name="getInventory">
+          <ownedParameter xmi:id="_zLm4I7bpEeqGQbIpnESbCw" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_zMBu4LbpEeqGQbIpnESbCw" name="Order_petId" memberEnd="_zMBu4bbpEeqGQbIpnESbCw _zMBu4rbpEeqGQbIpnESbCw" navigableOwnedEnd="_zMBu4rbpEeqGQbIpnESbCw">
+        <ownedEnd xmi:id="_zMBu4bbpEeqGQbIpnESbCw" name="Order" type="_zKVs0LbpEeqGQbIpnESbCw" association="_zMBu4LbpEeqGQbIpnESbCw"/>
+        <ownedEnd xmi:id="_zMBu4rbpEeqGQbIpnESbCw" name="petId" type="_zKI4gLbpEeqGQbIpnESbCw" aggregation="shared" association="_zMBu4LbpEeqGQbIpnESbCw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zMBu47bpEeqGQbIpnESbCw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zMBu5LbpEeqGQbIpnESbCw" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_zIaaM7bpEeqGQbIpnESbCw" name="types">
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zJ9SUbbpEeqGQbIpnESbCw" name="Integer"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKAVoLbpEeqGQbIpnESbCw" name="String"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKFOIbbpEeqGQbIpnESbCw" name="Long"/>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_zKQNQLbpEeqGQbIpnESbCw" name="PetStatus">
+        <ownedLiteral xmi:id="_zKQNQbbpEeqGQbIpnESbCw" name="available"/>
+        <ownedLiteral xmi:id="_zKQNQrbpEeqGQbIpnESbCw" name="pending"/>
+        <ownedLiteral xmi:id="_zKQNQ7bpEeqGQbIpnESbCw" name="sold"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKZXMLbpEeqGQbIpnESbCw" name="DateTime"/>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_zKbMYLbpEeqGQbIpnESbCw" name="OrderStatus">
+        <ownedLiteral xmi:id="_zKbMYbbpEeqGQbIpnESbCw" name="placed"/>
+        <ownedLiteral xmi:id="_zKbMYrbpEeqGQbIpnESbCw" name="approved"/>
+        <ownedLiteral xmi:id="_zKbMY7bpEeqGQbIpnESbCw" name="delivered"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zKdBkLbpEeqGQbIpnESbCw" name="Boolean"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_zK5tgbbpEeqGQbIpnESbCw" name="File"/>
+    </packagedElement>
+    <profileApplication xmi:id="_zIaaMLbpEeqGQbIpnESbCw">
+      <eAnnotations xmi:id="_zIaaMbbpEeqGQbIpnESbCw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://edu.uoc.som/openapi/profile/2.0#/"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://OPENAPI_PROFILES/openapi.profile.uml#_8zK3wHyGEemaV87q0fd26g"/>
+    </profileApplication>
+
+		
+		<!--umldi:Diagram xmi:type="umldi:UMLClassDiagram" xmi:id="EAID_3E3D29EB_2652_42c1_8FF1_15881754E595" isFrame="false" modelElement="EAPK_EEE0E3AD_7D8C_4618_A96B_77F074C19C3C">
+			<ownedElement xmi:type="umldi:UMLClassifierShape" xmi:id="EAID_3E3D29EB_2652_42c1_A116_C0BA13D10312" modelElement="EAID_04AF3F6E_D18C_48c9_A116_C0BA13D10312">
+				<ownedElement xmi:type="umldi:UMLNameLabel" xmi:id="EAID_NL000000_2652_42c1_A116_C0BA13D10312" text="Class1"/>
+				<bounds xmi:type="dc:bounds" xmi:id="EAID_DB000000_2652_42c1_A116_C0BA13D10312" x="243" y="62" width="90" height="70"/>
+			</ownedElement>
+		</umldi:Diagram-->
+	</uml:Model>
+</xmi:XMI>
