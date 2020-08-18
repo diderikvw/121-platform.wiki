@@ -13,5 +13,7 @@ The documentation that Enterprise Architect creates can be contained in a single
 
 Alternatively, you can [read the Software Architecture Document](files/121-platform-software-arch-doc.docx) and the [Technical Research Document](files/121-platform-tech-research-doc.docx) in Word. The Enterprise Architect plug-in [eaDocX](https://www.eadocx.com/) is used to generate an updated version of this document with the push of a button. eaDocX is also a proprietary (non-open source) tool and a license is needed to use this plug-in in Enterprise Architect. You can update the Word file by cloning this wiki repository locally and pushing the changes.
 
+eaDocX is also able to generate an HTML version of the document, which is currently published here: https://global-121.github.io/121-platform-software-architecture/
+
 ## External references
 - Introduction to [Smart Use Cases (in Dutch)](http://sanderhoogendoorn.com/serviceorientatie-vormgeven-met-smart-use-cases-in-dutch/)
