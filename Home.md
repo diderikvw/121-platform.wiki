@@ -3,7 +3,7 @@ This Wiki contains the software architecture documentation of the 121 Platform.
 ## Enterprise Architect
 
 Quick access:
-- View as (generated) website: [github.com/global-121/121-platform](https://github.com/global-121/121-platform/)
+- View as (generated) website: [global-121.github.io/121-platform-software-architecture/](https://global-121.github.io/121-platform-software-architecture/)
 - Download [121-platform-software-arch-doc.docx](files/121-platform-software-arch-doc.docx)
 - Download [121-platform-tech-research-doc.docx](files/121-platform-tech-research-doc.docx)
 
