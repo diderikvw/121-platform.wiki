@@ -8,10 +8,13 @@ Date: 6 May 2020
 1. English copy (written & audio) is created
    - Developers write English copy in JSON-file (`en.json`)
    - This is possibly based on copywriter-input, but moving that into JSON is left out of this process.
-   - Developers also add necessary HTML-tags (new-lines or bullet-lists). This is done manually; or if tools/processes are used, that is not documented here.
-   - An English audio-recording is made per JSON-entry. It is stored as .mp3 with the name exactly matching the JSON-entry (e.g. ‘account.change-password.mp3’)
+   - Developers also add necessary HTML-tags (new-lines or bullet-lists).  
+     This is done manually; or if tools/processes are used, that is not documented here.
+   - An English audio-recording is made per JSON-entry.  
+     It is stored as .mp3 with the name exactly matching the JSON-entry (e.g. ‘account.change-password.mp3’)
 2. Get English written text translated in Transifex
-   - Upload `en.json` in Transifex (manually: this could be automated, but updating it manually sometimes matches better with the translate-in-batches-cycle referred to under ‘[Triggers](#triggers)’ later)
+   - Upload `en.json` in [Transifex > Resources > PA-App](https://www.transifex.com/redcrossnl/121-platform/pa-app/)  
+     (Manually: this could be automated, but updating it manually sometimes matches better with the translate-in-batches-cycle referred to under ‘[Triggers](#triggers)’ later)
    - Inform translators of new content
    - **NOTE:** Context is very important. Translators should always be given some context, e.g. through screenshots of the flow, or through verbal explanation.
    - Wait for translations to finish 
@@ -21,7 +24,7 @@ Date: 6 May 2020
    - Developer does quick review in Transifex, especially relating to special things like HTML-characters/variables. Developer fixes this themselves.
    - If deemed necessary, developer gives feedback to translator/reviewer for next iteration
 4. Incorporate translated text into 121-platform code
-   - Export translations from Transifex and save as e.g. `ny_MW.json` (for Nyanja/Chichewa language in Malawi) or `om_ET.json` (for Oromo language in Ethiopia) in local code.
+   - Export translations from Transifex and save as e.g. `ny_MW.json` (for Nyanja/Chichewa language in Malawi) in local code.
    - Developers run PA-App locally and checks flow.
    - Commit+push to GitHub (and thus to test-environment)
 5. Local language User test
@@ -38,7 +41,7 @@ Date: 6 May 2020
 8. Developer includes audio-files into 121-platform
 9. User-test with reviewer/tester by listening to all files in PA-App flow (for tone of voice & content)
    - Potentially repeat step 6, 7 and 8 where necessary.
-10. If the initial whatsApp message is added/changed for a language (notifications[languangeCode].whatsappPayment), this must be added to the approved message templates in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
+10. If the initial WhatsApp-message is added/changed for a language (i.e: `program.notifications[languageCode].whatsappPayment`), this must be added to the _approved message templates_ in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
 
 
 ## Iteration
