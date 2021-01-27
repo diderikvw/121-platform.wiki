@@ -38,7 +38,7 @@ Date: 6 May 2020
 8. Developer includes audio-files into 121-platform
 9. User-test with reviewer/tester by listening to all files in PA-App flow (for tone of voice & content)
    - Potentially repeat step 6, 7 and 8 where necessary.
-10. If the initial whatsApp message is added/changed for a language (notifications[languangeCode].whatsappPayment), this must be added to the approved message templates in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md) for specific instructions. 
+10. If the initial whatsApp message is added/changed for a language (notifications[languangeCode].whatsappPayment), this must be added to the approved message templates in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
 
 
 ## Iteration
