@@ -19,7 +19,6 @@ eaDocX is also able to generate an HTML version of the document, which is curren
 - Introduction to [Smart Use Cases (in Dutch)](http://sanderhoogendoorn.com/serviceorientatie-vormgeven-met-smart-use-cases-in-dutch/)
 
 ## Understanding the 121 platform architecture
-- Processes
+- Business processes: TODO add diagram
 - Actors
 - Components
-- Example deployment
