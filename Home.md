@@ -21,4 +21,4 @@ eaDocX is also able to generate an HTML version of the document, which is curren
 ## Understanding the 121 platform architecture
 - Business processes: TODO add diagram
 - Actors (UML): types of users and external systems interacting with the 121 platform
-- Components
+- Components: structural components of the 121 platform
