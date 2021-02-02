@@ -2,4 +2,4 @@ The following diagram shows the co-called Actors of the 121 platform. The Actors
 
 The term Actors is part of the Unified Modeling Language (UML). See for more information [this article on Wikipedia](https://en.wikipedia.org/wiki/Actor_(UML)).
 
-[[/images/actors.png|ALT TEXT]]
+[[/images/actors.png|Actors 121 platform]]
