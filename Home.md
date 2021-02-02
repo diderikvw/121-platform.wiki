@@ -21,5 +21,5 @@ eaDocX is also able to generate an HTML version of the document, which is curren
 ## Understanding the 121 platform architecture
 - [[Requirements]]
 - Business processes: TODO add diagram
-- Actors
-- Components
+- [[Actors]]
+- [[Components]]
