@@ -1,1 +1,1 @@
-[[/images/path/to/image.ext|ALT TEXT]]
+[[/images/actos.png|ALT TEXT]]
