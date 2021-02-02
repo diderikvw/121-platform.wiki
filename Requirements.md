@@ -6,58 +6,52 @@ This page contains the main requirements that were used to design and develop th
 
 The system must allow any organization to install the software on their own server and database, resulting in their own instance.
  
-### Users of this instance must not see the data of any other instance in any user interface.
+**Users of this instance must not see the data of any other instance in any user interface.**
  
-### Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.
+**Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.**
 
-### System components must use standard REST APIs to expose functionality to other components/systems
+**System components must use standard REST APIs to expose functionality to other components/systems**
  
-### System must be designed to work with low bandwidth
-TODO: clarify what this exactly means so we can test it.
+**System must be designed to work with low bandwidth**
 
-### System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity
- 
+**System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity**
+
 ## Performance Requirements
 
-System must be able to handle at least 1000 simultaneous persons affected in a single program
+**System must be able to handle at least 1000 simultaneous persons affected in a single program**
  
-Functional
-System must support multiple programs
+## Functional
+
+**System must support multiple programs**
 An instance of the system must allow running multiple programs at the same time. 
-Functional
-Person affected must be able to register for identity and program using their own device.
+NOTE: At this moment the 121 platform does not support this requirement. An instance can only have 1 program.
+
+**Person affected must be able to register for identity and program using their own device.**
  
-Functional
-Person affected must be able to register for identity and program using someone else's device.
+**Person affected must be able to register for identity and program using someone else's device.**
  
-Functional
-Person affected must be able to register for identity and program using a device of the Humanitarian Organization.
+**Person affected must be able to register for identity and program using a device of the Humanitarian Organization.**
  
-Functional
-Illiterate Person affected must be able to register for identity and program with human assistance (Proxy).
+**Illiterate Person affected must be able to register for identity and program with human assistance (Proxy).**
+
 An illiterate person cannot read full texts and cannot remember and/or enter a username and password and does not know how to spell their own name.
  
 Illiterate people often have their phone number written on a piece of paper with them or they know how to show it to someone on their phone.
-Functional
-Person affected must be able to listen to text in the User Interface as audio
+
+**Person affected must be able to listen to text in the User Interface as audio**
 In the Person affected app all relevant UI elements and texts should be available in audio, so a user who cannot read can still use the app.
-Functional
-Person affected must be able to register for identity and program also when validation of Persons affected has started.
+
+**Person affected must be able to register for identity and program also when validation of Persons affected has started.**
+
+**Person Affected App must be made suitable for feature phones**
+NOTE: at this moment the 121 platform does not support this requirement. The Person Affected App only works on devices with a modern and recent web browser like FireFox, Edge and Chrome.
+
+**Person Affected App works with a screen resolution width of 360 pixels or more**
  
-Functional
-PA application must be made suitable for feature phones
- 
-Functional
-Person affected app works with a screen resolution width of 360 pixels or more
- 
-Functional
-PA must be able to use digital identity in other information systems
- 
-Functional
-PA must be able to use the system without being continuously online
-TODO: clarify and make more specific
-Functional
-Aid worker web app must work on Android version 4.2.2+ with web browser Chrome 80+
+**Person Affected must be able to use the system without being continuously online**
+NOTE: at this moment the Person Affected app will work with poor network quality (intermittent connectivity), but does need internet connection at times during the registration process. Low/no connectivity support can be improved.
+
+**Aid worker web app must work on Android version 4.2.2+ with web browser Chrome 80+**
  
 Functional
 Program can be done with and without validation of Persons affected
