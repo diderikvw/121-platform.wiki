@@ -1,4 +1,4 @@
-This page contains the main requirements that were used to design and develop the 121 platform.
+This page contains the main requirements on which the functional and technical design of the 121 platform is based.
 
 ## Architectural Requirements
 
