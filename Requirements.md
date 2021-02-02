@@ -26,7 +26,7 @@ The system must allow any organization to install the software on their own serv
 
 *1. System must be able to handle at least 1000 simultaneous persons affected in a single program*
  
-## Functional
+## Functional Requirements
 
 *1. System must support multiple programs*
 
@@ -65,7 +65,7 @@ NOTE: at this moment the 121 platform does not support this requirement. The Per
 
 *9. Person Affected App works with a screen resolution width of 360 pixels or more*
 
- 
+
 *10. Person Affected must be able to use the system without being continuously online*
 
 NOTE: at this moment the Person Affected app will work with poor network quality (intermittent connectivity), but does need internet connection at times during the registration process. Low/no connectivity support can be improved.
@@ -90,39 +90,34 @@ The platform supports the following input validations for the Person affected ap
 - Date field, only valid dates can be entered according to input mask
 - Phone number is exactly 10 numbers including country code, only valid numbers can be entered according to input mask and are checked with the Twilio service when there is an internet connection
 - E-mail address, validates according to emailregex.com
-Functional
-Person affected web app must work on Android version 4.2.2+ with web browser Chrome 80+
+
+*15. Person affected web app must work on Android version 4.2.2+ with web browser Chrome 80+*
+
 Web-based QR code scanning we tested on Android version 4.2.2 and Chrome version 80 and various newer version and those works.
-Nonfunctional
-Code and documentation must be available with open source license during or after the project ends
- 
-Regulatory
-System must be GDPR compliant
-System must a.o. be accompanied by a Data Processing Agreement
-Regulatory
-System should be able to provide insight in the use of algorithms for decision making
- 
-Security
-PA application must never store private keys outside of PA direct control
- 
-Security
-PA must be able to securely access credentials wallet whether it is stored on their device, on a server or a cloud agent
- 
-Security
-System must provide a person affected an easy way to backup and restore the wallet
- 
-Security
-System must ensure that PII of all individual participants, PAs and AW is secure from end-to-end
- 
-Security
-System must provide an easy way to backup and restore the software components and data of the system
- 
-Security
-System must pass a security audit
- 
-Security
-System must use pairwise encryption for secure communications
- 
-Security
-System must use TLS encryption for secure communications
+
+
+## Non-functional Requirements
+
+*1. Code and documentation must be available with open source license during or after the project ends*
+
+
+## Regulatory Requirements
+
+*1. System must be GDPR compliant*
+
+
+*2. System must be accompanied by a Data Processing Agreement*
+
+
+*3. System should be able to provide insight in the use of algorithms for decision making*
+
+
+## Security Requirements
+
+*1. System must ensure that Personally Identifiable Information (PII) of all individual participants, Persons Affected and Aid Workers is secure from end-to-end*
+
+
+*2. System must provide an easy way to backup and restore the software components and data of the system*
+
+*3. System must use TLS encryption for secure communications*
  
