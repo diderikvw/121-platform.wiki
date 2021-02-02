@@ -2,7 +2,7 @@ This page contains the main requirements that were used to design and develop th
 
 ## Architectural Requirements
 
-**Organizations must be able to run their own instance of the system**
+*Organizations must be able to run their own instance of the system*
 
 The system must allow any organization to install the software on their own server and database, resulting in their own instance.
  
