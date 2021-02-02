@@ -2,24 +2,24 @@ This page contains the main requirements that were used to design and develop th
 
 ## Architectural Requirements
 
-*Organizations must be able to run their own instance of the system*
+*1. Organizations must be able to run their own instance of the system*
 
 The system must allow any organization to install the software on their own server and database, resulting in their own instance.
 
 
-*Users of this instance must not see the data of any other instance in any user interface.*
-
- 
-*Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.*
+*2. Users of this instance must not see the data of any other instance in any user interface.*
 
 
-*System components must use standard REST APIs to expose functionality to other components/systems*
+*3. Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.*
 
 
-*System must be designed to work with low bandwidth*
+*4. System components must use standard REST APIs to expose functionality to other components/systems*
 
 
-*System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity*
+*5. System must be designed to work with low bandwidth*
+
+
+*6. System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity*
 
 
 ## Performance Requirements
