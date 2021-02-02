@@ -1,1 +1,1 @@
-[[/images/actos.png|ALT TEXT]]
+[[/images/actors.png|ALT TEXT]]
