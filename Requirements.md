@@ -7,36 +7,18 @@ The system must allow any organization to install the software on their own serv
  
 ### Users of this instance must not see the data of any other instance in any user interface.
  
-Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.
-Architectural
-System must use the verifiable credential standard (https://www.w3.org/TR/vc-data-model/)
+### Organizations must be able to setup their instance with configuration of the system only, without the need for changing any code.
+
+### System components must use standard REST APIs to expose functionality to other components/systems
  
-Architectural
-iOS and/or Android and JavaScript SDKs must be provided to communicate with any blockchains used
- 
-Architectural
-System components must use standard REST APIs to expose functionality to other components/systems
- 
-Architectural
-System must be designed to work with low bandwidth
+### System must be designed to work with low bandwidth
 TODO: clarify what this exactly means so we can test it.
-Architectural
-System must use data standards (ISO 29100:2011, ISO 27001, ISO9000, NIST)
-TODO: split and go through these to see if we comply or not what to do.
-Regulatory
-System must have an ID2020 certificate
+
+### System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity
  
-Architectural
-System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity
- 
-Architectural
-System must be interoperable with RedRose
- 
-Architectural
-System must be easily scalable to handle more users and programs over multiple NGOs
-TODO: make this more specific to be able to adjust and test the platform.
-Performance
-System must be able to handle at least 1000  simultaneous persons affected in a single program
+## Performance Requirements
+
+System must be able to handle at least 1000 simultaneous persons affected in a single program
  
 Functional
 System must support multiple programs
