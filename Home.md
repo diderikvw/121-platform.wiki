@@ -3,3 +3,6 @@ Understanding the 121 platform architecture:
 - [[Business Processes]]
 - [[Actors]]
 - [[Components]]
+
+Translation:
+- [[Translation process]]
