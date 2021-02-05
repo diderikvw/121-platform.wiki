@@ -1,4 +1,4 @@
-Understanding the 121 platform architecture:
+Understanding the 121 Platform's Software Architecture:
 - [[Requirements]]
 - [[Business Processes]]
 - [[Actors]]
