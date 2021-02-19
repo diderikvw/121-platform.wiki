@@ -4,4 +4,4 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 
 [[/images/actors.png|Actors 121 platform]]
 
-[[https://drive.google.com/file/d/1iQqGeE-XCwELR1ubmKf01GeYUdHf96Id/view?usp=sharing|Bla]]
+[https://drive.google.com/file/d/1iQqGeE-XCwELR1ubmKf01GeYUdHf96Id/view?usp=sharing|Bla]
