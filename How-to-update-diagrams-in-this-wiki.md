@@ -5,3 +5,5 @@ To update the diagrams in this Wiki:
 4. Export the updated diagram to PNG, overwriting the original PNG under /images
 5. Save the diagram
 6. Commit and push to GitHub
+
+TODO: It is possible to optimize this workflow, for example by connectiong diagrams.net to GitHub or by enclosing the diagram into the PNG file.
