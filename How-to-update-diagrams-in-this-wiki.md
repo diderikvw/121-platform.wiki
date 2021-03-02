@@ -6,4 +6,6 @@ To update the diagrams in this Wiki:
 5. Save the diagram
 6. Commit and push to GitHub
 
+Note: at this moment the Actors and Components diagrams are copy-pasted from the now obsolete Enterprise Architect project, so for these diagrams there is no Diagrams.net source file yet.
+
 TODO: It is possible to optimize this workflow, for example by connectiong diagrams.net to GitHub or by enclosing the diagram into the PNG file.
