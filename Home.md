@@ -6,3 +6,6 @@ Understanding the 121 Platform's Software Architecture:
 
 Translation:
 - [[Translation process]]
+
+Maintaining this documentation:
+- [[How to update diagrams in this wiki]]
