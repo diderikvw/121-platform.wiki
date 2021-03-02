@@ -1,6 +1,6 @@
 To update the diagrams in this Wiki:
 1. Clone this Wiki repository locally, see "Clone this wiki locally" bottom right.
-2. Go to (diagrams.net) (or install the diagrams.net desktop app) and open the diagram source from the repository. Source files are located in /images/source
+2. Go to [diagrams.net] (or install the diagrams.net desktop app) and open the diagram source from the repository. Source files are located in /images/source
 3. Edit the diagram
 4. Export the updated diagram to PNG, overwriting the original PNG under /images
 5. Save the diagram
