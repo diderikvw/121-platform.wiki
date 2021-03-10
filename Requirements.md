@@ -95,6 +95,10 @@ The platform supports the following input validations for the Person affected ap
 
 Web-based QR code scanning we tested on Android version 4.2.2 and Chrome version 80 and various newer version and those works.
 
+*16. Aidworker user must be able to bulk-upload pre-targeted People Affected into the system and invite them to register through SMS to provided phone number (or other contact channel)*
+
+If Person Affected subsequently registers using the known contact number, the registration is matched to the pre-targeted entry in the system.
+Person Affected can always still self-register, without an invitation.
 
 ## Non-functional Requirements
 
