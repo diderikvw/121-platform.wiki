@@ -28,3 +28,18 @@ This page contains (a start of) scenarios to test for.
   - Works exactly as (3)
   - The status at moment of payout is relevant, not the status at the moment of the "_yes_" reply.
   - This specifically enables to immediately end inclusion for People Affected after their last payout, without having to wait for their reply.
+
+## End-to-end tests
+
+Feature: Person affected registers for Program in PA App
+  Scenario: Person affected registers for Program in PA App
+    Given the Program is in the Registration phase
+      And I have not yet registered for this Program
+
+     When I register for a Program
+
+     Then I should see a Success message
+      And my information should show up in the HO Portal
+
+
+
