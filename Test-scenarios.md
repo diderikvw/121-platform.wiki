@@ -34,14 +34,39 @@ This page contains (a start of) scenarios to test for.
 ```
 Feature: Registering for a Program in PA App
   Scenario: Person affected registers for Program with new account
-    Given the Program is in the Registration phase
+    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
       And I have not yet registered for this Program
 
-     When I register for a Program
+     When I register for the Program
 
      Then I should see a Thank you message
       And I should receive an SMS message
       And my information should show up in the HO Portal
 ```
+
+```
+Feature: Registering for a Program in PA App
+  Scenario: Person affected tries to registers again with new account
+    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
+      And I have already registered for this Program
+
+     When I register for the Program by creating a new account
+
+     Then I should see a message that my name is not unique
+      And I cannot continue registration
+```
+
+```
+Feature: Registering for a Program in PA App
+  Scenario: Person affected tries to registers again with existing account
+    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
+      And I have already registered for this Program
+
+     When I register for the Program by creating my existing account
+
+     Then I should see the complete conversation history
+      And I cannot register again
+```
+
 
 
