@@ -32,7 +32,7 @@ This page contains (a start of) scenarios to test for.
 ## End-to-end tests
 
 ```
-Feature: Person affected registers for Program in PA App
+Feature: Registering for a Program in PA App
   Scenario: Person affected registers for Program in PA App
     Given the Program is in the Registration phase
       And I have not yet registered for this Program
