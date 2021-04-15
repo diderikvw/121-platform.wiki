@@ -51,6 +51,7 @@ Feature: Registering for a Program in PA App
       And I have already registered for this Program
 
      When I register for the Program by creating a new account
+      And I enter the same full name as I did the first time
 
      Then I should see a message that my name is not unique
       And I cannot continue registration
