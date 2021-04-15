@@ -31,6 +31,7 @@ This page contains (a start of) scenarios to test for.
 
 ## End-to-end tests
 
+```
 Feature: Person affected registers for Program in PA App
   Scenario: Person affected registers for Program in PA App
     Given the Program is in the Registration phase
@@ -40,6 +41,6 @@ Feature: Person affected registers for Program in PA App
 
      Then I should see a Success message
       And my information should show up in the HO Portal
-
+```
 
 
