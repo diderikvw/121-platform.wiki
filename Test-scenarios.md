@@ -33,13 +33,14 @@ This page contains (a start of) scenarios to test for.
 
 ```
 Feature: Registering for a Program in PA App
-  Scenario: Person affected registers for Program in PA App
+  Scenario: Person affected registers for Program with new account
     Given the Program is in the Registration phase
       And I have not yet registered for this Program
 
      When I register for a Program
 
-     Then I should see a Success message
+     Then I should see a Thank you message
+      And I should receive an SMS message
       And my information should show up in the HO Portal
 ```
 
