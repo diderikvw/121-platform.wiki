@@ -30,7 +30,6 @@ Feature: Registering for a Program in PA App
 ```
 
 ```
-Feature: Registering for a Program in PA App
   Scenario: Person affected tries to registers again with new account
     Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
       And I have already registered for this Program
@@ -43,7 +42,6 @@ Feature: Registering for a Program in PA App
 ```
 
 ```
-Feature: Registering for a Program in PA App
   Scenario: Person affected tries to registers again with existing account
     Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
       And I have already registered for this Program
