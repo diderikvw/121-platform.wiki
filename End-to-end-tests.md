@@ -15,9 +15,10 @@ https://martinfowler.com/bliki/GivenWhenThen.html
 
 ## Person Affected App
 
+### Feature: Registering for a Program
+
 
 ```
-Feature: Registering for a Program in PA App
   Scenario: Person affected registers for Program with new account
     Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
       And I have not yet registered for this Program
