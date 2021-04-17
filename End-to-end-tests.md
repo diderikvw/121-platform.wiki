@@ -53,12 +53,22 @@ https://martinfowler.com/bliki/GivenWhenThen.html
       And I cannot register again
 ```
 
+### Feature: Delete Account
+TODO
 
 ## Aid Worker App
-
-
-
+TODO
 
 
 
 ## Humanitarian Organization Portal
+
+### Feature: Open Program for Registration and Validation
+TODO
+
+### Feature: Move Program to Review Inclusion
+TODO
+
+### Feature: Export Inclusion ist
+TODO
+
