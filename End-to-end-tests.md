@@ -17,6 +17,8 @@ https://martinfowler.com/bliki/GivenWhenThen.html
 
 ### Feature: Registering for a Program
 
+TODO: Add/edit scenario(s) for program with validation
+
 
 ```
   Scenario: Person affected registers for Program with new account
@@ -58,6 +60,9 @@ TODO
 
 ## Aid Worker App
 TODO
+
+### Feature: Do validation
+TODO: add scenario for validation
 
 
 
