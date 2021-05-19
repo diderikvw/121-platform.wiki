@@ -71,7 +71,7 @@ NOTE: at this moment the 121 platform does not support this requirement. The Per
 NOTE: at this moment the Person Affected app will work with poor network quality (intermittent connectivity), but does need internet connection at times during the registration process. Low/no connectivity support can be improved.
 
 
-*11. Aid worker web app must work on Android version 4.2.2+ with web browser Chrome 80+**
+*11. Aid worker web app must work on Android version 4.2.2+ with web browser Chrome 80+*
 
 
 *12. Program can be done with and without validation of Persons affected*
@@ -99,6 +99,10 @@ Web-based QR code scanning we tested on Android version 4.2.2 and Chrome version
 
 If Person Affected subsequently registers using the known contact number, the registration is matched to the pre-targeted entry in the system.
 Person Affected can always still self-register, without an invitation.
+
+*17. Transfer Values must be able to vary between different People Affected*
+
+This is implemented by giving the option to set a "payment amount multiplier" for each registration, which defaults to 1.
 
 ## Non-functional Requirements
 
