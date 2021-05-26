@@ -6,7 +6,6 @@ Understanding the 121 Platform's Software Architecture:
 
 Testing:
 - [[End-to-end tests]]
-- [[Test scenarios]]
 
 Translation:
 - [[Translation process]]
