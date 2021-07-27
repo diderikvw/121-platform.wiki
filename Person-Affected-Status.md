@@ -1,3 +1,16 @@
 The following diagram shows the Statuses that a Person Affected can have during a Program in the 121 platform.
 
 [[/images/personaffectedstatus.png|Statuses of a Person Affected in the 121 Platform]]
+
+## Description of each Status
+
+- Created: a Person Affected created an account in the PA App
+- Imported: a Person Affected was imported via the HO Portal
+- Invited: a Person Affected received an invite notification to register for a Program
+- Registered: a Person Affected completed the registration in the PA App
+- Selected for Validation: a Person Affected was selected for validation via the HO Portal
+- Validated: a Person Affected was validated in the AW App
+- Included: a Person Affected was included for receiving payments via the HO Portal
+- Rejected: a Person Affected was found to be incorrectly registered via the HO Portal and should not be considered for inclusion
+- Inclusion ended: a Person Affected who was issued one payment or more and who will not receive anymore payments
+- No longer eligible: a Person Affected who would be included and receive payments, but who did not register in time and is now no longer eligible to receive payments
