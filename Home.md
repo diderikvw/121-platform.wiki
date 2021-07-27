@@ -3,6 +3,7 @@ Understanding the 121 Platform's Software Architecture:
 - [[Business Processes]]
 - [[Actors]]
 - [[Components]]
+- [[Person Affected Status]]
 
 Testing:
 - [[End-to-end tests]]
