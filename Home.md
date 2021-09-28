@@ -4,7 +4,7 @@ Understanding the 121 Platform's Software Architecture:
 - [[Actors]]
 - [[Person Affected Status]]
 - Activity Diagrams
-  - [[Payout Activity Diagram]]
+  - Scenario: [[Send payment instructions]]
 
 Testing:
 - [[End-to-end tests]]
