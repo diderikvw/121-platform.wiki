@@ -1,3 +1,3 @@
-The following diagram shows the Activity Diagram for the Business Process 'Payout'
+The following diagram shows the Activity Diagram for the Business Process 'Send payment instructions'
 
-[[/images/payout-activity-diagram.png|Payout Activity Diagram]]
+[[/images/send-payment-instructions.png|Send Payment Instructions]]
