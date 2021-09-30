@@ -113,11 +113,7 @@ This is implemented by giving the option to set a "payment amount multiplier" fo
 
 *1. System must be GDPR compliant*
 
-
-*2. System must be accompanied by a Data Processing Agreement*
-
-
-*3. System should be able to provide insight in the use of algorithms for decision making*
+*2. System should be able to provide insight in the use of algorithms for decision making*
 
 
 ## Security Requirements
