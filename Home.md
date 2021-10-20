@@ -5,6 +5,7 @@ Understanding the 121 Platform's Software Architecture:
 - [[Person Affected Status]]
 - Activity Diagrams
   - Scenario: [[Send payment instructions]]
+  - Scenario: [[Send payment instructions Intersolve]]
 
 Testing:
 - [[End-to-end tests]]
