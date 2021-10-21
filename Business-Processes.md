@@ -1,4 +1,4 @@
-The following diagrams show the Business Processes that the 121 platform supports, grouped by [[Actor Actors]].
+The following diagrams show the Business Processes that the 121 platform supports, grouped by [[Actor|Actors]].
 
 ## Person Affected
 
