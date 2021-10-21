@@ -19,6 +19,3 @@ The following diagrams show the Business Processes that the 121 platform support
 ## Administrator
 
 [[/images/bp-administrator.png|Business Processes 121 platform]]
-
-
-[[/images/businessprocesses.png|Business Processes 121 platform]]
