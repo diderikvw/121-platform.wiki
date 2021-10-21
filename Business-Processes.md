@@ -12,5 +12,10 @@ The following diagrams show the Business Processes that the 121 platform support
 
 [[/images/bp-portaluser.png|Business Processes 121 platform]]
 
+## System
+
+[[/images/bp-system.png|Business Processes 121 platform]]
+
+
 
 [[/images/businessprocesses.png|Business Processes 121 platform]]
