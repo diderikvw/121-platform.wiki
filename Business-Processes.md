@@ -8,5 +8,9 @@ The following diagrams show the Business Processes that the 121 platform support
 
 [[/images/bp-aidworker.png|Business Processes 121 platform]]
 
+## Portal User
+
+[[/images/bp-portaluser.png|Business Processes 121 platform]]
+
 
 [[/images/businessprocesses.png|Business Processes 121 platform]]
