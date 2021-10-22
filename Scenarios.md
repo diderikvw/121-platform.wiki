@@ -2,6 +2,8 @@ This page contains Scenarios for a selection of Use Cases relate to an Elementar
 
 ## Scenario: Claim digital voucher
 
+[[/images/scenario-claim-digital-voucher.png]]
+
 ## Scenario: Send payment instructions Intersolve
 
 ## Scenario: Send status callback
