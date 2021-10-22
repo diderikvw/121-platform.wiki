@@ -3,9 +3,7 @@ Understanding the 121 Platform's Software Architecture:
 - [[Actors]]
 - [[Business Processes]]
 - [[Elementary Business Processes]]
-- Scenarios
-  - Scenario: [[Send payment instructions]]
-  - Scenario: [[Send payment instructions Intersolve]]
+- [[Scenarios]]
 - [[Person Affected Status]]
 
 Testing:
