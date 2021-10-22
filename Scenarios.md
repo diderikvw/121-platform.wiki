@@ -1,0 +1,1 @@
+This page contains scenarios of relevant Use Cases. A scenario is visualized as a UML Activity Diagram.
