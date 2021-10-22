@@ -1,1 +1,7 @@
 This page contains Scenarios for a selection of Use Cases relate to an Elementary Business Process or part of it that can be considered as complex and need more detailed documentation. A Scenario is visualized as a UML Activity Diagram. Read more about [UML Activity Diagrams on Wikipedia](https://en.wikipedia.org/wiki/Activity_diagram).
+
+## Scenario: Claim digital voucher
+
+## Scenario: Send payment instructions Intersolve
+
+## Scenario: Send status callback
