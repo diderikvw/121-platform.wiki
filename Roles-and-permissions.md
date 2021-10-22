@@ -13,6 +13,7 @@ A User can have the following Roles:
 | ---------------------------------      |-----------------| ---------------- | -----------  | ----------
 | See all data in Portal except PII      |       v         |                  |       v      |     v
 | See PII                                |                 |                  |              |     v
+| Change password                        |       v         |                  |       v      |     v
 | Manage Aid Worker accounts             |                 |                  |       v      |
 | Open for Registration                  |                 |                  |       v      |
 | Import People Affected                 |                 |                  |       v      |
@@ -34,13 +35,11 @@ A User can have the following Roles:
 | Move to Evaluation                     |                 |                  |       v      |      
 
 
-
-
-
 ## Permissions in the Aid Worker App
 
-| Permission                        | View            | Field Validation | Run Program  | Handle PII 
+| Permission                 | View            | Field Validation | Run Program  | Handle PII 
 | -------------------------- |-----------------| ---------------- | -----------  | ----------
-|                            |                |                  |             |     
-|       |       |    |
-|  |       |    |
+| Download validation data   |                 |        v         |              |     
+| Do validation              |                 |        v         |              |     
+| Upload validation data     |                 |        v         |              |     
+
