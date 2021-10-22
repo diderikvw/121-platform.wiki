@@ -12,5 +12,8 @@ Testing:
 Translation:
 - [[Translation process]]
 
+Authentication and authorization:
+- [[Roles and Permissions]]
+
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
