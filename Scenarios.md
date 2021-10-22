@@ -6,4 +6,8 @@ This page contains Scenarios for a selection of Use Cases relate to an Elementar
 
 ## Scenario: Send payment instructions Intersolve
 
+[[/images/scenario-send-payment-instructions-intersolve.png]]
+
 ## Scenario: Send status callback
+
+[[/images/scenario-send-status-callback.png]]
