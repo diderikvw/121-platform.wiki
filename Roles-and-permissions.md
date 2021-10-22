@@ -7,8 +7,8 @@ A User can have the following Roles:
 - Run Program: meant for Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII.
 - Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
 
-| Permission        | View            | Field Validation | Run Program  | Handle PII 
-| ----------------- |-----------------| ---------------- | -----------  | ----------
-|       |  |  |
+| Permission                        | View            | Field Validation | Run Program  | Handle PII 
+| --------------------------------- |-----------------| ---------------- | -----------  | ----------
+| See all data in Portal except PII |       v         |                  |       v      |     v
 |       |       |    |
 |  |       |    |
