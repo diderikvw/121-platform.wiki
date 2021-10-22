@@ -15,5 +15,8 @@ Translation:
 Authentication and authorization:
 - [[Roles and Permissions]]
 
+Using the 121 Platform:
+- Configuring an Instance and creating a Program
+
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
