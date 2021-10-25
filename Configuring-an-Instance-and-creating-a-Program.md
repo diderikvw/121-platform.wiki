@@ -7,7 +7,23 @@ With installing an Instance comes the configuration of that Instance. And with c
 This page contains functional descriptions of the configuration options of an Instance and the options when creating a Program. A User may create a document in plain language describing the desired options. An administrator then needs to manually transform this document into a seed script.
 
 ## Configuration of an Instance
-
+1. Available languages?
+2. Logo/favicon?
+3. Running mode prod/dev?
+4. ?
 
 ## Creating a Program
+1. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
+2. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+3. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
+4. Start date: start date of the program. Effect on functionality?
+5. End date: end date of the program. Effect on functionality?
+6. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+7. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
+8. Distribution duration: the number of Payments that will be done during the Program.
+9. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
+10. Inclusion calculation type: not implemented, has no effect on functionality.
+11. Minimum score needed: not implemented, has no effect on functionality.
+12. Top X highest scores included: not implemented, has no effect on functionality.
+13. Meeting documents: 
 
