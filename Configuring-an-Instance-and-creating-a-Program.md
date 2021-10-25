@@ -25,5 +25,6 @@ This page contains functional descriptions of the configuration options of an In
 10. Inclusion calculation type: not implemented, has no effect on functionality.
 11. Minimum score needed: not implemented, has no effect on functionality.
 12. Top X highest scores included: not implemented, has no effect on functionality.
-13. Meeting documents: 
+13. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
+14. Notification messages: 
 
