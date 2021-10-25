@@ -33,5 +33,17 @@ This page contains functional descriptions of the configuration options of an In
 18. Description: Humanitarian objective: ?
 19. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
 20. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, a Person Affected can scan a QR code during Registration or can have a QR code generated on their device for linking the Registration data to the Validation process, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
-21. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. 
+21. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See below for the types and parameters that a criterium can have.
+22. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. 
+
+### Inclusion Criterium
+An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
+- Name: the named ID the Platform internally uses to refer to this criterium
+- Label: the question as the Person Affected sees it during Registration. This is a collection of labels, one per language.
+- Answer Type: how a Person Affected can answer this criterium, being: as text, radio buttons or a phone number.
+- Placeholder: the format in which the Person Affected needs to answer the question, the Person Affected sees the Placeholder before answering.
+- Options: a collection of answering options, if the Answer Type is radio buttons.
+- Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score)
+- Persistence: yes or no, indicated if the answer will be saved after validation. To protect privacy the Platform deletes all non-persistent answers after Validation is completed and final Inclusion Score calculated.
+- Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
 
