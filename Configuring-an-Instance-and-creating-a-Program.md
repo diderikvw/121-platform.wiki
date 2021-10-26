@@ -11,12 +11,12 @@ This page contains functional descriptions of the configuration options of an In
 2. Organization name
 3. Organization logo: the logo that is shown in the PA-app and AW-app.
 4. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
-5. Data policy: Data policy accessible from PA-app.*
-6. 'About program' description: accessible from PA-app.*
-7. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.*
-8. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app*
+5. Data policy: Data policy accessible from PA-app.***
+6. 'About program' description: accessible from PA-app.***
+7. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
+8. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
 
-* This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
+*** This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
 
 ## Creating a Program
 ### Main configurations
