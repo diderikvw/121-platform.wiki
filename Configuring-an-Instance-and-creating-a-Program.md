@@ -18,6 +18,9 @@ This page contains functional descriptions of the configuration options of an In
 
 *** This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
 
+## Configuration of audio in PA-app
+1. Audio files can be supplied for each text-element in the PA-app. If provided, a button appears that upon click will read the text. If not provided, no button appears.
+
 ## Creating a Program
 ### Main configurations
 1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, a Person Affected can scan a QR code during Registration or can have a QR code generated on their device for linking the Registration data to the Validation process, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
@@ -71,5 +74,6 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
   2. Placeholder value:
   3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
   4. Options: Create options in case of multiple choice question (answertype="dropdown")
+
 
 
