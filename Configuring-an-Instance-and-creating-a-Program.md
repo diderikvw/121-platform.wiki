@@ -7,36 +7,49 @@ With installing an Instance comes the configuration of that Instance. And with c
 This page contains functional descriptions of the configuration options of an Instance and the options when creating a Program. A User may create a document in plain language describing the desired options. An administrator then needs to manually transform this document into a seed script.
 
 ## Configuration of an Instance
-1. Available languages?
-2. Logo/favicon?
-3. Running mode prod/dev?
-4. ?
+1. Available languages: set which languages are available in PA-app. For each language a full translation of all text has to be made, processed and reviewed.
+2. Organization name
+3. Organization logo: the logo that is shown in the PA-app and AW-app.
+4. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
+5. Data policy: Data policy accessible from PA-app.*
+6. 'About program' description: accessible from PA-app.*
+7. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.*
+8. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app*
+
+* This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
 
 ## Creating a Program
-1. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
-2. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
-3. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
-4. Start date: start date of the program. Effect on functionality?
-5. End date: end date of the program. Effect on functionality?
-6. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
-7. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
-8. Distribution duration: the number of Payments that will be done during the Program.
-9. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
-10. Inclusion calculation type: not implemented, has no effect on functionality.
-11. Minimum score needed: not implemented, has no effect on functionality.
-12. Top X highest scores included: not implemented, has no effect on functionality.
-13. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
-14. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
-15. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
-16. Description: general: ?
-17. Description: location: ?
-18. Description: Humanitarian objective: ?
-19. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
-20. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, a Person Affected can scan a QR code during Registration or can have a QR code generated on their device for linking the Registration data to the Validation process, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
-21. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See below for the types and parameters that a criterium can have.
-22. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. 
+### Main configurations
+1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, a Person Affected can scan a QR code during Registration or can have a QR code generated on their device for linking the Registration data to the Validation process, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
+2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
+3. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 
-### Inclusion Criterium
+### Configurations that change functionality
+4. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
+5. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
+6. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
+7. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
+8. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
+
+### Configurations that do not change functionality
+9. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
+10. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+11. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
+12. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+13. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+14. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+15. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
+
+### Configurations currently not implemented
+16. Inclusion calculation type: not implemented, has no effect on functionality.
+17. Minimum score needed: not implemented, has no effect on functionality.
+18. Top X highest scores included: not implemented, has no effect on functionality.
+19. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
+20. Description: general: ?
+21. Description: location: ?
+22. Description: Humanitarian objective: ?
+
+## Create Inclusion Criteria
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
 - Name: the named ID the Platform internally uses to refer to this criterium
 - Label: the question as the Person Affected sees it during Registration. This is a collection of labels, one per language.
@@ -46,4 +59,17 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score)
 - Persistence: yes or no, indicated if the answer will be saved after validation. To protect privacy the Platform deletes all non-persistent answers after Validation is completed and final Inclusion Score calculated.
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
+
+## Add Financial Service Provider(s)
+1. You can include one or more Financial Service Providers
+2. Per Financial Service Provider:
+  1. FSP name: as displayed in 121-portal.
+  2. FSP name: as displayed in PA-app (where PA chooses this FSP)
+  3. List of attributes.
+3. Per attribute:
+  1. Attribute label: as displayed in PA-app
+  2. Placeholder value:
+  3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
+  4. Options: Create options in case of multiple choice question (answertype="dropdown")
+
 
