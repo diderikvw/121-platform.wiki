@@ -17,13 +17,15 @@ A User can have the following Roles:
 | Change password                        |       v         |                  |       v      |     v      |       v
 | Manage Aid Worker accounts             |                 |                  |       v      |            |       v
 | Open for Registration                  |                 |                  |       v      |            |       v
-| Import People Affected                 |                 |                  |       v      |            |       v
-| Import Registrations                   |                 |                  |       v      |            |       v
+| Import People Affected                 |                 |                  |       v      |     v      |       v
+| Import Registrations                   |                 |                  |       v      |     v      |       v
 | Export People Affected                 |                 |                  |       v      |            |       v
 | Export list: Selected for validation   |                 |                  |       v      |            |       v
 | Select for Validation                  |                 |                  |       v      |            |       v
 | Move to Inclusion                      |                 |                  |       v      |            |       v
-| Include                                |                 |                  |       v      |            |       v
+| Include in Inclusion phase             |                 |                  |       v      |            |       v
+| Include in Review Inclusion phase      |                 |                  |              |     v      |       v
+| Include in Payment phase               |                 |                  |              |     v      |       v
 | Reject                                 |                 |                  |       v      |            |       v
 | Move to Review Inclusion               |                 |                  |       v      |            |       v
 | Export list of duplicate phone numbers |                 |                  |       v      |            |       v
