@@ -40,7 +40,7 @@ A User can have the following Roles:
 
 | Permission                 | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | -------------------------- |-----------------| ---------------- | -----------  | ---------- | -------------
-| Download validation data   |                 |        v         |              |            |
-| Do validation              |                 |        v         |              |            |
-| Upload validation data     |                 |        v         |              |            |
+| Download validation data   |                 |        v         |              |            |       v
+| Do validation              |                 |        v         |              |            |       v
+| Upload validation data     |                 |        v         |              |            |       v
 
