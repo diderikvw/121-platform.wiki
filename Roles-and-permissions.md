@@ -44,3 +44,10 @@ A User can have the following Roles:
 | Do validation              |                 |        v         |              |            |       v
 | Upload validation data     |                 |        v         |              |            |       v
 
+
+## Permissions for functions called via API
+
+| Permission                           | View            | Field Validation | Run Program  | Handle PII | Administrator 
+| -------------------------------------|-----------------| ---------------- | -----------  | ---------- | -------------
+| Export monitoring data               |                 |                  |              |            |       v
+| Search registration by name or phone |                 |                  |              |            |       v
