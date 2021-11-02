@@ -14,27 +14,29 @@ A User can have the following Roles:
 | ---------------------------------      |-----------------| ---------------- | -----------  | ---------- | -------------
 | See all data in Portal except PII      |       v         |                  |       v      |     v      |       v
 | See PII                                |                 |                  |              |     v      |       v
+| Open detailed info per PA popup        |                 |                  |              |     v      |       v
+| Change PA details from popup           |                 |                  |              |     v      |       v
 | Change password                        |       v         |                  |       v      |     v      |       v
 | Manage Aid Worker accounts             |                 |                  |       v      |            |       v
 | Open for Registration                  |                 |                  |       v      |            |       v
 | Import People Affected                 |                 |                  |       v      |     v      |       v
 | Import Registrations                   |                 |                  |       v      |     v      |       v
-| Export People Affected                 |                 |                  |       v      |            |       v
-| Export list: Selected for validation   |                 |                  |       v      |            |       v
+| Export People Affected                 |                 |                  |              |     v      |       v
+| Export list: Selected for validation   |                 |                  |              |     v      |       v
 | Select for Validation                  |                 |                  |       v      |            |       v
 | Move to Inclusion                      |                 |                  |       v      |            |       v
-| Include in Inclusion phase             |                 |                  |       v      |            |       v
-| Include in Review Inclusion phase      |                 |                  |              |     v      |       v
-| Include in Payment phase               |                 |                  |              |     v      |       v
-| Reject                                 |                 |                  |       v      |            |       v
-| Move to Review Inclusion               |                 |                  |       v      |            |       v
+| Include                                |                 |                  |       v      |     v      |       v
+| Reject                                 |                 |                  |       v      |     v      |       v
+| Move to Review Inclusion               |                 |                  |       v      |     v      |       v
 | Export list of duplicate phone numbers |                 |                  |       v      |            |       v
-| Export Inclusion list                  |                 |                  |       v      |            |       v
-| Move to Payment                        |                 |                  |       v      |            |       v
-| Export list of payment data            |                 |                  |       v      |            |       v
-| Export list of unused vouchers         |                 |                  |       v      |            |       v
+| Export Inclusion list                  |                 |                  |              |     v      |       v
+| Move to Payment                        |                 |                  |              |     v      |       v
+| Export list of payment data            |                 |                  |              |     v      |       v
+| Export list of unused vouchers         |                 |                  |              |     v      |       v
 | Start payout now                       |                 |                  |       v      |            |       v
-| Send SMS                               |                 |                  |       v      |            |       v
+| Retry all failed payments              |                 |                  |       v      |            |       v
+| Retry single payment                   |                 |                  |       v      |     v      |       v
+| Send SMS                               |                 |                  |       v      |     v      |       v
 | Move to Evaluation                     |                 |                  |       v      |            |       v
 
 
@@ -42,6 +44,7 @@ A User can have the following Roles:
 
 | Permission                 | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | -------------------------- |-----------------| ---------------- | -----------  | ---------- | -------------
+| Change password            |                 |        v         |              |            |       v
 | Download validation data   |                 |        v         |              |            |       v
 | Do validation              |                 |        v         |              |            |       v
 | Upload validation data     |                 |        v         |              |            |       v
@@ -51,5 +54,11 @@ A User can have the following Roles:
 
 | Permission                           | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | -------------------------------------|-----------------| ---------------- | -----------  | ---------- | -------------
+| Create User                          |                 |                  |              |            |       v
 | Export monitoring data               |                 |                  |              |            |       v
 | Search registration by name or phone |                 |                  |              |            |       v
+| Update program (questions) data      |                 |                  |              |            |       v
+| Update instance data                 |                 |                  |              |            |       v
+| Update FSP (questions) data          |                 |                  |              |            |       v
+
+
