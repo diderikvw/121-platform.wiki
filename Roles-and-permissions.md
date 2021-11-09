@@ -37,6 +37,7 @@ A User can have the following Roles:
 | Retry all failed payments              |                 |                  |       v      |            |       v
 | Retry single payment                   |                 |                  |       v      |     v      |       v
 | Send SMS                               |                 |                  |       v      |     v      |       v
+| Export payment instructions            |                 |                  |              |     v      |       v
 | Move to Evaluation                     |                 |                  |       v      |            |       v
 
 
