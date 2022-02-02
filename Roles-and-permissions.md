@@ -13,7 +13,7 @@ A User can have the following Roles:
 | Permission                             | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | ---------------------------------      |-----------------| ---------------- | -----------  | ---------- | -------------
 | See all data in Portal except PII      |       v         |                  |       v      |     v      |       v
-| See PII                                |       v         |                  |              |     v      |       v
+| See PII & program custom attributes    |       v         |                  |              |     v      |       v
 | Open detailed info per PA popup        |                 |                  |              |     v      |       v
 | Change PA details from popup           |                 |                  |              |     v      |       v
 | Change own password                    |       v         |                  |       v      |     v      |       v
