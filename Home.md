@@ -5,6 +5,7 @@ Understanding the 121 Platform's Software Architecture:
 - [[Elementary Business Processes]]
 - [[Scenarios]]
 - [[Person Affected Status]]
+- [[Entity Relationship Diagram]]
 
 Testing:
 - [[End-to-end tests]]
