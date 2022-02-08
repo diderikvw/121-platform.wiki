@@ -6,7 +6,7 @@
 4. Download Postgres driver `postgresql-jdbc-42.3.2.jar` from https://jdbc.postgresql.org/download.html#supported
 5. Go to directory where `schemaspy-6.1.0.jar` is located
 6. Assuming that you have a server (host) running the 121 Platform with a database accessible from outside (i.e. not in a Docker container):
-6. Generate the documentation by running: `java -jar schemaspy-6.1.0.jar -t pgsql11 -db <databasename> -host <hostname> -port <portnumber> -s "121-service" -u <username> -pfp -dp postgresql-42.3.2.jar -o "outputdir"`
-7. In the output folder, open index.html in your browser
-8. You can inspect all tables and their relationships under 'Relationships' tab. You can also click any table under 'Tables' and see all its relationships with other tables.
-9. To make the ERD - instead of on test-vm - on your local database or any other database, change the database credentials accordingly.
+7. Generate the documentation by running: `java -jar schemaspy-6.1.0.jar -t pgsql11 -db <databasename> -host <hostname> -port <portnumber> -s "121-service" -u <username> -pfp -dp postgresql-42.3.2.jar -o "outputdir"`
+8. In the output folder, open index.html in your browser
+9. You can inspect all tables and their relationships under 'Relationships' tab. You can also click any table under 'Tables' and see all its relationships with other tables.
+10. To make the ERD - instead of on test-vm - on your local database or any other database, change the database credentials accordingly.
