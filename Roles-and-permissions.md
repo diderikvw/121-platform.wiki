@@ -59,6 +59,7 @@ A User can have the following Roles:
 | Export monitoring data               |                 |                  |              |            |       v
 | Search registration by name or phone |                 |                  |              |            |       v
 | Update program (questions) data      |                 |                  |              |            |       v
+| Update program custom attributes     |                 |                  |              |            |       v
 | Update instance data                 |                 |                  |              |            |       v
 | Update FSP (questions) data          |                 |                  |              |            |       v
 
