@@ -2,7 +2,7 @@ This page contains an overview of the Roles and their related Permissions. A Use
 
 A User can have the following Roles:
 
-- View: meant for Portal Users who are allowed to view non-Personally Identifiable Information (non-PII) only do not perform any actions.
+- View: meant for Portal Users who are allowed to view only and cannot perform any actions.
 - Field Validation: allows Users to use the Aid Worker App.
 - Run Program: meant for Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII.
 - Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
@@ -13,10 +13,10 @@ A User can have the following Roles:
 | Permission                             | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | ---------------------------------      |-----------------| ---------------- | -----------  | ---------- | -------------
 | See all data in Portal except PII      |       v         |                  |       v      |     v      |       v
-| See PII                                |                 |                  |              |     v      |       v
+| See PII                                |       v         |                  |              |     v      |       v
 | Open detailed info per PA popup        |                 |                  |              |     v      |       v
 | Change PA details from popup           |                 |                  |              |     v      |       v
-| Change password                        |       v         |                  |       v      |     v      |       v
+| Change own password                    |       v         |                  |       v      |     v      |       v
 | Manage Aid Worker accounts             |                 |                  |       v      |            |       v
 | Open for Registration                  |                 |                  |       v      |            |       v
 | Import People Affected                 |                 |                  |       v      |     v      |       v
@@ -33,11 +33,11 @@ A User can have the following Roles:
 | Move to Payment                        |                 |                  |              |     v      |       v
 | Export list of payment data            |                 |                  |              |     v      |       v
 | Export list of unused vouchers         |                 |                  |              |     v      |       v
-| Start payout now                       |                 |                  |       v      |            |       v
-| Retry all failed payments              |                 |                  |       v      |            |       v
+| Do (single) payment                    |                 |                  |       v      |            |       v
+| Retry (all) failed payments            |                 |                  |       v      |            |       v
 | Retry single payment                   |                 |                  |       v      |     v      |       v
-| Send SMS                               |                 |                  |       v      |     v      |       v
-| Export payment instructions            |                 |                  |              |     v      |       v
+| Send SMS/WhatsApp text-message         |                 |                  |       v      |     v      |       v
+| Export payment FSP-instructions        |                 |                  |              |     v      |       v
 | Move to Evaluation                     |                 |                  |       v      |            |       v
 
 
