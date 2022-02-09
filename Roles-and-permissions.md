@@ -1,6 +1,6 @@
 This page contains an overview of the Roles and their related Permissions. A User can have multiple Roles. See [[Actors]] for the types of Users.
 
-A User can have the following Roles:
+The following roles will be created by default:
 
 - View: meant for Portal Users who are allowed to view only and cannot perform any actions.
 - Field Validation: allows Users to use the Aid Worker App.
@@ -41,26 +41,157 @@ A User can have the following Roles:
 | Move to Evaluation                     |                 |                  |       v      |            |       v
 
 
+
 ## Permissions in the Aid Worker App
 
-| Permission                 | View            | Field Validation | Run Program  | Handle PII | Administrator 
-| -------------------------- |-----------------| ---------------- | -----------  | ---------- | -------------
-| Change password            |                 |        v         |              |            |       v
-| Download validation data   |                 |        v         |              |            |       v
-| Do validation              |                 |        v         |              |            |       v
-| Upload validation data     |                 |        v         |              |            |       v
-
+| Permission                           | View | Field Validation | Run Program | Handle PII | Administrator |
+| ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
+| Change password                      |      | v                |             |            | v             |
+| Download validation data             |      | v                |             |            | v             |
+| Do validation                        |      | v                |             |            | v             |
+| Upload validation data               |      | v                |             |            | v             |
+| Search registration by name or phone |      | v                |             | v          | v             |
 
 ## Permissions for functions called via API
 
-| Permission                           | View            | Field Validation | Run Program  | Handle PII | Administrator 
-| -------------------------------------|-----------------| ---------------- | -----------  | ---------- | -------------
-| Create User                          |                 |                  |              |            |       v
-| Export monitoring data               |                 |                  |              |            |       v
+| Permission                      | View | Field Validation | Run Program | Handle PII | Administrator |
+| ------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
+| Create User                     |      |                  |             |            | v             |
+| Export monitoring data          |      |                  |             |            | v             |
 | Search registration by name or phone |                 |                  |              |            |       v
-| Update program (questions) data      |                 |                  |              |            |       v
-| Update program custom attributes     |                 |                  |              |            |       v
-| Update instance data                 |                 |                  |              |            |       v
-| Update FSP (questions) data          |                 |                  |              |            |       v
+| Update program (questions) data |      |                  | v           |            | v             |
+| Update custom attributes data   |      |                  | v           |            | v             |
+| Update instance data            |      |                  | v           |            | v             |
+| Update FSP (questions) data     |      |                  |             | v          | v             |
+
+---
+
+## Available permissions in 121-system
+
+Below this table, you can find a description per permission
+
+| Permission                                    | View | Field Validation | Run Program | Handle PII | Administrator |
+| --------------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
+| InstanceUPDATE                                |      |                  | v           |            | v             |
+| ProgramCREATE                                 |      |                  | v           |            | v             |
+| ProgramUPDATE                                 |      |                  | v           |            | v             |
+| ProgramAllREAD                                | v    |                  | v           | v          | v             |
+| ProgramPhaseUPDATE                            |      |                  | v           |            | v             |
+| ProgramQuestionUPDATE                         |      |                  |             |            | v             |
+| ProgramCustomAttributeUPDATE                  |      |                  |             |            | v             |
+| ProgramMetricsREAD                            | v    |                  | v           | v          | v             |
+| FspUPDATE                                     |      |                  |             | v          | v             |
+| FspAttributeUPDATE                            |      |                  |             |            | v             |
+| PaymentREAD                                   | v    |                  | v           | v          | v             |
+| PaymentCREATE                                 |      |                  | v           | v          | v             |
+| PaymentFspInstructionREAD                     |      |                  |             | v          | v             |
+| PaymentTransactionREAD                        | v    |                  | v           | v          | v             |
+| PaymentVoucherREAD                            | v    |                  | v           | v          | v             |
+| PaymentVoucherInstructionUPDATE               |      |                  |             |            | v             |
+| RegistrationREAD                              | v    |                  | v           | v          | v             |
+| RegistrationCREATE                            |      |                  | v           | v          | v             |
+| RegistrationDELETE                            |      |                  | v           | v          | v             |
+| RegistrationAttributeUPDATE                   |      | v                | v           | v          | v             |
+| RegistrationReferenceIdSEARCH                 |      | v                |             |            | v             |
+| RegistrationFspREAD                           |      | v                |             |            | v             |
+| RegistrationFspUPDATE                         |      |                  |             | v          | v             |
+| RegistrationNotificationREAD                  | v    |                  |             | v          | v             |
+| RegistrationNotificationCREATE                |      |                  | v           | v          | v             |
+| RegistrationPersonalREAD                      | v    |                  |             | v          | v             |
+| RegistrationPersonalForValidationREAD         |      | v                |             |            | v             |
+| RegistrationPersonalEXPORT                    |      |                  |             | v          | v             |
+| RegistrationPersonalSEARCH                    |      | v                |             | v          | v             |
+| RegistrationPersonalUPDATE                    |      | v                |             | v          | v             |
+| RegistrationStatusSelectedForValidationUPDATE |      |                  | v           |            | v             |
+| RegistrationStatusNoLongerEligibleUPDATE      |      |                  |             | v          | v             |
+| RegistrationStatusIncludedUPDATE              |      |                  | v           | v          | v             |
+| RegistrationStatusRejectedUPDATE              |      |                  | v           | v          | v             |
+| RegistrationStatusInclusionEndedUPDATE        |      |                  | v           | v          | v             |
+| RegistrationStatusInvitedUPDATE               |      |                  |             | v          | v             |
+| RegistrationImportTemplateREAD                |      |                  | v           | v          | v             |
+| ActionREAD                                    | v    |                  | v           | v          | v             |
+| ActionCREATE                                  |      |                  | v           | v          | v             |
+| AidWorkerCREATE                               |      |                  | v           |            | v             |
+| AidWorkerDELETE                               |      |                  | v           |            | v             |
+| AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
+| RoleCREATE                                    |      |                  |             |            | v             |
 
 
+### Instances
+
+- InstanceUPDATE: Update instance
+
+### Programs
+
+- ProgramCREATE: Create a program
+- ProgramUPDATE: Update a program
+- ProgramAllREAD: Read overview of all programs
+- ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
+- ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
+- ProgramCustomAttributesUPDATE: Update custom attributes of program
+- ProgramMetricsREAD: Read program date for metrics/export
+
+### Financial service Provider(s)
+
+- FspUPDATE: Update a FSP (Financial Service Provider)
+- FspAttributeUPDATE: Update FSP attributes
+
+### Payment(s)
+
+- PaymentREAD: Read payment(s)
+- PaymentCREATE: Create payment instruction for FSP
+- PaymentFspInstructionREAD: Read payments instructions for past payment to post in Financial Service Provider Portal
+- PaymentTransactionREAD: Read single or all transaction(s)
+
+### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
+
+- PaymentVoucherREAD: Read balance of voucher & export voucher 
+- PaymentVoucherInstructionUPDATE: Update voucher instructions
+
+### Registration(s)
+
+- RegistrationREAD: Read all People Affected for program EXCLUDING personal data
+- RegistrationCREATE: Create set of registered PA's (import) & create set of PA's to invite (import)
+- RegistrationDELETE: Delete registrations
+- RegistrationAttributeUPDATE: Update attribute for registration
+- RegistrationReferenceIdSEARCH: Read reference ID by QR code
+- RegistrationFspREAD: Read FSP and attributes
+- RegistrationFspUPDATE: Update specific FSP and attributes
+- RegistratonNotificationREAD: Read message history
+- RegistratonNotificationCREATE: Create (and send) message to list of registrations
+
+### Registration(s) - Personal
+
+- RegistrationPersonalREAD: Read all People Affected for program INCLUDING personal data & get note for registration
+- RegistrationPersonalForValidationREAD: Read registration with prefilled answers & download all program answers
+- RegistrationPersonalEXPORT: Read a list of people for export
+- RegistrationPersonalSEARCH: Read registration by name and/or phone number for PM and Field Validation
+- RegistrationPersonalUPDATE: Update note for registration & issue validation
+
+### Registration(s) - Status
+
+- RegistrationStatusSelectedForValidationUPDATE: Update set of People Affected to Selected for validation
+- RegistrationStatusNoLongerEligibleUPDATE: Update set of People Affected to No longer eligible
+- RegistrationStatusIncludedUPDATE: Update set of People Affected to Included
+- RegistrationStatusRejectedUPDATE: Update set of People Affected to Rejected
+- RegistrationStatusInclusionEndedUPDATE: Update set of People Affected to Inclusion ended
+- RegistrationStatusInvitedUPDATE: Update set of PAs to Invited for registration
+
+### Registration(s) - Import
+
+- RegistrationImportTemplateREAD: Read a CSV template for importing registrations
+
+### Action(s)
+
+- ActionREAD: Read when certain actions were last taken in 121-portal
+- ActionCREATE: Save time of action taken in 121-portal
+
+### User(s)
+
+- AidWorkerCREATE: Create new Aid worker user
+- AidWorkerDELETE: Delete an Aid worker
+- AidWorkerProgramUPDATE: Update Aid worker to assign to program
+
+### Role(s)
+
+- RoleCREATE: Create new user role
