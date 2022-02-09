@@ -8,9 +8,15 @@ The following roles will be created by default:
 - Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
 - Administrator: meant for "technical IT people" who can do everything, including calling functions via the API for which no UI currently exists.
 
-## Permissions in the 121 Portal
+## Available features in 121-system
 
-| Permission                             | View            | Field Validation | Run Program  | Handle PII | Administrator 
+- Below is a list of features in 121, divided by interface, and to which roles they are accessible. 
+- Underneath that is a list of all permissions in 121, and which roles have these permissions.
+- TO DO: make a mapping from features to permissions.
+
+### Features in the 121 Portal
+
+| Features                               | View            | Field Validation | Run Program  | Handle PII | Administrator 
 | ---------------------------------      |-----------------| ---------------- | -----------  | ---------- | -------------
 | See all data in Portal except PII      |       v         |                  |       v      |     v      |       v
 | See PII                                |       v         |                  |              |     v      |       v
@@ -41,10 +47,9 @@ The following roles will be created by default:
 | Move to Evaluation                     |                 |                  |       v      |            |       v
 
 
+### Features in the Aid Worker App
 
-## Permissions in the Aid Worker App
-
-| Permission                           | View | Field Validation | Run Program | Handle PII | Administrator |
+| Features                             | View | Field Validation | Run Program | Handle PII | Administrator |
 | ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
 | Change password                      |      | v                |             |            | v             |
 | Download validation data             |      | v                |             |            | v             |
@@ -52,9 +57,10 @@ The following roles will be created by default:
 | Upload validation data               |      | v                |             |            | v             |
 | Search registration by name or phone |      | v                |             | v          | v             |
 
-## Permissions for functions called via API
 
-| Permission                      | View | Field Validation | Run Program | Handle PII | Administrator |
+### Features for functions called via API
+
+| Features                        | View | Field Validation | Run Program | Handle PII | Administrator |
 | ------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
 | Create User                     |      |                  |             |            | v             |
 | Export monitoring data          |      |                  |             |            | v             |
