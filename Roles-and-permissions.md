@@ -37,6 +37,8 @@ The following roles will be created by default:
 | Send SMS                               |      |                  | v           | v          | v             |
 | Export payment instructions            |      |                  |             | v          | v             |
 
+
+
 ## Permissions in the Aid Worker App
 
 | Permission                           | View | Field Validation | Run Program | Handle PII | Administrator |
@@ -54,14 +56,62 @@ The following roles will be created by default:
 | Create User                     |      |                  |             |            | v             |
 | Export monitoring data          |      |                  |             |            | v             |
 | Update program (questions) data |      |                  | v           |            | v             |
+| Update custom attributes data   |      |                  | v           |            | v             |
 | Update instance data            |      |                  | v           |            | v             |
 | Update FSP (questions) data     |      |                  |             | v          | v             |
 
 ---
 
-Below you can find an overview of the permissions a role can have with corresponding explanation.
+## Available permissions in 121-system
 
-## Available permissions
+Below this table, you can find a description per permission
+
+| Permission                                    | View | Field Validation | Run Program | Handle PII | Administrator |
+| --------------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
+| InstanceUPDATE                                |      |                  | v           |            | v             |
+| ProgramCREATE                                 |      |                  | v           |            | v             |
+| ProgramUPDATE                                 |      |                  | v           |            | v             |
+| ProgramAllREAD                                | v    |                  | v           | v          | v             |
+| ProgramPhaseUPDATE                            |      |                  | v           |            | v             |
+| ProgramQuestionUPDATE                         |      |                  |             |            | v             |
+| ProgramCustomAttributeUPDATE                  |      |                  |             |            | v             |
+| ProgramMetricsREAD                            | v    |                  | v           | v          | v             |
+| FspUPDATE                                     |      |                  |             | v          | v             |
+| FspAttributeUPDATE                            |      |                  |             |            | v             |
+| PaymentREAD                                   | v    |                  | v           | v          | v             |
+| PaymentCREATE                                 |      |                  | v           | v          | v             |
+| PaymentFspInstructionREAD                     |      |                  |             | v          | v             |
+| PaymentTransactionREAD                        | v    |                  | v           | v          | v             |
+| PaymentVoucherREAD                            | v    |                  | v           | v          | v             |
+| PaymentVoucherInstructionUPDATE               |      |                  |             |            | v             |
+| RegistrationREAD                              | v    |                  | v           | v          | v             |
+| RegistrationCREATE                            |      |                  | v           | v          | v             |
+| RegistrationDELETE                            |      |                  | v           | v          | v             |
+| RegistrationAttributeUPDATE                   |      | v                | v           | v          | v             |
+| RegistrationReferenceIdSEARCH                 |      | v                |             |            | v             |
+| RegistrationFspREAD                           |      | v                |             |            | v             |
+| RegistrationFspUPDATE                         |      |                  |             | v          | v             |
+| RegistrationNotificationREAD                  | v    |                  |             | v          | v             |
+| RegistrationNotificationCREATE                |      |                  | v           | v          | v             |
+| RegistrationPersonalREAD                      | v    |                  |             | v          | v             |
+| RegistrationPersonalForValidationREAD         |      | v                |             |            | v             |
+| RegistrationPersonalEXPORT                    |      |                  |             | v          | v             |
+| RegistrationPersonalSEARCH                    |      | v                |             | v          | v             |
+| RegistrationPersonalUPDATE                    |      | v                |             | v          | v             |
+| RegistrationStatusSelectedForValidationUPDATE |      |                  | v           |            | v             |
+| RegistrationStatusNoLongerEligibleUPDATE      |      |                  |             | v          | v             |
+| RegistrationStatusIncludedUPDATE              |      |                  | v           | v          | v             |
+| RegistrationStatusRejectedUPDATE              |      |                  | v           | v          | v             |
+| RegistrationStatusInclusionEndedUPDATE        |      |                  | v           | v          | v             |
+| RegistrationStatusInvitedUPDATE               |      |                  |             | v          | v             |
+| RegistrationImportTemplateREAD                |      |                  | v           | v          | v             |
+| ActionREAD                                    | v    |                  | v           | v          | v             |
+| ActionCREATE                                  |      |                  | v           | v          | v             |
+| AidWorkerCREATE                               |      |                  | v           |            | v             |
+| AidWorkerDELETE                               |      |                  | v           |            | v             |
+| AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
+| RoleCREATE                                    |      |                  |             |            | v             |
+
 
 ### Instances
 
@@ -71,8 +121,10 @@ Below you can find an overview of the permissions a role can have with correspon
 
 - ProgramCREATE: Create a program
 - ProgramUPDATE: Update a program
+- ProgramAllREAD: Read overview of all programs
 - ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
-- ProgramQuestionUPDATE: Update question of program
+- ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
+- ProgramCustomAttributesUPDATE: Update custom attributes of program
 - ProgramMetricsREAD: Read program date for metrics/export
 
 ### Financial service Provider(s)
@@ -87,9 +139,9 @@ Below you can find an overview of the permissions a role can have with correspon
 - PaymentFspInstructionREAD: Read payments instructions for past payment to post in Financial Service Provider Portal
 - PaymentTransactionREAD: Read single or all transaction(s)
 
-### Payment(s) - Voucher(s)
+### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
 
-- PaymentVoucherREAD: Read balance of voucher & export voucher
+- PaymentVoucherREAD: Read balance of voucher & export voucher 
 - PaymentVoucherInstructionUPDATE: Update voucher instructions
 
 ### Registration(s)
@@ -114,12 +166,12 @@ Below you can find an overview of the permissions a role can have with correspon
 
 ### Registration(s) - Status
 
-- RegistrationStatusSelectedForValidationUPDATE: Update set of People Affected for validation
+- RegistrationStatusSelectedForValidationUPDATE: Update set of People Affected to Selected for validation
 - RegistrationStatusNoLongerEligibleUPDATE: Update set of People Affected to No longer eligible
 - RegistrationStatusIncludedUPDATE: Update set of People Affected to Included
 - RegistrationStatusRejectedUPDATE: Update set of People Affected to Rejected
 - RegistrationStatusInclusionEndedUPDATE: Update set of People Affected to Inclusion ended
-- RegistrationStatusInvitedUPDATE: Update set of PAs to invite for registration
+- RegistrationStatusInvitedUPDATE: Update set of PAs to Invited for registration
 
 ### Registration(s) - Import
 
@@ -127,8 +179,8 @@ Below you can find an overview of the permissions a role can have with correspon
 
 ### Action(s)
 
-- ActionREAD: Read latest action
-- ActionCREATE: Create action
+- ActionREAD: Read when certain actions were last taken in 121-portal
+- ActionCREATE: Save time of action taken in 121-portal
 
 ### User(s)
 
