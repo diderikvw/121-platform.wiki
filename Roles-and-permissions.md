@@ -8,7 +8,27 @@ The following roles will be created by default:
 - Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
 - Administrator: meant for "technical IT people" who can do everything, including calling functions via the API for which no UI currently exists.
 
-## Permissions in the 121 Portal
+# Permissions in the 121 Portal
+
+NOTE: Administrator has all permissions mentioned.
+
+## Pages
+
+#### Dashboard
+
+#### Aidworkers
+
+#### Design
+
+#### Registration & Validation
+
+#### Inclusion
+
+#### Review Inclusion
+
+#### Payment
+
+#### Evaluation
 
 | Permission                             | View | Field Validation | Run Program | Handle PII | Administrator |
 | -------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
@@ -36,8 +56,6 @@ The following roles will be created by default:
 | Retry single payment                   |      |                  | v           | v          | v             |
 | Send SMS                               |      |                  | v           | v          | v             |
 | Export payment instructions            |      |                  |             | v          | v             |
-
-
 
 ## Permissions in the Aid Worker App
 
@@ -112,7 +130,6 @@ Below this table, you can find a description per permission
 | AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
 | RoleCREATE                                    |      |                  |             |            | v             |
 
-
 ### Instances
 
 - InstanceUPDATE: Update instance
@@ -141,7 +158,7 @@ Below this table, you can find a description per permission
 
 ### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
 
-- PaymentVoucherREAD: Read balance of voucher & export voucher 
+- PaymentVoucherREAD: Read balance of voucher & export voucher
 - PaymentVoucherInstructionUPDATE: Update voucher instructions
 
 ### Registration(s)
