@@ -10,46 +10,98 @@ The following roles will be created by default:
 
 ## Available features in 121-system
 
-- Below is a list of features in 121, divided by interface, and to which roles they are accessible. 
+- Below is a list of features in 121, divided by interface, and to which roles they are accessible.
 - Underneath that is a list of all permissions in 121, and which roles have these permissions.
 - TO DO: make a mapping from features to permissions.
 
 ### Features in the 121 Portal
 
-| Features                               | View            | Field Validation | Run Program  | Handle PII | Administrator 
-| ---------------------------------      |-----------------| ---------------- | -----------  | ---------- | -------------
-| See all data in Portal except PII      |       v         |                  |       v      |     v      |       v
-| See PII                                |       v         |                  |              |     v      |       v
-| Open detailed info per PA popup        |                 |                  |              |     v      |       v
-| Change PA details from popup           |                 |                  |              |     v      |       v
-| Change own password                    |       v         |                  |       v      |     v      |       v
-| Manage Aid Worker accounts             |                 |                  |       v      |            |       v
-| Open for Registration                  |                 |                  |       v      |            |       v
-| Import People Affected                 |                 |                  |       v      |     v      |       v
-| Import Registrations                   |                 |                  |       v      |     v      |       v
-| Export People Affected                 |                 |                  |              |     v      |       v
-| Export list: Selected for validation   |                 |                  |              |     v      |       v
-| Select for Validation                  |                 |                  |       v      |            |       v
-| Move to Inclusion                      |                 |                  |       v      |            |       v
-| Include                                |                 |                  |       v      |     v      |       v
-| Reject                                 |                 |                  |       v      |     v      |       v
-| Move to Review Inclusion               |                 |                  |       v      |     v      |       v
-| Export list of duplicate phone numbers |                 |                  |       v      |            |       v
-| Export Inclusion list                  |                 |                  |              |     v      |       v
-| Move to Payment                        |                 |                  |              |     v      |       v
-| Export list of payment data            |                 |                  |              |     v      |       v
-| Export list of unused vouchers         |                 |                  |              |     v      |       v
-| Do (single) payment                    |                 |                  |       v      |            |       v
-| Retry (all) failed payments            |                 |                  |       v      |            |       v
-| Retry single payment                   |                 |                  |       v      |     v      |       v
-| Send SMS/WhatsApp text-message         |                 |                  |       v      |     v      |       v
-| Export payment FSP-instructions        |                 |                  |              |     v      |       v
-| Move to Evaluation                     |                 |                  |       v      |            |       v
-
+| Features                               | View | Field Validation | Run Program | Handle PII | Administrator |
+| -------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
+| See all data in Portal except PII      | v    |                  | v           | v          | v             |
+| See PII                                | v    |                  |             | v          | v             |
+| Open detailed info per PA popup        |      |                  |             | v          | v             |
+| Change PA details from popup           |      |                  |             | v          | v             |
+| Change own password                    | v    |                  | v           | v          | v             |
+| Manage Aid Worker accounts             |      |                  | v           |            | v             |
+| Open for Registration                  |      |                  | v           |            | v             |
+| Import People Affected                 |      |                  | v           | v          | v             |
+| Import Registrations                   |      |                  | v           | v          | v             |
+| Export People Affected                 |      |                  |             | v          | v             |
+| Export list: Selected for validation   |      |                  |             | v          | v             |
+| Select for Validation                  |      |                  | v           |            | v             |
+| Move to Inclusion                      |      |                  | v           |            | v             |
+| Include                                |      |                  | v           | v          | v             |
+| Reject                                 |      |                  | v           | v          | v             |
+| Move to Review Inclusion               |      |                  | v           | v          | v             |
+| Export list of duplicate phone numbers |      |                  | v           |            | v             |
+| Export Inclusion list                  |      |                  |             | v          | v             |
+| Move to Payment                        |      |                  |             | v          | v             |
+| Export list of payment data            |      |                  |             | v          | v             |
+| Export list of unused vouchers         |      |                  |             | v          | v             |
+| Do (single) payment                    |      |                  | v           |            | v             |
+| Retry (all) failed payments            |      |                  | v           |            | v             |
+| Retry single payment                   |      |                  | v           | v          | v             |
+| Send SMS/WhatsApp text-message         |      |                  | v           | v          | v             |
+| Export payment FSP-instructions        |      |                  |             | v          | v             |
+| Move to Evaluation                     |      |                  | v           |            | v             |
 
 ### Features in the Aid Worker App
 
-| Features                             | View | Field Validation | Run Program | Handle PII | Administrator |
+| Features | View | Field Validation | Run Program | Handle PII | Administrator |
+
+# Permissions in the 121 Portal
+
+NOTE: Administrator has all permissions mentioned.
+
+## Pages
+
+#### Dashboard
+
+#### Aidworkers
+
+#### Design
+
+#### Registration & Validation
+
+#### Inclusion
+
+#### Review Inclusion
+
+#### Payment
+
+#### Evaluation
+
+| Permission                             | View | Field Validation | Run Program | Handle PII | Administrator |
+| -------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
+| See all data in Portal except PII      | v    |                  | v           | v          | v             |
+| See PII                                | v    |                  |             | v          | v             |
+| Open detailed info per PA popup        | v    |                  |             | v          | v             |
+| Change PA details from popup           |      | v                |             | v          | v             |
+| Change own password                    | v    | v                | v           | v          | v             |
+| Manage Aid Worker accounts             |      |                  | v           |            | v             |
+| Open for Registration                  |      |                  | v           |            | v             |
+| Import People Affected                 |      |                  | v           | v          | v             |
+| Import Registrations                   |      |                  | v           | v          | v             |
+| Export People Affected                 |      |                  |             | v          | v             |
+| Move to Next phase                     |      |                  |             | v          | v             |
+| Export list: Selected for validation   |      |                  |             | v          | v             |
+| Select for Validation                  |      |                  | v           |            | v             |
+| Include                                |      |                  | v           | v          | v             |
+| Reject                                 |      |                  | v           | v          | v             |
+| Export list of duplicate phone numbers |      |                  |             | v          | v             |
+| Export Inclusion list                  |      |                  |             | v          | v             |
+| Export list of payment data            |      |                  |             | v          | v             |
+| Export list of unused vouchers         |      |                  |             | v          | v             |
+| Start payout now                       |      |                  | v           | v          | v             |
+| Retry all failed payments              |      |                  | v           | v          | v             |
+| Retry single payment                   |      |                  | v           | v          | v             |
+| Send SMS                               |      |                  | v           | v          | v             |
+| Export payment instructions            |      |                  |             | v          | v             |
+
+## Permissions in the Aid Worker App
+
+| Permission                           | View | Field Validation | Run Program | Handle PII | Administrator |
 | ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
 | Change password                      |      | v                |             |            | v             |
 | Download validation data             |      | v                |             |            | v             |
@@ -57,18 +109,17 @@ The following roles will be created by default:
 | Upload validation data               |      | v                |             |            | v             |
 | Search registration by name or phone |      | v                |             | v          | v             |
 
-
 ### Features for functions called via API
 
-| Features                        | View | Field Validation | Run Program | Handle PII | Administrator |
-| ------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| Create User                     |      |                  |             |            | v             |
-| Export monitoring data          |      |                  |             |            | v             |
-| Search registration by name or phone |                 |                  |              |            |       v
-| Update program (questions) data |      |                  | v           |            | v             |
-| Update custom attributes data   |      |                  | v           |            | v             |
-| Update instance data            |      |                  | v           |            | v             |
-| Update FSP (questions) data     |      |                  |             | v          | v             |
+| Features                             | View | Field Validation | Run Program | Handle PII | Administrator |
+| ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
+| Create User                          |      |                  |             |            | v             |
+| Export monitoring data               |      |                  |             |            | v             |
+| Search registration by name or phone |      |                  |             |            | v             |
+| Update program (questions) data      |      |                  | v           |            | v             |
+| Update custom attributes data        |      |                  | v           |            | v             |
+| Update instance data                 |      |                  | v           |            | v             |
+| Update FSP (questions) data          |      |                  |             | v          | v             |
 
 ---
 
@@ -122,7 +173,6 @@ Below this table, you can find a description per permission
 | AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
 | RoleCREATE                                    |      |                  |             |            | v             |
 
-
 ### Instances
 
 - InstanceUPDATE: Update instance
@@ -151,7 +201,7 @@ Below this table, you can find a description per permission
 
 ### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
 
-- PaymentVoucherREAD: Read balance of voucher & export voucher 
+- PaymentVoucherREAD: Read balance of voucher & export voucher
 - PaymentVoucherInstructionUPDATE: Update voucher instructions
 
 ### Registration(s)
