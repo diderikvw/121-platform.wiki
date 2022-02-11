@@ -111,7 +111,11 @@ Below are lists of features per page and their corresponding permission and defa
 
 ## Permissions in the Aid Worker App
 
+NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
+
 ### Pages
+
+Below are lists of features per page and their corresponding permission and default roles.
 
 ##### Validation
 
@@ -128,17 +132,19 @@ Below are lists of features per page and their corresponding permission and defa
 | --------------- | ------------- | ---- | ---------------- | ----------- | ---------- |
 | Change password | N.A.          |      | v                |             |            |
 
-### Features for functions called via API
+## Features for functions called via API
 
-| Features                             | View | Field Validation | Run Program | Handle PII | Administrator |
-| ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
-| Create User                          |      |                  |             |            | v             |
-| Export monitoring data               |      |                  |             |            | v             |
-| Search registration by name or phone |      |                  |             |            | v             |
-| Update program (questions) data      |      |                  | v           |            | v             |
-| Update custom attributes data        |      |                  | v           |            | v             |
-| Update instance data                 |      |                  | v           |            | v             |
-| Update FSP (questions) data          |      |                  |             | v          | v             |
+NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
+
+| Features                             | Permission(s) | View | Field Validation | Run Program | Handle PII |
+| ------------------------------------ | ------------- | ---- | ---------------- | ----------- | ---------- |
+| Create User                          |               |      |                  |             |            |
+| Export monitoring data               |               | v    |                  | v           | v          |
+| Search registration by name or phone |               |      |                  |             |            |
+| Update program (questions) data      |               |      |                  | v           |            |
+| Update custom attributes data        |               |      |                  | v           |            |
+| Update instance data                 |               |      |                  | v           |            |
+| Update FSP (questions) data          |               |      |                  |             | v          |
 
 ---
 
