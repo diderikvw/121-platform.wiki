@@ -136,15 +136,15 @@ Below are lists of features per page and their corresponding permission and defa
 
 NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
 
-| Features                             | Permission(s) | View | Field Validation | Run Program | Handle PII |
-| ------------------------------------ | ------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                          |               |      |                  |             |            |
-| Export monitoring data               |               | v    |                  | v           | v          |
-| Search registration by name or phone |               |      |                  |             |            |
-| Update program (questions) data      |               |      |                  | v           |            |
-| Update custom attributes data        |               |      |                  | v           |            |
-| Update instance data                 |               |      |                  | v           |            |
-| Update FSP (questions) data          |               |      |                  |             | v          |
+| Features                             | Permission(s)                | View | Field Validation | Run Program | Handle PII |
+| ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Create User                          |                              |      |                  |             |            |
+| Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
+| Search registration by name or phone |                              |      |                  |             |            |
+| Update program (questions) data      | ProgramQuestionUPDATE        |      |                  | v           |            |
+| Update custom attributes data        | ProgramCustomAttributeUPDATE |      |                  | v           |            |
+| Update instance data                 | InstanceUPDATE               |      |                  | v           |            |
+| Update FSP (questions) data          | FspAttributeUPDATE           |      |                  |             | v          |
 
 ---
 
