@@ -12,92 +12,100 @@ The following roles will be created by default:
 
 - Below is a list of features in 121, divided by interface, and to which roles they are accessible.
 - Underneath that is a list of all permissions in 121, and which roles have these permissions.
-- TO DO: make a mapping from features to permissions.
 
-### Features in the 121 Portal
+## Permissions in the 121 Portal
 
-| Features                               | View | Field Validation | Run Program | Handle PII | Administrator |
-| -------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| See all data in Portal except PII      | v    |                  | v           | v          | v             |
-| See PII                                | v    |                  |             | v          | v             |
-| Open detailed info per PA popup        |      |                  |             | v          | v             |
-| Change PA details from popup           |      |                  |             | v          | v             |
-| Change own password                    | v    |                  | v           | v          | v             |
-| Manage Aid Worker accounts             |      |                  | v           |            | v             |
-| Open for Registration                  |      |                  | v           |            | v             |
-| Import People Affected                 |      |                  | v           | v          | v             |
-| Import Registrations                   |      |                  | v           | v          | v             |
-| Export People Affected                 |      |                  |             | v          | v             |
-| Export list: Selected for validation   |      |                  |             | v          | v             |
-| Select for Validation                  |      |                  | v           |            | v             |
-| Move to Inclusion                      |      |                  | v           |            | v             |
-| Include                                |      |                  | v           | v          | v             |
-| Reject                                 |      |                  | v           | v          | v             |
-| Move to Review Inclusion               |      |                  | v           | v          | v             |
-| Export list of duplicate phone numbers |      |                  | v           |            | v             |
-| Export Inclusion list                  |      |                  |             | v          | v             |
-| Move to Payment                        |      |                  |             | v          | v             |
-| Export list of payment data            |      |                  |             | v          | v             |
-| Export list of unused vouchers         |      |                  |             | v          | v             |
-| Do (single) payment                    |      |                  | v           |            | v             |
-| Retry (all) failed payments            |      |                  | v           |            | v             |
-| Retry single payment                   |      |                  | v           | v          | v             |
-| Send SMS/WhatsApp text-message         |      |                  | v           | v          | v             |
-| Export payment FSP-instructions        |      |                  |             | v          | v             |
-| Move to Evaluation                     |      |                  | v           |            | v             |
+NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
 
-### Features in the Aid Worker App
+### Pages
 
-| Features | View | Field Validation | Run Program | Handle PII | Administrator |
+##### Dashboard
 
-# Permissions in the 121 Portal
+| Features                  | Permission         | View | Field Validation | Run Program | Handle PII |
+| ------------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
+| See data in table         | ProgramMetricsREAD | v    |                  | v           | v          |
+| See payment data in table | PaymentREAD        | v    |                  | v           | v          |
 
-NOTE: Administrator has all permissions mentioned.
+##### Aidworkers
 
-## Pages
+| Features               | Permission(s)                           | View | Field Validation | Run Program | Handle PII |
+| ---------------------- | --------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| See current aidworkers | ProgramMetricsREAD                      | v    |                  | v           | v          |
+| Add new aidworkers     | AidWorkerCREATE, AidWorkerProgramUPDATE |      |                  | v           |            |
+| Delete aidworkers      | AidWorkerDELETE                         |      |                  | v           |            |
 
-#### Dashboard
+##### Design
 
-#### Aidworkers
+| Features              | Permission(s)      | View | Field Validation | Run Program | Handle PII |
+| --------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
+| See program details   | ProgramMetricsREAD | v    |                  | v           | v          |
+| Open for registration | ProgramPhaseUPDATE |      |                  | v           |            |
 
-#### Design
+##### Registration & Validation
 
-#### Registration & Validation
+| Features                        | Permission(s)                                      | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | -------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Import PAs                      | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
+| Import registrations            | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
+| Export PAs                      | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Export Selected for validation  | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Move to inclusion               | ProgramPhaseUPDATE                                 |      |                  | v           |            |
+| Change Allow new registrations  | ProgramUPDATE                                      |      |                  | v           |            |
+| Invite for registration         | RegistrationStatusInvitedUPDATE                    |      |                  |             | v          |
+| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           |      |                  |             | v          |
+| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      |      |                  |             | v          |
+| Send message to PAs             | RegistrationNotificationCREATE                     |      |                  | v           | v          |
+| Delete PA                       | RegistrationDELETE                                 |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                                   | v    |                  | v           | v          |
+| Open detailed info per PA popup | RegistrationPersonalREAD                           | v    |                  |             | v          |
+| Change PA attributes from popup | RegistrationAttributeUPDATE                        |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         |      | v                |             | v          |
 
-#### Inclusion
+##### Inclusion
 
-#### Review Inclusion
+| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
+| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
+| Change PA attributes from popup | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
+| Move to Review inclusion        | ProgramPhaseUPDATE               |      |                  | v           |            |
 
-#### Payment
+##### Review Inclusion
 
-#### Evaluation
+| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Export list of duplicates       | RegistrationPersonalEXPORT       |      |                  |             | v          |
+| Export inclusion list           | RegistrationPersonalEXPORT       |      |                  |             | v          |
+| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
+| Reject from program             | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
+| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
+| Change PA attributes from popup | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
+| Move to payment                 | ProgramPhaseUPDATE               |      |                  | v           |            |
 
-| Permission                             | View | Field Validation | Run Program | Handle PII | Administrator |
-| -------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| See all data in Portal except PII      | v    |                  | v           | v          | v             |
-| See PII                                | v    |                  |             | v          | v             |
-| Open detailed info per PA popup        | v    |                  |             | v          | v             |
-| Change PA details from popup           |      | v                |             | v          | v             |
-| Change own password                    | v    | v                | v           | v          | v             |
-| Manage Aid Worker accounts             |      |                  | v           |            | v             |
-| Open for Registration                  |      |                  | v           |            | v             |
-| Import People Affected                 |      |                  | v           | v          | v             |
-| Import Registrations                   |      |                  | v           | v          | v             |
-| Export People Affected                 |      |                  |             | v          | v             |
-| Move to Next phase                     |      |                  |             | v          | v             |
-| Export list: Selected for validation   |      |                  |             | v          | v             |
-| Select for Validation                  |      |                  | v           |            | v             |
-| Include                                |      |                  | v           | v          | v             |
-| Reject                                 |      |                  | v           | v          | v             |
-| Export list of duplicate phone numbers |      |                  |             | v          | v             |
-| Export Inclusion list                  |      |                  |             | v          | v             |
-| Export list of payment data            |      |                  |             | v          | v             |
-| Export list of unused vouchers         |      |                  |             | v          | v             |
-| Start payout now                       |      |                  | v           | v          | v             |
-| Retry all failed payments              |      |                  | v           | v          | v             |
-| Retry single payment                   |      |                  | v           | v          | v             |
-| Send SMS                               |      |                  | v           | v          | v             |
-| Export payment instructions            |      |                  |             | v          | v             |
+##### Payment
+
+| Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| See payment data                | PaymentTransactionREAD                                          | v    |                  | v           | v          |
+| Include in program              | RegistrationStatusIncludedUPDATE                                |      |                  | v           | v          |
+| Reject from program             | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
+| Send message to PAs             | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
+| Export Report                   | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
+| Do payment #..                  | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                                                | v    |                  | v           | v          |
+| Change PA attributes from popup | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
+| Move to evaluation              | ProgramPhaseUPDATE                                              |      |                  | v           |            |
+
+##### Evaluation
+
+| Features | Permission(s) | View | Field Validation | Run Program | Handle PII |
+| -------- | ------------- | ---- | ---------------- | ----------- | ---------- |
+| N.A.     |               |      |                  |             |            |
 
 ## Permissions in the Aid Worker App
 
