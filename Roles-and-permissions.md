@@ -19,6 +19,8 @@ NOTE: The administrator role is omitted in the overviews because it has all perm
 
 ### Pages
 
+Below are lists of features per page and their corresponding permission and default roles.
+
 ##### Dashboard
 
 | Features                  | Permission         | View | Field Validation | Run Program | Handle PII |
@@ -109,13 +111,22 @@ NOTE: The administrator role is omitted in the overviews because it has all perm
 
 ## Permissions in the Aid Worker App
 
-| Permission                           | View | Field Validation | Run Program | Handle PII | Administrator |
-| ------------------------------------ | ---- | ---------------- | ----------- | ---------- | ------------- |
-| Change password                      |      | v                |             |            | v             |
-| Download validation data             |      | v                |             |            | v             |
-| Do validation                        |      | v                |             |            | v             |
-| Upload validation data               |      | v                |             |            | v             |
-| Search registration by name or phone |      | v                |             | v          | v             |
+### Pages
+
+##### Validation
+
+| Features                 | Permission(s)                                                        | View | Field Validation | Run Program | Handle PII |
+| ------------------------ | -------------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Download validation data | RegistrationPersonalForValidationREAD                                |      | v                |             |            |
+| Find PA by QR-code       | RegistrationReferenceIdSEARCH, RegistrationPersonalForValidationREAD |      | v                |             |            |
+| Find PA by phonenumber   | RegistrationPersonalSEARCH, RegistrationPersonalForValidationREAD    |      | v                |             |            |
+| Upload validation data   | RegistrationPersonalUPDATE, RegistrationAttributeUPDATE              |      | v                |             | v          |
+
+##### Account
+
+| Features        | Permission(s) | View | Field Validation | Run Program | Handle PII |
+| --------------- | ------------- | ---- | ---------------- | ----------- | ---------- |
+| Change password | N.A.          |      | v                |             |            |
 
 ### Features for functions called via API
 
