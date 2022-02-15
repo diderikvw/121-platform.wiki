@@ -10,16 +10,11 @@ The following roles will be created by default:
 
 ## Available features in 121-system
 
-- Below is a list of features in 121, divided by interface, and to which roles they are accessible.
-- Underneath that is a list of all permissions in 121, and which roles have these permissions.
+- Below is a list of features in 121, divided by interface and page and their corresponding permissions and default roles access.
+- Underneath that is a list of all available permissions in 121, including a more detailed description.
+- NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
 
-## Permissions in the 121 Portal
-
-NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
-
-### Pages
-
-Below are lists of features per page and their corresponding permission and default roles.
+### Features in 121 Portal
 
 ##### Dashboard
 
@@ -105,17 +100,9 @@ Below are lists of features per page and their corresponding permission and defa
 
 ##### Evaluation
 
-| Features | Permission(s) | View | Field Validation | Run Program | Handle PII |
-| -------- | ------------- | ---- | ---------------- | ----------- | ---------- |
-| N.A.     |               |      |                  |             |            |
+N.A.
 
-## Permissions in the Aid Worker App
-
-NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
-
-### Pages
-
-Below are lists of features per page and their corresponding permission and default roles.
+### Features in Aid Worker App
 
 ##### Validation
 
@@ -132,15 +119,12 @@ Below are lists of features per page and their corresponding permission and defa
 | --------------- | ------------- | ---- | ---------------- | ----------- | ---------- |
 | Change password | N.A.          |      | v                |             |            |
 
-## Features for functions called via API
-
-NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
+### Features for functions called via API
 
 | Features                             | Permission(s)                | View | Field Validation | Run Program | Handle PII |
 | ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                          |                              |      |                  |             |            |
+| Create User                          | AidworkerCREATE              |      |                  |             |            |
 | Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Search registration by name or phone |                              |      |                  |             |            |
 | Update program (questions) data      | ProgramQuestionUPDATE        |      |                  | v           |            |
 | Update custom attributes data        | ProgramCustomAttributeUPDATE |      |                  | v           |            |
 | Update instance data                 | InstanceUPDATE               |      |                  | v           |            |
@@ -148,7 +132,7 @@ NOTE: The administrator role is omitted in the overviews because it has all perm
 
 ---
 
-## Available permissions in 121-system
+## All available permissions in 121-system
 
 Below this table, you can find a description per permission
 
