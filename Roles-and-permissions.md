@@ -123,7 +123,7 @@ N.A.
 
 | Features                             | Permission(s)                | View | Field Validation | Run Program | Handle PII |
 | ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                          | AidworkerCREATE              |      |                  |             |            |
+| Create User                          | AidworkerCREATE              |      |                  | v           |            |
 | Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
 | Update program (questions) data      | ProgramQuestionUPDATE        |      |                  | v           |            |
 | Update custom attributes data        | ProgramCustomAttributeUPDATE |      |                  | v           |            |
