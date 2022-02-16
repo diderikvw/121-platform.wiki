@@ -1,0 +1,14 @@
+This software architecture section focuses on a selected range of topics. It only focuses on components/scenarios/topics/etc. that are most relevant, which makes the value of maintaining it outweigh the costs.
+
+The intended audience is at the moment mostly the 121 Development Team itself, to enable the development process. But the content is definitely relevant to any party with a technical or conceptual interest in the 121-platform.
+
+Understanding of UML diagrams and terminology is assumed.
+
+Software architecture topics
+- [[Requirements]]
+- [[Actors]]
+- [[Business Processes]]
+- [[Elementary Business Processes]]
+- [[Scenarios]]
+- [[Person Affected Status]]
+- [[Entity Relationship Diagram]]
