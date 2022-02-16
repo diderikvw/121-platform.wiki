@@ -125,10 +125,11 @@ N.A.
 | ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
 | Create User                          | AidworkerCREATE              |      |                  | v           |            |
 | Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Update program (questions) data      | ProgramQuestionUPDATE        |      |                  |             |            |
-| Update custom attributes data        | ProgramCustomAttributeUPDATE |      |                  |             |            |
+| Update program questions             | ProgramQuestionUPDATE        |      |                  |             |            |
+| Update custom attributes             | ProgramCustomAttributeUPDATE |      |                  |             |            |
 | Update instance data                 | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP (questions) data          | FspAttributeUPDATE           |      |                  |             |            |
+| Update FSP questions                 | FspAttributeUPDATE           |      |                  |             |            |
+| Update FSP                           | FspUPDATE                    |      |                  |             |            |
 
 ---
 
