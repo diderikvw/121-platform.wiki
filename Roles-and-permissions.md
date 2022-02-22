@@ -54,8 +54,9 @@ The following roles will be created by default:
 | Send message to PAs             | RegistrationNotificationCREATE                     |      |                  | v           | v          |
 | Delete PA                       | RegistrationDELETE                                 |      |                  | v           | v          |
 | See PA table                    | RegistrationREAD                                   | v    |                  | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD                           | v    |                  |             | v          |
 | Open detailed info per PA popup | RegistrationPersonalREAD                           | v    |                  |             | v          |
-| Change PA attributes from popup | RegistrationAttributeUPDATE                        |      | v                | v           | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        |      | v                | v           | v          |
 | Change PA details from popup    | RegistrationPersonalUPDATE                         |      | v                |             | v          |
 
 ##### Inclusion
@@ -65,7 +66,8 @@ The following roles will be created by default:
 | Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
 | Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
 | See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
-| Change PA attributes from popup | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
 | Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
 | Move to Review inclusion        | ProgramPhaseUPDATE               |      |                  | v           |            |
 
@@ -79,7 +81,8 @@ The following roles will be created by default:
 | Reject from program             | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
 | Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
 | See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
-| Change PA attributes from popup | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
 | Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
 | Move to payment                 | ProgramPhaseUPDATE               |      |                  | v           |            |
 
@@ -92,9 +95,10 @@ The following roles will be created by default:
 | Reject from program             | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
 | Send message to PAs             | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
 | Export Report                   | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
-| Do payment #..                  | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
+| Do payment                      | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
 | See PA table                    | RegistrationREAD                                                | v    |                  | v           | v          |
-| Change PA attributes from popup | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD                                        | v    |                  |             | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
 | Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
 | Move to evaluation              | ProgramPhaseUPDATE                                              |      |                  | v           |            |
 
