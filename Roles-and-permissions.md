@@ -61,46 +61,46 @@ The following roles will be created by default:
 
 ##### Inclusion
 
-| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
-| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
-| Move to Review inclusion        | ProgramPhaseUPDATE               |      |                  | v           |            |
+| Features                     | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
+| ---------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Include in program           | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
+| Send message to PAs          | RegistrationNotificationCREATE   |      |                  | v           | v          |
+| See PA table                 | RegistrationREAD                 | v    |                  | v           | v          |
+| See PA table incl. PII       | RegistrationPersonalREAD         | v    |                  |             | v          |
+| Change PA custom attributes  | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| Change PA details from popup | RegistrationPersonalUPDATE       |      | v                |             | v          |
+| Move to Review inclusion     | ProgramPhaseUPDATE               |      |                  | v           |            |
 
 ##### Review Inclusion
 
-| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Export list of duplicates       | RegistrationPersonalEXPORT       |      |                  |             | v          |
-| Export inclusion list           | RegistrationPersonalEXPORT       |      |                  |             | v          |
-| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
-| Reject from program             | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
-| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
-| Move to payment                 | ProgramPhaseUPDATE               |      |                  | v           |            |
+| Features                     | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
+| ---------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Export list of duplicates    | RegistrationPersonalEXPORT       |      |                  |             | v          |
+| Export inclusion list        | RegistrationPersonalEXPORT       |      |                  |             | v          |
+| Include in program           | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
+| Reject from program          | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
+| Send message to PAs          | RegistrationNotificationCREATE   |      |                  | v           | v          |
+| See PA table                 | RegistrationREAD                 | v    |                  | v           | v          |
+| See PA table incl. PII       | RegistrationPersonalREAD         | v    |                  |             | v          |
+| Change PA custom attributes  | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| Change PA details from popup | RegistrationPersonalUPDATE       |      | v                |             | v          |
+| Move to payment              | ProgramPhaseUPDATE               |      |                  | v           |            |
 
 ##### Payment
 
-| Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| See payment data                | PaymentTransactionREAD                                          | v    |                  | v           | v          |
-| Include in program              | RegistrationStatusIncludedUPDATE                                |      |                  | v           | v          |
-| Reject from program             | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
-| Send message to PAs             | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
-| Export Report                   | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
-| Do payment                      | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                                                | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD                                        | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
-| Move to evaluation              | ProgramPhaseUPDATE                                              |      |                  | v           |            |
+| Features                     | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
+| ---------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| See payment data             | PaymentTransactionREAD                                          | v    |                  | v           | v          |
+| Include in program           | RegistrationStatusIncludedUPDATE                                |      |                  | v           | v          |
+| Reject from program          | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
+| Send message to PAs          | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
+| Export Report                | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
+| Do payment                   | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
+| See PA table                 | RegistrationREAD                                                | v    |                  | v           | v          |
+| See PA table incl. PII       | RegistrationPersonalREAD                                        | v    |                  |             | v          |
+| Change PA custom attributes  | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
+| Change PA details from popup | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
+| Move to evaluation           | ProgramPhaseUPDATE                                              |      |                  | v           |            |
 
 ##### Evaluation
 
@@ -125,15 +125,15 @@ N.A.
 
 ### Features for functions called via API
 
-| Features                             | Permission(s)                | View | Field Validation | Run Program | Handle PII |
-| ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                          | AidworkerCREATE              |      |                  | v           |            |
-| Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Update program questions             | ProgramQuestionUPDATE        |      |                  |             |            |
-| Update custom attributes             | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Update instance data                 | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP questions                 | FspAttributeUPDATE           |      |                  |             |            |
-| Update FSP                           | FspUPDATE                    |      |                  |             |            |
+| Features                 | Permission(s)                | View | Field Validation | Run Program | Handle PII |
+| ------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Create User              | AidworkerCREATE              |      |                  | v           |            |
+| Export monitoring data   | ProgramMetricsREAD           | v    |                  | v           | v          |
+| Update program questions | ProgramQuestionUPDATE        |      |                  |             |            |
+| Update custom attributes | ProgramCustomAttributeUPDATE |      |                  |             |            |
+| Update instance data     | InstanceUPDATE               |      |                  | v           |            |
+| Update FSP questions     | FspAttributeUPDATE           |      |                  |             |            |
+| Update FSP               | FspUPDATE                    |      |                  |             |            |
 
 ---
 
@@ -185,7 +185,10 @@ Below this table, you can find a description per permission
 | AidWorkerCREATE                               |      |                  | v           |            | v             |
 | AidWorkerDELETE                               |      |                  | v           |            | v             |
 | AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
+| RoleREAD                                      |      |                  |             |            | v             |
 | RoleCREATE                                    |      |                  |             |            | v             |
+| RoleUPDATE                                    |      |                  |             |            | v             |
+| RoleDELETE                                    |      |                  |             |            | v             |
 
 ### Instances
 
@@ -264,4 +267,7 @@ Below this table, you can find a description per permission
 
 ### Role(s)
 
+- RoleREAD: Read user roles with corresponding permissions
 - RoleCREATE: Create new user role
+- RoleUPDATE: Update user role
+- RoleDELETE: Delete a user role
