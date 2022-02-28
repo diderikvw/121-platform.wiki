@@ -125,15 +125,19 @@ N.A.
 
 ### Features for functions called via API
 
-| Features                 | Permission(s)                | View | Field Validation | Run Program | Handle PII |
-| ------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User              | AidworkerCREATE              |      |                  | v           |            |
-| Export monitoring data   | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Update program questions | ProgramQuestionUPDATE        |      |                  |             |            |
-| Update custom attributes | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Update instance data     | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP questions     | FspAttributeUPDATE           |      |                  |             |            |
-| Update FSP               | FspUPDATE                    |      |                  |             |            |
+| Features                    | Permission(s)                | View | Field Validation | Run Program | Handle PII |
+| --------------------------- | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Create User                 | AidworkerCREATE              |      |                  | v           |            |
+| Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
+| Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
+| Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
+| Update instance data        | InstanceUPDATE               |      |                  | v           |            |
+| Update FSP questions        | FspAttributeUPDATE           |      |                  |             |            |
+| Update FSP                  | FspUPDATE                    |      |                  |             |            |
+| Read roles with permissions | RoleREAD                     |      |                  |             |            |
+| Create new user role        | RoleCREATE                   |      |                  |             |            |
+| Update existing user role   | RoleUPDATE                   |      |                  |             |            |
+| Delete existing user role   | RoleDELETE                   |      |                  |             |            |
 
 ---
 
