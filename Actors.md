@@ -6,15 +6,13 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 
 ## Description of Stereotypes
 - << Person Affected App (PA App) >>: User of the Person Affected App
-- << Aid Worker App (AW App >>: User of the Aid Worker App
-- << 121  Portal >>: User of the 121 Portal (formerly called: Humanitarian  Organization Portal or HO Portal)
-- << role >>: A role that a User can have. A role relates to a set of permissions in the system. A User can have multiple roles.
+- << 121 Portal & Aid Worker App (AW App) >>: User of the 121-portal and/or Aid Worker App 
+- << role >>: A role that a User can have. A role relates to a set of permissions in the system. A User can have multiple roles. Note that the roles depicted here are default roles. In addition, any custom roles can be created with a custom set of permissions.
 
 ## Description of Actors
 - User: a human interacting with the Platform
 - Person Affected: a User who receives aid in an Aid Program (multiple: People Affected)
-- Aid Worker: a volunteer or employee of an NGO who goes out into the "field" to meet People Affected
-- Portal User: a volunteer or employee of an NGO who manages (part of) an Aid Program
+- Aid Worker: a volunteer or employee of an NGO involved in the Aid Program
 - Administrator: a volunteer or employee of an NGO who technically administers the Platform, such as adding user accounts, resetting the database, etc.
 - System: an external information system that interacts with the Platform via an API
 - Twilio: an external system used to handle SMS and Whatsapp messages
