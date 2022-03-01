@@ -113,15 +113,19 @@ N.A.
 
 ### Features for functions called via API
 
-| Features                             | Permission(s)                | View | Field Validation | Run Program | Handle PII |
-| ------------------------------------ | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                          | AidworkerCREATE              |      |                  | v           |            |
-| Export monitoring data               | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Update program questions             | ProgramQuestionUPDATE        |      |                  |             |            |
-| Update custom attributes             | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Update instance data                 | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP questions                 | FspAttributeUPDATE           |      |                  |             |            |
-| Update FSP                           | FspUPDATE                    |      |                  |             |            |
+| Features                    | Permission(s)                | View | Field Validation | Run Program | Handle PII |
+| --------------------------- | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Create User                 | AidworkerCREATE              |      |                  | v           |            |
+| Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
+| Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
+| Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
+| Update instance data        | InstanceUPDATE               |      |                  | v           |            |
+| Update FSP questions        | FspAttributeUPDATE           |      |                  |             |            |
+| Update FSP                  | FspUPDATE                    |      |                  |             |            |
+| Read roles with permissions | RoleREAD                     |      |                  |             |            |
+| Create new user role        | RoleCREATE                   |      |                  |             |            |
+| Update existing user role   | RoleUPDATE                   |      |                  |             |            |
+| Delete existing user role   | RoleDELETE                   |      |                  |             |            |
 
 ---
 
@@ -173,7 +177,10 @@ Below this table, you can find a description per permission
 | AidWorkerCREATE                               |      |                  | v           |            | v             |
 | AidWorkerDELETE                               |      |                  | v           |            | v             |
 | AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
+| RoleREAD                                      |      |                  |             |            | v             |
 | RoleCREATE                                    |      |                  |             |            | v             |
+| RoleUPDATE                                    |      |                  |             |            | v             |
+| RoleDELETE                                    |      |                  |             |            | v             |
 
 ### Instances
 
@@ -252,4 +259,7 @@ Below this table, you can find a description per permission
 
 ### Role(s)
 
+- RoleREAD: Read user roles with corresponding permissions
 - RoleCREATE: Create new user role
+- RoleUPDATE: Update user role
+- RoleDELETE: Delete a user role
