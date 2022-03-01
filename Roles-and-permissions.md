@@ -46,6 +46,7 @@ The following roles will be created by default:
 | Import registrations            | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
 | Export PAs                      | RegistrationPersonalEXPORT                         |      |                  |             | v          |
 | Export Selected for validation  | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Export list of duplicates       | RegistrationPersonalEXPORT                         |      |                  |             | v          |
 | Move to inclusion               | ProgramPhaseUPDATE                                 |      |                  | v           |            |
 | Change Allow new registrations  | ProgramUPDATE                                      |      |                  | v           |            |
 | Invite for registration         | RegistrationStatusInvitedUPDATE                    |      |                  |             | v          |
@@ -63,19 +64,6 @@ The following roles will be created by default:
 
 | Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
 | ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
-| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
-| Move to Review inclusion        | ProgramPhaseUPDATE               |      |                  | v           |            |
-
-##### Review Inclusion
-
-| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Export list of duplicates       | RegistrationPersonalEXPORT       |      |                  |             | v          |
 | Export inclusion list           | RegistrationPersonalEXPORT       |      |                  |             | v          |
 | Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
 | Reject from program             | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
@@ -91,7 +79,7 @@ The following roles will be created by default:
 | Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
 | ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
 | See payment data                | PaymentTransactionREAD                                          | v    |                  | v           | v          |
-| Include in program              | RegistrationStatusIncludedUPDATE                                |      |                  | v           | v          |
+| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE                          |      |                  | v           | v          |
 | Reject from program             | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
 | Send message to PAs             | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
 | Export Report                   | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
