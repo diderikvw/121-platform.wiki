@@ -13,67 +13,7 @@ We can conceptually describe End-to-end tests using the Given-when-then pattern:
 https://martinfowler.com/bliki/GivenWhenThen.html
 
 
-## Person Affected App
+## Test scenarios per feature
 
-### Feature: Registering for a Program
-
-TODO: Add/edit scenario(s) for program with validation
-
-
-```
-  Scenario: Person affected registers for Program with new account
-    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
-      And I have not yet registered for this Program
-
-     When I register for the Program
-
-     Then I should see a Thank you message
-      And I should receive an SMS message
-      And my information should show up in the HO Portal
-```
-
-```
-  Scenario: Person affected tries to registers again with new account
-    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
-      And I have already registered for this Program
-
-     When I register for the Program by creating a new account
-      And I enter the same full name as I did the first time
-
-     Then I should see a message that my name is not unique
-      And I cannot continue registration
-```
-
-```
-  Scenario: Person affected tries to registers again with existing account
-    Given the Program is in the Registration, Inclusion, Review Inclusion or Payment phase
-      And I have already registered for this Program
-
-     When I register for the Program by creating my existing account
-
-     Then I should see the complete conversation history
-      And I cannot register again
-```
-
-### Feature: Delete Account
-TODO
-
-## Aid Worker App
-TODO
-
-### Feature: Do validation
-TODO: add scenario for validation
-
-
-
-## Humanitarian Organization Portal
-
-### Feature: Open Program for Registration and Validation
-TODO
-
-### Feature: Move Program to Review Inclusion
-TODO
-
-### Feature: Export Inclusion ist
-TODO
+See the [https://github.com/global-121/121-platform/tree/master/features| features folder] in the code Repository with all test scenarios we are using.
 
