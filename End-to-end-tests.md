@@ -15,5 +15,7 @@ https://martinfowler.com/bliki/GivenWhenThen.html
 
 ## Test scenarios per feature
 
-See the [https://github.com/global-121/121-platform/tree/master/features| features folder] in the code Repository with all test scenarios we are using.
+See the features folder in the code Repository with all test scenarios we are using:
+
+https://github.com/global-121/121-platform/tree/master/features
 
