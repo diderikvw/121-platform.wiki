@@ -29,20 +29,21 @@ This page contains functional descriptions of the configuration options of an In
 4. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 
 ### Configurations that change functionality
-4. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
-5. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
-6. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
-7. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
-8. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
+5. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
+6. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
+7. Payment amount multiplier formula: A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions. The format should be 'A + B * question1 + C * question2 (etc.)', e.g. '0 + 1 * householdSize'. If this formula is filled in, then any manual updating of this multiplier is disabled. If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
+8. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
+9. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
+10. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
 
 ### Configurations that do not change functionality
-9. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
-10. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
-11. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
-12. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-13. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-14. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
-15. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
+11. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
+12. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+13. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
+14. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+15. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+16. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+17. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
 
 ### Configurations currently not implemented
 16. Inclusion calculation type: not implemented, has no effect on functionality.
