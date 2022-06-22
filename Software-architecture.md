@@ -16,3 +16,5 @@ Software architecture topics
 ## Soll Diagram 121-service
 
 [[/images/121-service-soll-class-diagram.png|Soll Diagram 121-service]]
+
+The draw.io file can be found in this path of the wiki repo images/source/121-service-soll-class-diagram.drawio
