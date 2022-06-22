@@ -12,3 +12,7 @@ Software architecture topics
 - [[Scenarios]]
 - [[Person Affected Status]]
 - [[Entity Relationship Diagram]]
+
+## Soll Diagram 121-service
+
+[[/images/121-service-soll-class-diagram.png|Soll Diagram 121-service]]
