@@ -13,8 +13,14 @@ Software architecture topics
 - [[Person Affected Status]]
 - [[Entity Relationship Diagram]]
 
+## "As is" Diagram 121 Service
+
+[[/images/121-service-as-is-class-diagram.png|As is Diagram 121-service]]
+
+The draw.io file can be found in this path of the wiki repo images/source/121-service-as-is-class-diagram.drawio
+
 ## "To be" Diagram 121 Service
 
-[[/images/121-service-soll-class-diagram.png|Soll Diagram 121-service]]
+[[/images/121-service-to-be-class-diagram.png|To be Diagram 121-service]]
 
-The draw.io file can be found in this path of the wiki repo images/source/121-service-soll-class-diagram.drawio
+The draw.io file can be found in this path of the wiki repo images/source/121-service-to-be-class-diagram.drawio
