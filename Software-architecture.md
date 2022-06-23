@@ -13,7 +13,7 @@ Software architecture topics
 - [[Person Affected Status]]
 - [[Entity Relationship Diagram]]
 
-## Soll Diagram 121-service
+## "To be" Diagram 121 Service
 
 [[/images/121-service-soll-class-diagram.png|Soll Diagram 121-service]]
 
