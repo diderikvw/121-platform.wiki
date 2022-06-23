@@ -25,7 +25,7 @@ This page contains functional descriptions of the configuration options of an In
 ### Main configurations
 1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, a Person Affected can scan a QR code during Registration or can have a QR code generated on their device for linking the Registration data to the Validation process, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
 2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
-3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'.
+3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'. It's possible to configure these attributes to be shown in the table in the Portal by setting the 'phases' property. Per attribute it's also possible to enable editing of it by setting the 'editableInPortal' property to true.
 4. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 
 ### Configurations that change functionality
@@ -64,6 +64,8 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score)
 - Persistence: yes or no, indicated if the answer will be saved after validation. To protect privacy the Platform deletes all non-persistent answers after Validation is completed and final Inclusion Score calculated.
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
+- Phases: a collection of phase names for which this question should be shown in the table.
+- EditableInPortal: a boolean (true/false) whether the question should be editable in the edit pop-up/page.
 
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
@@ -76,6 +78,9 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
   2. Placeholder value:
   3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
   4. Options: Create options in case of multiple choice question (answertype="dropdown")
+  5. Phases: a collection of phase names for which this attribute should be shown in the table.
+
+
 
 
 
