@@ -17,6 +17,9 @@ When testing, throttle the internet connection to 'Fast 3G'. This way we can sim
 **IMPORTANT**: Watch out with testing bulk messages, we don't want to spend our Twilio funds
  
 You can greatly reduce the time it takes to import by replacing the following:
+
 `const phoneNumberResult = await this.lookupService.lookupAndCorrect(...`
+
 with:
+
 `const phoneNumberResult = record.phoneNumber;`
