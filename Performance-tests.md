@@ -30,3 +30,7 @@ When performing the tests, the core features should at least be tested:
 - Using the PA table (filtering etc.)
 - Doing a payment
 - Exporting
+
+##Measurements
+- Screens shouldn't take longer than 2 seconds to load
+- No API calls are timing out
