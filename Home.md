@@ -5,6 +5,7 @@ Software Architecture:
 
 Testing:
 - [[End-to-end tests]]
+- [[Performance tests]]
 
 Translation:
 - [[Translation process]]
