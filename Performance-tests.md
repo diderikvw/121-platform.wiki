@@ -23,3 +23,10 @@ You can greatly reduce the time it takes to import by replacing the following:
 with:
 
 `const phoneNumberResult = record.phoneNumber;`
+
+When performing the tests, the core features should at least be tested:
+Registering a PA
+Bulk actions (including etc.)
+Using the PA table (filtering etc.)
+Doing a payment
+Exporting
