@@ -11,7 +11,7 @@ NLRC (LVV)
 `node generator.js "id,note,phoneNumber,preferredLanguage,fspName,paymentAmountMultiplier,namePartnerOrganization,nameFirst,nameLast,vnumber,whatsappPhoneNumber" "seq,alpha(0),digit(11),pick(en|nl),pick(Intersolve-whatsapp|Intersolve-no-whatsapp),pick(1|2),alpha(10),first,last,digit(10),digit(11)" 5000 pa5000registered.csv`
 
 ## Performing the tests
-You should use a **production** build to test the performance.
+You should use a **_production_** build to test the performance.
 When testing, throttle the internet connection to 'Fast 3G'. This way we can simulate a slow(er) connection.
  
 **IMPORTANT**: Watch out with testing bulk messages, we don't want to spend our Twilio funds
