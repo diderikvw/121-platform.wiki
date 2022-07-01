@@ -25,8 +25,8 @@ with:
 `const phoneNumberResult = record.phoneNumber;`
 
 When performing the tests, the core features should at least be tested:
-Registering a PA
-Bulk actions (including etc.)
-Using the PA table (filtering etc.)
-Doing a payment
-Exporting
+- Registering a PA
+- Bulk actions (including etc.)
+- Using the PA table (filtering etc.)
+- Doing a payment
+- Exporting
