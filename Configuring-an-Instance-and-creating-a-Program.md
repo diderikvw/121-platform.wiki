@@ -36,6 +36,7 @@ It's possible to configure these attributes to be shown in the table in the Port
 8. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
 9. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
 10. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
+17. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
 
 ### Configurations that do not change functionality
 11. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
@@ -44,7 +45,7 @@ It's possible to configure these attributes to be shown in the table in the Port
 14. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
 15. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
 16. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
-17. Distribution frequency: the interval with which payments will be done in the Program. Is only shown in the Dashboard and has no effect on any functionality.
+
 
 ### Configurations currently not implemented
 16. Inclusion calculation type: not implemented, has no effect on functionality.
