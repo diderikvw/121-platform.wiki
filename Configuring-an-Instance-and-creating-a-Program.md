@@ -36,25 +36,26 @@ It's possible to configure these attributes to be shown in the table in the Port
 8. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
 9. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
 10. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
-17. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate future payment dates.
+11. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate future payment dates.
 
 ### Configurations that do not change functionality
-11. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
-12. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
-13. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
-14. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-15. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-16. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+12. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
+13. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+14. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
+15. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+16. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+17. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+18. Fullname Naming Convention: the names of the fields that make up the 'name' column in exports.
 
 
 ### Configurations currently not implemented
-16. Inclusion calculation type: not implemented, has no effect on functionality.
-17. Minimum score needed: not implemented, has no effect on functionality.
-18. Top X highest scores included: not implemented, has no effect on functionality.
-19. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
-20. Description: general: ?
-21. Description: location: ?
-22. Description: Humanitarian objective: ?
+18. Inclusion calculation type: not implemented, has no effect on functionality.
+19. Minimum score needed: not implemented, has no effect on functionality.
+20. Top X highest scores included: not implemented, has no effect on functionality.
+21. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
+22. Description: general: ?
+23. Description: location: ?
+24. Description: Humanitarian objective: ?
 
 ## Create Inclusion Criteria
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
