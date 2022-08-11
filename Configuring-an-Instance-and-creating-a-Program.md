@@ -76,13 +76,13 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 2. Per Financial Service Provider:
   1. FSP name: as displayed in 121-portal.
   2. FSP name: as displayed in PA-app (where PA chooses this FSP)
-  3. List of attributes.
-3. Per attribute:
-  1. Attribute label: as displayed in PA-app
+  3. List of questions.
+3. Per questions:
+  1. Question label: as displayed in PA-app
   2. Placeholder value:
   3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
   4. Options: Create options in case of multiple choice question (answertype="dropdown")
-  5. Phases: a collection of phase names for which this attribute should be shown in the table.
+  5. Phases: a collection of phase names for which this question should be shown in the table.
   6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 
 
