@@ -69,6 +69,7 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
 - Phases: a collection of phase names for which this question should be shown in the table.
 - EditableInPortal: a boolean (true/false) whether the question should be editable in the edit pop-up/page.
+- ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
@@ -82,6 +83,7 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
   3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
   4. Options: Create options in case of multiple choice question (answertype="dropdown")
   5. Phases: a collection of phase names for which this attribute should be shown in the table.
+  6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 
 
 
