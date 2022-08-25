@@ -32,4 +32,4 @@ The draw.io file can be found in this path of the wiki repo images/source/121-se
 The draw.io file can be found in this path of the wiki repo images/source/121-service-to-be-class-diagram.drawio
 
 
-[[https://github.com/RubenGeo/121-platform/blob/master/Diagram.drawio.svg|To be Diagram 121-service]]
+[[https://github.com/RubenGeo/121-platform/blob/master/121-service-as-is-data-model.drawio.svg|To be Diagram 121-service]]
