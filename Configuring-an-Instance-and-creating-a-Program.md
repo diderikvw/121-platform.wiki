@@ -61,10 +61,10 @@ It's possible to configure these attributes to be shown in the table in the Port
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
 - Name: the named ID the Platform internally uses to refer to this criterium
 - Label: the question as the Person Affected sees it during Registration. This is a collection of labels, one per language.
-- Answer Type: how a Person Affected can answer this criterium, being: as text, radio buttons or a phone number.
+- Answer Type: how a Person Affected can answer this criterium, being: as text, radio buttons (single select) or checkboxes (multi select) or a phone number.
 - Placeholder: the format in which the Person Affected needs to answer the question, the Person Affected sees the Placeholder before answering.
-- Options: a collection of answering options, if the Answer Type is radio buttons.
-- Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score)
+- Options: a collection of answering options, if the Answer Type is radio buttons or checkboxes.
+- Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score). In case of 'checkboxes', scores for all selected options are summed.
 - Persistence: yes or no, indicated if the answer will be saved after validation. To protect privacy the Platform deletes all non-persistent answers after Validation is completed and final Inclusion Score calculated.
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
 - Phases: a collection of phase names for which this question should be shown in the table.
@@ -80,8 +80,8 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 3. Per question:
     1. Question label: as displayed in PA-app
     2. Placeholder value:
-    3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists)
-    4. Options: Create options in case of multiple choice question (answertype="dropdown")
+    3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists). Same options possible as for 'Inclusion Criteria'
+    4. Options: Create options in case of multiple-choice or multi-select question (answertype="dropdown"/"multi-select")
     5. Phases: a collection of phase names for which this question should be shown in the table.
     6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 
