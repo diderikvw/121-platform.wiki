@@ -70,6 +70,7 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - Phases: a collection of phase names for which this question should be shown in the table.
 - EditableInPortal: a boolean (true/false) whether the question should be editable in the edit pop-up/page.
 - ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
+- Duplicate check: yes or no, indicates if the data in the answers to this question are included in the check for duplicates.
 
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
