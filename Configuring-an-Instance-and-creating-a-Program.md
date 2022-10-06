@@ -61,7 +61,7 @@ It's possible to configure these attributes to be shown in the table in the Port
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
 - Name: the named ID the Platform internally uses to refer to this criterium
 - Label: the question as the Person Affected sees it during Registration. This is a collection of labels, one per language.
-- Answer Type: how a Person Affected can answer this criterium, being: as text, radio buttons (single select) or checkboxes (multi select) or a phone number.
+- Answer Type: how a Person Affected can answer this criterium, being: as text, numeric, date, radio buttons (single select) or checkboxes (multi select) or a phone number.
 - Placeholder: the format in which the Person Affected needs to answer the question, the Person Affected sees the Placeholder before answering.
 - Options: a collection of answering options, if the Answer Type is radio buttons or checkboxes.
 - Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score). In case of 'checkboxes', scores for all selected options are summed.
