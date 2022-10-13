@@ -1,2 +1,3 @@
 *.ldb
 ~$*.docx
+.DS_Store
