@@ -2,11 +2,13 @@ This page contains an overview of the Roles and their related Permissions. A Use
 
 The following roles will be created by default:
 
-- View: meant for Portal Users who are allowed to view only and cannot perform any actions.
-- Field Validation: allows Users to use the Aid Worker App.
-- Run Program: meant for Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII.
-- Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
-- Administrator: meant for "technical IT people" who can do everything, including calling functions via the API for which no UI currently exists.
+| Role | Description |
+|------|-------------|
+| View | Portal Users who are allowed to view only and cannot perform any actions |
+| Field Validation | Allows Users to use the Aid-Worker-App to 'validate' registration-data with People Affected |
+| Run Program | Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII |
+| Handle PII (Personally Identifiable Information) | Portal Users who should be able to see _all_ information of People Affected |
+| Administrator | "Technical IT people" who can do everything, including requests to the API for which no UI currently exists |
 
 ## Available features in 121-system
 
