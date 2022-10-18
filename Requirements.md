@@ -93,8 +93,6 @@ The platform supports the following input validations for the Person affected ap
 
 *15. Person affected web app must work on Android version 4.2.2+ with web browser Chrome 80+*
 
-Web-based QR code scanning we tested on Android version 4.2.2 and Chrome version 80 and various newer version and those works.
-
 *16. Aidworker user must be able to bulk-upload pre-targeted People Affected into the system and invite them to register through SMS to provided phone number (or other contact channel)*
 
 If Person Affected subsequently registers using the known contact number, the registration is matched to the pre-targeted entry in the system.

@@ -101,7 +101,6 @@ N.A.
 | Features                 | Permission(s)                                                        | View | Field Validation | Run Program | Handle PII |
 | ------------------------ | -------------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
 | Download validation data | RegistrationPersonalForValidationREAD                                |      | v                |             |            |
-| Find PA by QR-code       | RegistrationReferenceIdSEARCH, RegistrationPersonalForValidationREAD |      | v                |             |            |
 | Find PA by phonenumber   | RegistrationPersonalSEARCH, RegistrationPersonalForValidationREAD    |      | v                |             |            |
 | Upload validation data   | RegistrationPersonalUPDATE, RegistrationAttributeUPDATE              |      | v                |             | v          |
 
@@ -219,7 +218,6 @@ Below this table, you can find a description per permission
 - RegistrationCREATE: Create set of registered PA's (import) & create set of PA's to invite (import)
 - RegistrationDELETE: Delete registrations
 - RegistrationAttributeUPDATE: Update attribute for registration
-- RegistrationReferenceIdSEARCH: Read reference ID by QR code
 - RegistrationFspREAD: Read FSP and attributes
 - RegistrationFspUPDATE: Update specific FSP and attributes
 - RegistratonNotificationREAD: Read message history
