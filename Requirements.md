@@ -30,10 +30,6 @@ The system must allow any organization to install the software on their own serv
 
 *1. System must support multiple programs*
 
-An instance of the system must allow running multiple programs at the same time. 
-NOTE: At this moment the 121 platform does not support this requirement. An instance can only have 1 program.
-
-
 *2. Person affected must be able to register for identity and program using their own device.*
 
 
