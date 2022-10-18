@@ -118,9 +118,6 @@ N.A.
 | Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
 | Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
 | Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Update instance data        | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP questions        | FspAttributeUPDATE           |      |                  |             |            |
-| Update FSP                  | FspUPDATE                    |      |                  |             |            |
 | Read roles with permissions | RoleREAD                     |      |                  |             |            |
 | Create new user role        | RoleCREATE                   |      |                  |             |            |
 | Update existing user role   | RoleUPDATE                   |      |                  |             |            |
@@ -134,16 +131,12 @@ Below this table, you can find a description per permission
 
 | Permission                                    | View | Field Validation | Run Program | Handle PII | Administrator |
 | --------------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| InstanceUPDATE                                |      |                  | v           |            | v             |
 | ProgramCREATE                                 |      |                  | v           |            | v             |
 | ProgramUPDATE                                 |      |                  | v           |            | v             |
-| ProgramAllREAD                                | v    |                  | v           | v          | v             |
 | ProgramPhaseUPDATE                            |      |                  | v           |            | v             |
 | ProgramQuestionUPDATE                         |      |                  |             |            | v             |
 | ProgramCustomAttributeUPDATE                  |      |                  |             |            | v             |
 | ProgramMetricsREAD                            | v    |                  | v           | v          | v             |
-| FspUPDATE                                     |      |                  |             | v          | v             |
-| FspAttributeUPDATE                            |      |                  |             |            | v             |
 | PaymentREAD                                   | v    |                  | v           | v          | v             |
 | PaymentCREATE                                 |      |                  | v           | v          | v             |
 | PaymentFspInstructionREAD                     |      |                  |             | v          | v             |
@@ -181,24 +174,14 @@ Below this table, you can find a description per permission
 | RoleUPDATE                                    |      |                  |             |            | v             |
 | RoleDELETE                                    |      |                  |             |            | v             |
 
-### Instances
-
-- InstanceUPDATE: Update instance
-
 ### Programs
 
 - ProgramCREATE: Create a program
 - ProgramUPDATE: Update a program
-- ProgramAllREAD: Read overview of all programs
 - ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
 - ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
 - ProgramCustomAttributesUPDATE: Update custom attributes of program
 - ProgramMetricsREAD: Read program date for metrics/export
-
-### Financial service Provider(s)
-
-- FspUPDATE: Update a FSP (Financial Service Provider)
-- FspAttributeUPDATE: Update FSP attributes
 
 ### Payment(s)
 
