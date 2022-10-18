@@ -46,9 +46,7 @@ An illiterate person cannot read full texts and cannot remember and/or enter a u
 Illiterate people often have their phone number written on a piece of paper with them or they know how to show it to someone on their phone.
 
 
-*6. Person affected must be able to listen to text in the User Interface as audio*
-
-In the Person affected app all relevant UI elements and texts should be available in audio, so a user who cannot read can still use the app.
+*6. 121 Portal works optimally with a screen resolution of 1280x720 pixels or more*
 
 
 *7. Person affected must be able to register for identity and program also when validation of Persons affected has started.*
@@ -59,7 +57,7 @@ In the Person affected app all relevant UI elements and texts should be availabl
 NOTE: at this moment the 121 platform does not support this requirement. The Person Affected App only works on devices with a modern and recent web browser like FireFox, Edge and Chrome.
 
 
-*9. Person Affected App works with a screen resolution width of 360 pixels or more*
+*9. Person Affected App and Aid Worker App works with a screen resolution of 360x640 pixels or more*
 
 
 *10. Person Affected must be able to use the system without being continuously online*
