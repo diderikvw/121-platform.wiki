@@ -61,7 +61,7 @@ Illiterate people often have their phone number written on a piece of paper with
 NOTE: at this moment the 121 platform does not support this requirement. The Person Affected App only works on devices with a modern and recent web browser like FireFox, Edge and Chrome.
 
 
-*9. Person Affected App works with a screen resolution width of 360 pixels or more*
+*9. Person Affected App works with a screen resolution of 360x640 pixels or more*
 
 
 *10. Person Affected must be able to use the system without being continuously online*
