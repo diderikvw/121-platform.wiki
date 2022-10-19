@@ -1,6 +1,6 @@
 This page contains a functional description of how to configure an Instance of the 121 Platform and create a Program.
 
-An Instance refers to an "installation" of the 121 Platform software on a (virtual) Server. The idea is that an organization runs one Instance of the 121 Platform and can use that for all their Programs. However, at the moment the 121 Platform only supports running one Program per Instance.
+An Instance refers to an "installation" of the 121 Platform software on a (virtual) Server. The idea is that an organization runs one Instance of the 121 Platform and can use that for all their Programs.
 
 With installing an Instance comes the configuration of that Instance. And with creating a Program comes the configuration of that Program. Configuration of an Instance and creation of a Program are currently handled together by loading a so-called "seed script". A seed script is a text-based document that the 121 Platform reads to configure an Instance and create a Program. At the moment it is not possible for a Portal User to configure an Instance or create a Program. This has to be done by an Administrator (technical person) via an API Call.
 
@@ -12,9 +12,8 @@ This page contains functional descriptions of the configuration options of an In
 3. Organization logo: the logo that is shown in the PA-app and AW-app.
 4. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
 5. Data policy: Data policy accessible from PA-app.***
-6. 'About program' description: accessible from PA-app.***
-7. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
-8. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
+6. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
+7. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
 
 *** This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
 
@@ -46,7 +45,7 @@ It's possible to configure these attributes to be shown in the table in the Port
 16. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
 17. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
 18. Fullname Naming Convention: the names of the fields that make up the 'name' column in exports.
-
+19. About program: description with details about the program.
 
 ### Configurations currently not implemented
 18. Inclusion calculation type: not implemented, has no effect on functionality.

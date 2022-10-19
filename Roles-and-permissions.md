@@ -2,11 +2,13 @@ This page contains an overview of the Roles and their related Permissions. A Use
 
 The following roles will be created by default:
 
-- View: meant for Portal Users who are allowed to view only and cannot perform any actions.
-- Field Validation: allows Users to use the Aid Worker App.
-- Run Program: meant for Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII.
-- Handle Personally Identifiable Information (PII): meant for Portal Users who should be able to see all information of People Affected.
-- Administrator: meant for "technical IT people" who can do everything, including calling functions via the API for which no UI currently exists.
+| Role | Description |
+|------|-------------|
+| View | Portal Users who are allowed to view only and cannot perform any actions |
+| Field Validation | Allows Users to use the Aid-Worker-App to 'validate' registration-data with People Affected |
+| Run Program | Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII |
+| Handle PII (Personally Identifiable Information) | Portal Users who should be able to see _all_ information of People Affected |
+| Administrator | "Technical IT people" who can do everything, including requests to the API for which no UI currently exists |
 
 ## Available features in 121-system
 
@@ -118,9 +120,6 @@ N.A.
 | Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
 | Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
 | Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Update instance data        | InstanceUPDATE               |      |                  | v           |            |
-| Update FSP questions        | FspAttributeUPDATE           |      |                  |             |            |
-| Update FSP                  | FspUPDATE                    |      |                  |             |            |
 | Read roles with permissions | RoleREAD                     |      |                  |             |            |
 | Create new user role        | RoleCREATE                   |      |                  |             |            |
 | Update existing user role   | RoleUPDATE                   |      |                  |             |            |
@@ -134,16 +133,12 @@ Below this table, you can find a description per permission
 
 | Permission                                    | View | Field Validation | Run Program | Handle PII | Administrator |
 | --------------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| InstanceUPDATE                                |      |                  | v           |            | v             |
 | ProgramCREATE                                 |      |                  | v           |            | v             |
 | ProgramUPDATE                                 |      |                  | v           |            | v             |
-| ProgramAllREAD                                | v    |                  | v           | v          | v             |
 | ProgramPhaseUPDATE                            |      |                  | v           |            | v             |
 | ProgramQuestionUPDATE                         |      |                  |             |            | v             |
 | ProgramCustomAttributeUPDATE                  |      |                  |             |            | v             |
 | ProgramMetricsREAD                            | v    |                  | v           | v          | v             |
-| FspUPDATE                                     |      |                  |             | v          | v             |
-| FspAttributeUPDATE                            |      |                  |             |            | v             |
 | PaymentREAD                                   | v    |                  | v           | v          | v             |
 | PaymentCREATE                                 |      |                  | v           | v          | v             |
 | PaymentFspInstructionREAD                     |      |                  |             | v          | v             |
@@ -181,24 +176,14 @@ Below this table, you can find a description per permission
 | RoleUPDATE                                    |      |                  |             |            | v             |
 | RoleDELETE                                    |      |                  |             |            | v             |
 
-### Instances
-
-- InstanceUPDATE: Update instance
-
 ### Programs
 
 - ProgramCREATE: Create a program
 - ProgramUPDATE: Update a program
-- ProgramAllREAD: Read overview of all programs
 - ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
 - ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
 - ProgramCustomAttributesUPDATE: Update custom attributes of program
 - ProgramMetricsREAD: Read program date for metrics/export
-
-### Financial service Provider(s)
-
-- FspUPDATE: Update a FSP (Financial Service Provider)
-- FspAttributeUPDATE: Update FSP attributes
 
 ### Payment(s)
 
