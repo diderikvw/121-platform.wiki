@@ -15,6 +15,7 @@ Authentication and authorization:
 
 Using the 121 Platform:
 - [[Configuring an Instance and creating a Program]]
+- [[Importing data]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
