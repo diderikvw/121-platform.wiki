@@ -19,6 +19,12 @@ Software architecture topics
 
 The draw.io file can be found in this path of the wiki repo images/source/121-service-as-is-data-model.drawio
 
+## "As is" 121 Service Module Diagram
+
+[[/images/121-service-as-is-module-diagram.png|As is Module Diagram 121 Service]]
+
+A new version of this image can be automatically generated using `nestjs-spelunker` in `main.ts` of the repository. Subsequently paste the outcome in `https://mermaid.live` and export as PNG.
+
 ## "As is" 121 Service API Diagram
 
 [[/images/121-service-as-is-api-diagram.png|As is API Diagram 121 Service]]
