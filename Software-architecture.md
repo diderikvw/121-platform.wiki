@@ -21,9 +21,45 @@ The draw.io file can be found in this path of the wiki repo images/source/121-se
 
 ## "As is" 121 Service Module Diagram
 
-[[/images/121-service-as-is-module-diagram.png|As is Module Diagram 121 Service]]
+```mermaid
+graph LR
+  ProgramModule-->SmsModule
+  ProgramModule-->VoiceModule
+  ProgramModule-->FspModule
+  ProgramModule-->LookupModule
+  CronjobModule-->WhatsappModule
+  WhatsappModule-->ImageCodeModule
+  WhatsappModule-->IntersolveModule
+  IntersolveModule-->ImageCodeModule
+  IntersolveModule-->TransactionsModule
+  IntersolveModule-->WhatsappModule
+  CronjobModule-->IntersolveModule
+  RegistrationsModule-->LookupModule
+  RegistrationsModule-->SmsModule
+  RegistrationsModule-->ProgramModule
+  RegistrationsModule-->FspModule
+  RegistrationsModule-->WhatsappModule
+  ExportMetricsModule-->ProgramModule
+  ExportMetricsModule-->RegistrationsModule
+  ExportMetricsModule-->PaymentsModule
+  PaymentsModule-->FspModule
+  PaymentsModule-->IntersolveModule
+  PaymentsModule-->AfricasTalkingModule
+  AfricasTalkingModule-->TransactionsModule
+  PaymentsModule-->BelcashModule
+  BelcashModule-->TransactionsModule
+  PaymentsModule-->TransactionsModule
+  PaymentsModule-->BobFinanceModule
+  BobFinanceModule-->TransactionsModule
+  PaymentsModule-->UkrPoshtaModule
+  UkrPoshtaModule-->TransactionsModule
+  PaymentsModule-->VodacashModule
+  VodacashModule-->TransactionsModule
+  ExportMetricsModule-->TransactionsModule
+```
 
-A new version of this image can be automatically generated using `nestjs-spelunker` in `main.ts` of the repository. Subsequently paste the outcome in `https://mermaid.live` and export as PNG.
+> This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md`.
+> The contents of that file should be saved above.
 
 ## "As is" 121 Service API Diagram
 
