@@ -14,4 +14,4 @@ The following diagram shows the Statuses that a Person Affected can have during 
 - Rejected: a Person Affected was found to be incorrectly registered via the HO Portal and should not be considered for inclusion
 - Inclusion ended: a Person Affected who was issued one payment or more and who will not receive anymore payments
 - No longer eligible: a Person Affected who would be included and receive payments, but who did not register in time and is now no longer eligible to receive payments
-- Deleted: A Person Affected who's information has been removed/anonymized.
+- Deleted: a Person Affected whose personally identifiable and privacy-sensitive information has been removed; things like status change timestamps and payment history are preserved for metrics and included in some exports; note that it is possible to delete a Person Affected from every status, except status Included
