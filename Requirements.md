@@ -21,10 +21,25 @@ The system must allow any organization to install the software on their own serv
 
 ## Performance Requirements
 
-*1. System must be able to handle at least 1000 simultaneous persons affected in a single program*
- 
+*1. System must be able to handle 10,000 people affected in a program*
 
-*2. System must be designed to work with low bandwidth*
+*2. System must be designed to work with low-speed internet*
+
+Not all Humanitarian Organizations have high-speed internet at their office and registration and validation in the field happens with low bandwidth internet and intermittent connectivity.
+
+Assumption for high-speed internet: broadband internet like experienced at The Netherlands Red Cross Head Office.
+
+Assumption for low-speed internet at an office: a fast 3G connection. For testing simulated with the Chrome browser option for fast 3G.
+
+Assumption for low-speed internet in the field: a slow 3G connection. For testing simulated with the Chrome browser option for slow 3G.
+
+
+*2. 121 Portal screens load in maximum 2 seconds when high-speed internet.*
+
+
+*2. 121 Portal screens load in maximum 5 seconds when high-speed internet.*
+
+
 
 ## Functional Requirements
 
