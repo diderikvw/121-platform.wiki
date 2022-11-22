@@ -27,7 +27,7 @@ The system must allow any organization to install the software on their own serv
 
 Humanitarian Organizations that use the 121 Platform, may use a single instance for a long time, resulting in many programs. The 121 Platform should perform according to these requirements with 20 programs running. The 121 Platform can have an archiving function for old/inactive programs.
 
-*2. System must be designed to work with low-speed internet*
+*3. System must be designed to work with low-speed internet*
 
 Not all Humanitarian Organizations have high-speed internet at their office and registration and validation in the field happens with low bandwidth internet and intermittent connectivity.
 
@@ -38,14 +38,14 @@ Assumption for low-speed internet at an office: a fast 3G connection. For testin
 Assumption for low-speed internet in the field: a slow 3G connection. For testing simulated with the Chrome browser option for slow 3G.
 
 
-*3. 121 Portal screens load in maximum 2 seconds with high-speed internet.*
+*4. 121 Portal screens load in maximum 2 seconds with high-speed internet.*
 
 
-*4. 121 Portal screens load in maximum 5 seconds with low-speed internet (fast 3G).*
+*5. 121 Portal screens load in maximum 5 seconds with low-speed internet (fast 3G).*
 
-*5. 121 Portal functionality that could take more than 2 minutes to complete works asynchronously (does not block user interaction)*
+*6. 121 Portal functionality that could take more than 2 minutes to complete works asynchronously (does not block user interaction)*
 
-*6. 121 Portal informs the user about duration for functionality that takes or could take more than 10 seconds to complete.*
+*7. 121 Portal informs the user about duration for functionality that takes or could take more than 10 seconds to complete.*
 
 
 ## Functional Requirements
