@@ -23,6 +23,10 @@ The system must allow any organization to install the software on their own serv
 
 *1. System must be able to handle 10,000 people affected in a program*
 
+*2. System must be able to handle 20 simultaneous active programs*
+
+Humanitarian Organizations that use the 121 Platform, may use a single instance for a long time, resulting in many programs. The 121 Platform should perform according to these requirements with 20 programs running. The 121 Platform can have an archiving function for old/inactive programs.
+
 *2. System must be designed to work with low-speed internet*
 
 Not all Humanitarian Organizations have high-speed internet at their office and registration and validation in the field happens with low bandwidth internet and intermittent connectivity.
