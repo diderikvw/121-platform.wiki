@@ -16,16 +16,16 @@ The system must allow any organization to install the software on their own serv
 *4. System components must use standard REST APIs to expose functionality to other components/systems*
 
 
-*5. System must be designed to work with low bandwidth*
-
-
-*6. System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity*
+*5. System must be able to provide data integrity in areas with intermittent or unpredictable internet connectivity*
 
 
 ## Performance Requirements
 
 *1. System must be able to handle at least 1000 simultaneous persons affected in a single program*
  
+
+*2. System must be designed to work with low bandwidth*
+
 ## Functional Requirements
 
 *1. System must support multiple programs*
@@ -62,7 +62,7 @@ NOTE: at this moment the 121 platform does not support this requirement. The Per
 
 *10. Person Affected must be able to use the system without being continuously online*
 
-NOTE: at this moment the Person Affected app will work with poor network quality (intermittent connectivity), but does need internet connection at times during the registration process. Low/no connectivity support can be improved.
+NOTE: at this moment the Person Affected app will work with low network quality (intermittent connectivity), but does need internet connection at the start and end of the registration process, to load all content in the app and to send the registration data.
 
 
 *11. Aid worker web app must work on Android version 4.2.2+ with web browser Chrome 80+*
