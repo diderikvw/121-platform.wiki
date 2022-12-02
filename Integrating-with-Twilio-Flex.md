@@ -9,7 +9,4 @@ https://(baseURL)/portal/iframe/recipient?phonenumber=(phonenumber)
 For example:
 https://121.redcross.nl/portal/iframe/recipient?phonenumber=31600000000
 
-
-
-
-On this page the helpdesk agent can login using his/her 121-credentials and can then view the PA information that is known in the 121-platform in an Iframe.
+The resulting iframe uses the same user account, roles and permissions functionality as the 121 Portal. So a user needs to log into the 121 Portal if not already logged in and can only see the information to which their role(s) have permission(s).
