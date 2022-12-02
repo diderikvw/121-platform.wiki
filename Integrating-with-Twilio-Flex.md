@@ -1,1 +1,1 @@
-The 121 Platform has a simple yet powerful integration with [Twilio Flex, https://www.twilio.com/flex], the Contact Center Software from Twilio.
+The 121 Platform has a simple yet powerful integration with [Twilio Flex](https://www.twilio.com/flex), the Contact Center Software from Twilio.
