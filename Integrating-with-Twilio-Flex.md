@@ -4,7 +4,7 @@ The 121 Platform provides a URL that can be included inside Twilio Flex in the s
 
 This is the URL to use:
 
-https://(baseURL)/iframe/recipient?phonenumber=(phonenumber) 
+https://(baseURL)/portal/iframe/recipient?phonenumber=(phonenumber) 
 
 For example:
 https://121.redcross.nl/portal/iframe/recipient?phonenumber=31600000000
