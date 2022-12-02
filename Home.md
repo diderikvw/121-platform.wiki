@@ -16,6 +16,7 @@ Authentication and authorization:
 Using the 121 Platform:
 - [[Configuring an Instance and creating a Program]]
 - [[Importing data]]
+- [[Integrating with Twilio Flex]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
