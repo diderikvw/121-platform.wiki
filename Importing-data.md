@@ -15,3 +15,7 @@ Notes for data to import:
 
 ## Import Registrations
 TODO
+
+
+## Import reconciliation data from FSP
+If the FSP is not integrated via API, but via export/import, then - if configured - reconciliation data from the FSP (with data on transaction statuses) can be imported back into the 121-portal.
