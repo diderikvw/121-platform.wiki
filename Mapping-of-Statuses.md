@@ -1,15 +1,17 @@
-This page describes how the statuses from the Twilio Messaging Service are mapped on the statuses of messages shown to users in the 121 Portal.
+This page describes how the message statuses shown in the 121 Portal map to Twilio Message Statuses.
 
-Statuses shown in 121 Portal:
+## Message Statuses shown in 121 Portal
+
 1. Waiting: purple
 2. Sent: green
 3. Delivered: green
 4. Failed: red
 5. Read: green
 
-Mapping 121 Portal Statuses to Twilio Statuses:
 
-For SMS and Whatsapp:
+## Mapping 121 Portal Message Statuses to Twilio Message Statuses
+
+For both SMS and Whatsapp:
 1. accepted: Waiting
 2. scheduled: Waiting
 3. queued: Waiting
@@ -23,5 +25,5 @@ For SMS and Whatsapp:
 Only for Whatsapp:
 1. read: Read
 
-
-https://support.twilio.com/hc/en-us/articles/223134347-What-are-the-Possible-SMS-and-MMS-Message-Statuses-and-What-do-They-Mean-
+## Reference
+[What are the Possible SMS and MMS Message Statuses, and What do They Mean?](https://support.twilio.com/hc/en-us/articles/223134347-What-are-the-Possible-SMS-and-MMS-Message-Statuses-and-What-do-They-Mean-)
