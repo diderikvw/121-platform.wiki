@@ -1,17 +1,24 @@
 This page describes how the statuses from the Twilio Messaging Service are mapped on the statuses of messages shown to users in the 121 Portal.
 
 Statuses shown in 121 Portal:
+1. Waiting: purple
+2. Sent: green
+3. Delivered: green
+4. Failed: red
+5. Read: green
+
+Mapping 121 Portal Statuses to Twilio Statuses:
 
 For SMS and Whatsapp:
-1. accepted: text "Waiting" color purple
-2. scheduled: text "Waiting" color purple
-3. queued: text "Waiting" color purple
-4. sending: text "Waiting" color purple
-5. sent: text "Sent" color green
-6. delivery_unknown: text "Waiting" color purple
-7. delivered: text "Sent" color green
-8. undelivered: text "Failed" color red
-9. failed: text "Failed" color red
+1. accepted: Waiting
+2. scheduled: Waiting
+3. queued: Waiting
+4. sending: Waiting
+5. sent: Sent
+6. delivery_unknown: Waiting
+7. delivered: Delivered 
+8. undelivered: Failed
+9. failed: Failed
 
 Only for Whatsapp:
-1. read: text "Read" color green
+1. read: Read
