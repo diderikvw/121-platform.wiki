@@ -22,3 +22,6 @@ For SMS and Whatsapp:
 
 Only for Whatsapp:
 1. read: Read
+
+
+https://support.twilio.com/hc/en-us/articles/223134347-What-are-the-Possible-SMS-and-MMS-Message-Statuses-and-What-do-They-Mean-
