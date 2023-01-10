@@ -13,6 +13,9 @@ Translation:
 Authentication and authorization:
 - [[Roles and Permissions]]
 
+Messaging:
+- [[Mapping of Statuses]]
+
 Using the 121 Platform:
 - [[Configuring an Instance and creating a Program]]
 - [[Importing data]]
