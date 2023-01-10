@@ -6,7 +6,7 @@ https://github.com/TheBlackHacker/csv-test-data-generator
 Download generator.js(+related code) from the link above.
 One of the following commands can be used to generate a test data set:
  
-### NLRC (LVV)
+### NLRC
 
 ```
 node generator.js \ 
@@ -27,6 +27,9 @@ with:
 ```ts
 const phoneNumberResult = record.phoneNumber;
 ```
+
+### Blowing up data in database directly.
+Instead of importing registrations through (interface or API) of 121-platform, you can also create 1 PA and then 'blow it up' to many PAs directly in the database. Similarly for payment data. See an example script for doing this for an NLRC-program to get 1,024 PAs with each 64 payments [here](https://github.com/global-121/121-platform/blob/master/features/test-registration-data/get-transaction-bulk-test.sql). Note that this does not correctly fill all related data like the 'registration_data' and 'registration_data_change' tables. This matters depending on the use case. But for measuring for example relative before vs after differences in loading the PA-table this is often good enough. 
 
 ## Performing the tests
 You should use a **_production_** build to test the performance.
