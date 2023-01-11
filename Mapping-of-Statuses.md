@@ -2,22 +2,29 @@ This page describes how the message statuses shown in the 121 Portal map to Twil
 
 ## Message Statuses shown in 121 Portal
 
-1. Waiting: purple
-2. Sent: green
-3. Delivered: green
+PA Table
+Last message is:
+1. Sent: purple
+3. Delivered: purple
 4. Failed: red
-5. Read: green
+5. Read: purple
 
+Messages Pop-up
+Message is:
+1. Sent: black
+3. Delivered: black
+4. Failed: red
+5. Read: black
 
 ## Mapping 121 Portal Message Statuses to Twilio Message Statuses
 
 For both SMS and Whatsapp:
-1. accepted: Waiting
-2. scheduled: Waiting
-3. queued: Waiting
-4. sending: Waiting
+1. accepted: Sent
+2. scheduled: Sent
+3. queued: Sent
+4. sending: Sent
 5. sent: Sent
-6. delivery_unknown: Waiting
+6. delivery_unknown: Sent
 7. delivered: Delivered 
 8. undelivered: Failed
 9. failed: Failed
