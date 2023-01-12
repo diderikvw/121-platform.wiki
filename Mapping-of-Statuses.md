@@ -34,3 +34,7 @@ Only for Whatsapp:
 
 ## Reference
 [What are the Possible SMS and MMS Message Statuses, and What do They Mean?](https://support.twilio.com/hc/en-us/articles/223134347-What-are-the-Possible-SMS-and-MMS-Message-Statuses-and-What-do-They-Mean-)
+
+Note that the Twilio Message Statuses are different from Twilio REST API error codes. However, they are related: depending on some error codes, a message gets a specific status.
+
+[Twilio REST API error codes](https://www.twilio.com/docs/api/errors)
