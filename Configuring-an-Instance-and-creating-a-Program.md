@@ -15,7 +15,7 @@ This page contains functional descriptions of the configuration options of an In
 6. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
 7. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
 
-*** This might in a future multi-program setup be program-specific and therefore be switched from instance-data to program-data.
+*** If there is ever a need for these values to be program-specific, these could be switched from instance-data to program-data.
 
 ## Configuration of audio in PA-app
 1. Audio files can be supplied for each text-element in the PA-app. If provided, a button appears that upon click will read the text. If not provided, no button appears.
@@ -24,37 +24,37 @@ This page contains functional descriptions of the configuration options of an In
 ### Main configurations
 1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
 2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
-3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'.
-It's possible to configure these attributes to be shown in the table in the Portal by setting the 'phases' property.
+3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'. It's possible to configure these attributes to be shown in the table in the Portal by setting the 'phases' property.
 4. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 
 ### Configurations that change functionality
-5. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
-6. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
-7. Payment amount multiplier formula: A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions. The format should be 'A + B * question1 + C * question2 (etc.)', e.g. '0 + 1 * householdSize'. If this formula is filled in, then any manual updating of this multiplier is disabled. If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
-8. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
-9. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
-10. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
-11. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate future payment dates.
+1. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
+2. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
+3. Payment amount multiplier formula: A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions. The format should be 'A + B * question1 + C * question2 (etc.)', e.g. '0 + 1 * householdSize'. If this formula is filled in, then any manual updating of this multiplier is disabled. If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
+4. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
+5. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
+6. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
+7. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate provisionary future payment dates.
+8. Try WhatsApp first: if set to 'true', then invitation messages will be tried to WhatsApp first. If it fails, then it defaults to SMS.
+9. Enable maximum payments: if set to 'true' then a maximum number of payments per Person Affected can be set. If the maximum is reached, then the PA automatically goes from status 'Included' to status 'Completed' and can no longer receive payments. When the maximum is increased, the PA can be set back to 'Included' again.
+10. Languages: determines in which languages the program is available in the PA-app.
 
 ### Configurations that do not change functionality
-12. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
-13. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
-14. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
-15. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-16. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
-17. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
-18. Fullname Naming Convention: the names of the fields that make up the 'name' column in exports.
-19. About program: description with details about the program.
+1. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
+2. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+3. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
+4. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+5. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.
+6. Currency: the currency in which the People Affected are paid out. Is only shown in the Dashboard and has no effect on any functionality.
+7. Fullname Naming Convention: the names of the fields that make up the 'name' column in exports.
+8. About program: description with details about the program.
+9. Number of targeted PAs: is shown per program in the program-overview page of the portal.
 
 ### Configurations currently not implemented
-18. Inclusion calculation type: not implemented, has no effect on functionality.
-19. Minimum score needed: not implemented, has no effect on functionality.
-20. Top X highest scores included: not implemented, has no effect on functionality.
-21. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
-22. Description: general: ?
-23. Description: location: ?
-24. Description: Humanitarian objective: ?
+1. Inclusion calculation type: not implemented, has no effect on functionality.
+2. Minimum score needed: not implemented, has no effect on functionality.
+3. Description: general description about program. Currently not shown anywhere.
+4. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
 
 ## Create Inclusion Criteria
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
