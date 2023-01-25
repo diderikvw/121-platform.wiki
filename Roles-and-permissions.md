@@ -47,7 +47,6 @@ The following roles will be created by default:
 | Import PAs                      | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
 | Import registrations            | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
 | Export PAs                      | RegistrationPersonalEXPORT                         |      |                  |             | v          |
-| Export Selected for validation  | RegistrationPersonalEXPORT                         |      |                  |             | v          |
 | Export list of duplicates       | RegistrationPersonalEXPORT                         |      |                  |             | v          |
 | Move to inclusion               | ProgramPhaseUPDATE                                 |      |                  | v           |            |
 | Change Allow new registrations  | ProgramUPDATE                                      |      |                  | v           |            |
