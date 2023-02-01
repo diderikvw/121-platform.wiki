@@ -86,7 +86,13 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
     5. Phases: a collection of phase names for which this question should be shown in the table.
     6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 
-
-
-
-
+### Creating a program with an API call
+1. Navigate to \<environment>/121-service/docs/#/user/UserController_login
+2. Click 'Try it out'
+3. Enter your username and password in the 'Request body' section.
+4. Click 'Execute'.
+5. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_create
+6. An example of a program can be found in the 'Example Value' section of the 'Program' parameter.
+7. Click 'Try it out'
+8. Adjust all the settings to your liking (by consulting this page).
+9. Click 'Execute'.
