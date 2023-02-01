@@ -49,12 +49,7 @@ This page contains functional descriptions of the configuration options of an In
 7. Fullname Naming Convention: the names of the fields that make up the 'name' column in exports.
 8. About program: description with details about the program.
 9. Number of targeted PAs: is shown per program in the program-overview page of the portal.
-
-### Configurations currently not implemented
-1. Inclusion calculation type: not implemented, has no effect on functionality.
-2. Minimum score needed: not implemented, has no effect on functionality.
-3. Description: general description about program. Currently not shown anywhere.
-4. Description: Cash Type: the type of cash transfer for this Program. The value has no effect on functionality.
+10. Description: general description about program. Shown in programs overview in portal.
 
 ### Creating a program with an API call
 1. Navigate to \<environment>/121-service/docs/#/user/UserController_login
