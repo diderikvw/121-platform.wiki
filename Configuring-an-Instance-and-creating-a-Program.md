@@ -57,10 +57,20 @@ This page contains functional descriptions of the configuration options of an In
 3. Enter your username and password in the 'Request body' section.
 4. Click 'Execute'.
 5. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_create
-6. An example of a program can be found in the 'Example Value' section of the 'Program' parameter.
+6. An example of a program can be found in the 'Example Value' section of the 'Program' parameter. 
 7. Click 'Try it out'
 8. Adjust all the settings to your liking (by consulting this page).
 9. Click 'Execute'.
+
+
+### Adjusting and resetting a program with an API call
+1. Navigate to '\<environment>/portal/home', login and click on the program you want to edit. Remember the 'programId' of the program you want to edit in the url: \<environment>//portal/program/**<programId>**/dashboard.
+2. Navigate to \<environment>/121-service/docs/#/user/UserController_login + Click 'Try it out' + Enter your username and password in the 'Request body' section. + Click 'Execute'.
+3. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_findOne + press 'Try out' -> set 'formatCreateProgramDto' to true -> set the programId parameter to the id of the program you want to copy -> press 'Execute' and copy the contents of the return
+4. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_create + paste in the result from 'find one' in the 'request body' and adjust the program content according to your needs. -> Click 'Execute'.
+5. Check what the response code is. If the response code is 20x the update was success . If it is 400 or 500 something went wrong and you have to update the 'request body'.
+6. If you successfully created the new program, you have to delete you old program. Go to \<environment>/121-service/docs/#/programs/ProgramController_delete. Insert the program id you found in step 1 as programId parameter and the 'Reset secret' as secret in the body of the request. -> Press execute
+7. Navigate back to \<environment>/portal/home to see the result
 
 ## Create Inclusion Criteria
 An Inclusion Criterium (also called Program Question or Vulnerability Assessment Question) can have the following parameters:
