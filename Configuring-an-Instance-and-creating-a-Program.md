@@ -64,7 +64,7 @@ This page contains functional descriptions of the configuration options of an In
 
 
 ### Adjusting and resetting a program with an API call
-1. Navigate to '\<environment>/portal/home', login and click on the program you want to edit. Remember the 'programId' of the program you want to edit in the url: \<environment>//portal/program/**<programId>**/dashboard.
+1. Navigate to '\<environment>/portal/home', login and click on the program you want to edit. Remember the 'programId' of the program you want to edit in the url: \<environment>/portal/program/\**<programId>**/dashboard.
 2. Navigate to \<environment>/121-service/docs/#/user/UserController_login + Click 'Try it out' + Enter your username and password in the 'Request body' section. + Click 'Execute'.
 3. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_findOne + press 'Try out' -> set 'formatCreateProgramDto' to true -> set the programId parameter to the id of the program you want to copy -> press 'Execute' and copy the contents of the return
 4. Navigate to \<environment>/121-service/docs/#/programs/ProgramController_create + paste in the result from 'find one' in the 'request body' and adjust the program content according to your needs. -> Click 'Execute'.
