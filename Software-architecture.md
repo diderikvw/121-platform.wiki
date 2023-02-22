@@ -29,21 +29,24 @@ graph LR
   ProgramModule-->LookupModule
   CronjobModule-->WhatsappModule
   WhatsappModule-->ImageCodeModule
-  WhatsappModule-->IntersolveModule
+  CronjobModule-->IntersolveModule
   IntersolveModule-->ImageCodeModule
   IntersolveModule-->TransactionsModule
+  TransactionsModule-->MessageModule
+  MessageModule-->WhatsappModule
+  MessageModule-->SmsModule
   IntersolveModule-->WhatsappModule
-  CronjobModule-->IntersolveModule
   RegistrationsModule-->LookupModule
-  RegistrationsModule-->SmsModule
   RegistrationsModule-->ProgramModule
   RegistrationsModule-->FspModule
-  RegistrationsModule-->WhatsappModule
+  RegistrationsModule-->MessageModule
   ExportMetricsModule-->ProgramModule
   ExportMetricsModule-->RegistrationsModule
   ExportMetricsModule-->PaymentsModule
   PaymentsModule-->FspModule
   PaymentsModule-->IntersolveModule
+  PaymentsModule-->IntersolveVisaModule
+  IntersolveVisaModule-->TransactionsModule
   PaymentsModule-->AfricasTalkingModule
   AfricasTalkingModule-->TransactionsModule
   PaymentsModule-->BelcashModule
@@ -55,7 +58,11 @@ graph LR
   UkrPoshtaModule-->TransactionsModule
   PaymentsModule-->VodacashModule
   VodacashModule-->TransactionsModule
+  PaymentsModule-->RegistrationsModule
   ExportMetricsModule-->TransactionsModule
+  WhatsappIncomingModule-->ImageCodeModule
+  WhatsappIncomingModule-->IntersolveModule
+  WhatsappIncomingModule-->WhatsappModule
 ```
 
 > This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md`.
