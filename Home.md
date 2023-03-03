@@ -20,6 +20,7 @@ Using the 121 Platform:
 - [[Configuring an Instance and creating a Program]]
 - [[Importing data]]
 - [[Integrating with Twilio Flex]]
+- [[Integrating with EspoCRM]]
 - [[Logging of actions]]
 
 Maintaining this documentation:
