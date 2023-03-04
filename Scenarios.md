@@ -12,3 +12,7 @@ This page contains Scenarios for a selection of Use Cases relate to an [[Element
 ## Scenario: Claim digital voucher - Intersolve Voucher
 
 [[/images/scenario-claim-digital-voucher-intersolve.png]]
+
+## Scenario: Send payment instructions - Intersolve Visa
+
+[[/images/scenario-send-payment-instructions-intersolve-visa.drawio.png]]
