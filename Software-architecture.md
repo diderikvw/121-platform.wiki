@@ -15,9 +15,7 @@ Software architecture topics
 
 ## "As is" 121 Service Data Model
 
-[[/images/121-service-as-is-data-model.png|As is Data Model 121 Service]]
-
-The draw.io file can be found in this path of the wiki repo images/source/121-service-as-is-data-model.drawio
+[[/images/121-service-as-is-data-model.drawio.png|As is Data Model 121 Service]]
 
 ## "As is" 121 Service Module Diagram
 
@@ -70,12 +68,9 @@ graph LR
 
 ## "As is" 121 Service API Diagram
 
-[[/images/121-service-as-is-api-diagram.png|As is API Diagram 121 Service]]
-
-The draw.io file can be found in this path of the wiki repo images/source/121-service-as-is-api-diagram.drawio
+[[/images/121-service-as-is-api-diagram.drawio.png|As is API Diagram 121 Service]]
 
 ## "To be" Diagram 121 Service
 
-[[/images/121-service-to-be-class-diagram.png|To be Diagram 121-service]]
+[[/images/121-service-to-be-class-diagram.drawio.png|To be Diagram 121-service]]
 
-The draw.io file can be found in this path of the wiki repo images/source/121-service-to-be-class-diagram.drawio
