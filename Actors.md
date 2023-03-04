@@ -2,7 +2,7 @@ The following diagram shows the co-called Actors of the 121 platform. The Actors
 
 The term Actors is part of the Unified Modeling Language (UML). See for more information [this article on Wikipedia](https://en.wikipedia.org/wiki/Actor_(UML)).
 
-[[/images/actors.png|Actors 121 platform]]
+[[/images/actors.drawio.png|Actors 121 platform]]
 
 ## Description of Stereotypes
 - << Person Affected App (PA App) >>: User of the Person Affected App
