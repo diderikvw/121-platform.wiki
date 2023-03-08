@@ -16,8 +16,11 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 - Administrator: a volunteer or employee of an NGO who technically administers the Platform, such as adding user accounts, resetting the database, etc.
 - System: an external information system that interacts with the Platform via an API
 - Twilio: an external system used to handle SMS and Whatsapp messages
+- Twilio Flex: an external system used to support helpdesks or customer support centers
+- EspoCRM: an external system for Customer Relationship Management which can be used in humanitarian aid programs
 - Financial Service Provider (FSP): an external system that can deliver (mobile/digital) money and/or (digital) vouchers to People Affected
 - Africa's Talking: an FSP operating in Kenya that a.o. can deliver in M-PESA mobile money
 - Intersolve: an FSP operating in The Netherlands that a.o. can deliver digital supermarket vouchers
 - HelloCash/BelCash: an FSP operating in Ethiopia that a.o. can deliver mobile money
 - BoB Finance: an FSP operating in Lebanon that a.o. can deliver cash
+- VodaCash: an FSP operating in Democratic Republic of Congo, part of VodaCom
