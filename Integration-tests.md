@@ -3,8 +3,10 @@ Integration tests are a type of software testing that evaluates how multiple sof
 
 In an integration test, the individual components are combined and tested as a group, rather than tested individually in isolation. Integration tests are often conducted after unit testing to verify that the different units or modules work correctly when integrated together.
 
-## How to describe Integration tests?
-We use a form of integration tests called API tests. We use SuperAgent for these API tests:
+We use a form of integration tests called API tests. API tests can be used to ensure that APIs work as expected and that they meet the specifications and requirements of the application. API tests can verify that the API functions correctly, handles inputs and outputs properly, and returns the expected results.
+
+## How to describe Integration (API) tests?
+We use SuperAgent for these API tests:
 
 https://ladjs.github.io/superagent/
 
