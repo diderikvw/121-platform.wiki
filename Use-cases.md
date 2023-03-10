@@ -1,18 +1,18 @@
 This page contains documentation for a selection of Use Cases of an [[Elementary Business Process|Elementary Business Processes]] or part of it that can be considered as complex and need more detailed documentation. The conceptual "inner workings" of a Use Case are visualized as a so-called Scenario: a conceptual dialogue between the System (121 Platform) and an Actor. This Scenario is visualized as a UML Activity Diagram. Read more about [UML Activity Diagrams on Wikipedia](https://en.wikipedia.org/wiki/Activity_diagram).
 
 
-## Use case: Do Payment - Intersolve Voucher
+## Use case: Do Payment Intersolve Voucher
 
 [[/images/scenario-send-payment-instructions-intersolve-voucher.drawio.png]]
 
-## Use case: Send status callback - Intersolve Voucher
+## Use case: Send status callback Intersolve Voucher
 
 [[/images/scenario-send-status-callback-intersolve-voucher.drawio.png]]
 
-## Use case: Claim digital voucher - Intersolve Voucher
+## Use case: Claim digital voucher Intersolve Voucher
 
 [[/images/scenario-claim-digital-voucher-intersolve.drawio.png]]
 
-## Use case: Send payment instructions - Intersolve Visa
+## Use case: Do Payment Intersolve Visa
 
 [[/images/scenario-send-payment-instructions-intersolve-visa.drawio.png]]
