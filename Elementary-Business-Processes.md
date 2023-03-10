@@ -4,4 +4,4 @@ An Elementary Business Process is a Business Process that the 121 Platform suppo
 
 ## Send Payment Instructions
 
-[[/images/ebp-sendpaymentinstructions.drawio.png|Send Payment Instructions]]
+[[/images/ebp-sendpaymentinstructions.drawio.png|Do Payment]]
