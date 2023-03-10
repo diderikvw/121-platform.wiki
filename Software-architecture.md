@@ -9,7 +9,7 @@ Software architecture topics
 - [[Actors]]
 - [[Business Processes]]
 - [[Elementary Business Processes]]
-- [[Scenarios]]
+- [[Use cases]]
 - [[Person Affected Status]]
 - [[Entity Relationship Diagram]]
 
