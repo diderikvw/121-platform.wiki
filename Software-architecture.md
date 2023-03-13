@@ -5,12 +5,12 @@ The intended audience is at the moment mostly the 121 Development Team itself, t
 Understanding of UML diagrams and terminology is assumed.
 
 Software architecture topics
-- [[Requirements]]
-- [[Actors]]
-- [[Business Processes]]
-- [[Elementary Business Processes]]
-- [[Use cases]]
-- [[Person Affected Status]]
+- [[Requirements]]: a categorized list of system requirements
+- [[Actors]]: a UML Use Case Diagram documenting the Actors for the system
+- [[Business Processes]]: a non-UML diagram giving a categorized overview of all business processes in scope for the system
+- [[Elementary Business Processes]]: a UML Use Case Diagram for each Elementary Business Process that is relevant and valuable to document in more detail than only having it in the Business Processes diagram
+- [[Use cases]]: a UML Activity Diagram for each Use Case from the Elementary Business Process Use Case Diagrams that is relevant and valuable to document in more detail
+- [[Person Affected Status]]: a UML State Machine Diagram documenting the statuses of a Person Affected
 - [[Entity Relationship Diagram]]
 
 ## "As is" 121 Service Data Model
