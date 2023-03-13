@@ -10,7 +10,7 @@ We use SuperAgent for these API tests:
 
 https://ladjs.github.io/superagent/
 
-## How to write & run these test
+## How to write & run the integration test(s)
 
 The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test.
 
