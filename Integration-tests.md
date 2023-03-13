@@ -10,3 +10,9 @@ We use SuperAgent for these API tests:
 
 https://ladjs.github.io/superagent/
 
+## How to write & run these test
+
+The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test.
+
+To run the tests you can use the following the command `npm run test:e2e` or `npm run test:watch`. (These commands can also be found in the package.json)
+
