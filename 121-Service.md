@@ -4,7 +4,7 @@ The 121 Service is described in the following diagrams:
 - "As is" 121 Service Data Model: a UML Class Diagram describing the current structure of the persistent data.
 - "As is" 121 Service Module Diagram: TODO: add brief description
 - "As is" 121 Service API Diagram: a UML Class Diagram describing the current structure of the API
-- "To be" Diagram 121 Service: a UML Class Diagram describing a structure of the API as it could be optimized towards from the "as is" structure
+- "To be" Diagram 121 Service: a UML Class Diagram describing a structure of the API as envisioned be optimized towards from the "as is" structure (work in progress, will change with new insights)
 
 ## "As is" 121 Service Data Model
 
