@@ -12,6 +12,8 @@ The 121 Service is described in the following diagrams:
 
 ## "As is" 121 Service Module Diagram
 
+Note that the ActionModule and UserModule are omitted from the diagram, because they are imported in almost all other modules, which would negatively affect readability of the diagram, while their functionality is quite straight-forward.
+
 ```mermaid
 graph LR
   ProgramModule-->SmsModule
