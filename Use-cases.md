@@ -3,20 +3,20 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 ## Use case: Do Payment Intersolve Voucher
 
-[[/images/scenario-send-payment-instructions-intersolve-voucher.drawio.png]]
+[[/images/use-case-send-payment-instructions-intersolve-voucher.drawio.png]]
 
 ## Use case: Send status callback Intersolve Voucher
 
-[[/images/scenario-send-status-callback-intersolve-voucher.drawio.png]]
+[[/images/use-case-send-status-callback-intersolve-voucher.drawio.png]]
 
 ## Use case: Claim digital voucher Intersolve Voucher
 
-[[/images/scenario-claim-digital-voucher-intersolve.drawio.png]]
+[[/images/use-case-claim-digital-voucher-intersolve.drawio.png]]
 
 ## Use case: Do Payment Intersolve Visa
 
-[[/images/scenario-send-payment-instructions-intersolve-visa.drawio.png]]
+[[/images/use-case-send-payment-instructions-intersolve-visa.drawio.png]]
 
 ## Use case: Do Payment Intersolve Multi Voucher
 
-[[/images/scenario-send-payment-instructions-intersolve-multi-voucher.drawio.png]]
+[[/images/use-case-send-payment-instructions-intersolve-multi-voucher.drawio.png]]
