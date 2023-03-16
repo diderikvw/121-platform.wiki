@@ -16,3 +16,7 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 ## Use case: Do Payment Intersolve Visa
 
 [[/images/scenario-send-payment-instructions-intersolve-visa.drawio.png]]
+
+## Use case: Do Payment Intersolve Multi Voucher
+
+[[/images/scenario-send-payment-instructions-intersolve-multi-voucher.drawio.png]]
