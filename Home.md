@@ -2,6 +2,7 @@ This Wiki gives more background information on a range of topics that cannot be 
 
 Software Architecture:
 - [[Software Architecture]]
+- [[Guidelines Software Architecture]]
 
 Testing:
 - [[End-to-end tests]]
