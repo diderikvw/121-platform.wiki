@@ -4,16 +4,16 @@ An Elementary Business Process is a Business Process that the 121 Platform suppo
 
 ## Do Payment
 
-[[/images/ebp-sendpaymentinstructions.drawio.png|Do Payment]]
+[[/images/ebp-do-payment.drawio.png|Do Payment]]
 
 ## Retry all failed payments
 
-[[/images/ebp-sendpaymentinstructions.drawio.png|Do Payment]]
+[[/images/ebp-retry-all-failed-payments.drawio.png|Do Payment]]
 
 ## Do single payment
 
-[[/images/ebp-sendpaymentinstructions.drawio.png|Do Payment]]
+[[/images/ebp-do-single-payment.png|Do Payment]]
 
 ## Retry payment for this PA
 
-[[/images/ebp-sendpaymentinstructions.drawio.png|Do Payment]]
+[[/images/ebp-retry-payment-for-this-pa.drawio.png|Do Payment]]
