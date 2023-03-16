@@ -1,3 +1,5 @@
 *.ldb
 ~$*.docx
 .DS_Store
+*.bkp
+*.dtmp
