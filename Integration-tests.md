@@ -14,5 +14,5 @@ https://ladjs.github.io/superagent/
 
 The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test.
 
-To run the tests you can use the following the command `npm run test:e2e` or `npm run test:watch`. (These commands can also be found in the package.json)
+To run the tests you can use the following the command `docker exec 121-service npm run test:e2e` or `docker exec 121-service npm run test:watch`. (These commands can also be found in the package.json)
 
