@@ -4,7 +4,7 @@ This page contains the guidelines we have for backend development.The intended a
 
 ### Encapsulation guidelines
 
-- We keep datamodel loosely coupled (3e normaalvorm)
+- We keep datamodel loosely coupled (3e normalform)
   - We don't want to move to microservices for now
 - Each entity can only be created/updated/deleted within 1 module
   - Reading entities from other modules is allowed
