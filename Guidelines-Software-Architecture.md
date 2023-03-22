@@ -12,14 +12,14 @@ This page contains the guidelines we have for backend development.The intended a
 - Put static function that are used in multiple places in the code in separate 'utils' module:
   - https://stackoverflow.com/a/40547841
 - When to import services from other modules:
-  - Because that other server modifies entities of that module (like transaction service being imported in payment service for storing transactions)
+  - Because that other service modifies entities of that module (like transaction service being imported in payment service for storing transactions)
   - Because the other service make external api calls
   - Because the other service is static utils service
-  - Because the other service implements a complex read query to avoid code duplication / this could later be changed to repository inheritance described in insights point 2
+  - Because the other service implements a complex read query to avoid code duplication / this could later be changed to repository inheritance
   - authentication
 - When to import entities from other modules:
   - do not import entities from another module if you are gonna use it to create/update/delete the entity
-  - no general guidelines, but should be used sparsely. check case-by-case if it's really needed (see programEntity example below)
+  - no general guidelines, but should be used sparsely. check case-by-case if it's really needed
 
 ### API-design guidelines:
 
