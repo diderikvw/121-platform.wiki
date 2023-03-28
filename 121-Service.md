@@ -40,6 +40,11 @@ graph LR
   PaymentsModule-->IntersolveVoucherModule
   PaymentsModule-->IntersolveVisaModule
   IntersolveVisaModule-->TransactionsModule
+  PaymentsModule-->IntersolveJumboModule
+  IntersolveJumboModule-->ImageCodeModule
+  IntersolveJumboModule-->TransactionsModule
+  IntersolveJumboModule-->WhatsappModule
+  IntersolveJumboModule-->RegistrationsModule
   PaymentsModule-->AfricasTalkingModule
   AfricasTalkingModule-->TransactionsModule
   PaymentsModule-->BelcashModule
@@ -56,6 +61,7 @@ graph LR
   WhatsappIncomingModule-->ImageCodeModule
   WhatsappIncomingModule-->IntersolveVoucherModule
   WhatsappIncomingModule-->WhatsappModule
+  EspocrmModule-->RegistrationsModule
 ```
 
 > This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md`.
