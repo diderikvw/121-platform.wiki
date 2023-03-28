@@ -103,10 +103,11 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
 2. Per Financial Service Provider:
-    1. FSP name: as displayed in 121-portal.
-    2. FSP name: as displayed in PA-app (where PA chooses this FSP)
+    1. FSP portal name: as displayed in 121-portal.
+    2. FSP PA-app name: as displayed in PA-app (where PA chooses this FSP)
     3. Integration type: 'api' or 'csv' or 'xml' (where the last 2 mean that payment-instructions are exportable from the 121-portal and have to be uploaded into the FSP's portal separately. Afterwards - if configured - reconciliation data from the FSP can be imported back into the 121-portal for overview on the status of transactions.)
-    4. List of questions.
+    4. Notify on transaction: determines whether or not to automatically send a notification to PA via SMS/WhatsApp after storing the transaction.
+    5. List of questions.
 3. Per question:
     1. Question label: as displayed in PA-app
     2. Placeholder value:
