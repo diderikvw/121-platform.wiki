@@ -17,6 +17,6 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-do-a-payment-intersolve-visa.drawio.png]]
 
-## Use case: Do a Payment Intersolve Multi Voucher
+## Use case: Do a Payment Intersolve Jumbo
 
-[[/images/use-case-send-payment-instructions-intersolve-multi-voucher.drawio.png]]
+[[/images/use-case-send-payment-instructions-intersolve-jumbo.drawio.png]]
