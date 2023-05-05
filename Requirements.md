@@ -118,6 +118,13 @@ Person Affected can always still self-register, without an invitation.
 
 This is implemented by giving the option to set a "payment amount multiplier" for each registration, which defaults to 1.
 
+*18. The 121 Platform must support CVA programs where People Affected do not have a mobile phone number nor a landline phone number.
+
+*19. The 121 Platform must support CVA programs where People Affected have a landline phone number.
+
+*20. The 121 Platform must support CVA programs where People Affected share phone numbers.
+
+
 ## Non-functional Requirements
 
 *1. Code and documentation must be available with open source license during or after the project ends*
