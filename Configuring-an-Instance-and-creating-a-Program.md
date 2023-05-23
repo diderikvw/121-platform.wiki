@@ -115,3 +115,4 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
     4. Options: Create options in case of multiple-choice or multi-select question (answertype="dropdown"/"multi-select")
     5. Phases: a collection of phase names for which this question should be shown in the table.
     6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
+4. Per program per financial service provider: There are also program-specific settings for the same FSP that is used in multiple programs. For example different login credentials need to be specified per program. This can be done within the 'financialServiceProviders.configuration' attribute of the program configuration file.
