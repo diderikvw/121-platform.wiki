@@ -15,6 +15,7 @@ The following roles will be created by default:
 - Below is a list of features in 121, divided by interface and page and their corresponding permissions and default roles access.
 - Underneath that is a list of all available permissions in 121, including a more detailed description.
 - NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
+- TODO: the permission names below do not match the permission names in the code, find out an optimal way so the reader of this Wiki can create a script and/or do API calls appropriately.
 
 ### Features in 121 Portal
 
