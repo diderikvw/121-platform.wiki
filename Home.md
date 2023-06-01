@@ -17,8 +17,11 @@ Authentication and authorization:
 Messaging:
 - [[Mapping of Statuses]]
 
-Using the 121 Platform:
+Setting up the 121 Platform:
+- [[Deployment to Azure]]
 - [[Configuring an Instance and creating a Program]]
+
+Using the 121 Platform:
 - [[Importing data]]
 - [[Integrating with Twilio Flex]]
 - [[Integrating with EspoCRM]]
