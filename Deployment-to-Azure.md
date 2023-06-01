@@ -23,7 +23,7 @@
     - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
     - Fill in the required fields.
     - Set "Publish" to "`Code`"
-    - Set "Runtime stack" to "Node" (with a version that matches `services/121-service/.node-version`-file)
+    - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
     - Continue to "Deployment"
     - Set "GitHub Actions settings / Continuous deployment" to "Disabled" (will be handled by GitHub Action workflow-file)
     - Continue to "Monitoring"
@@ -45,7 +45,7 @@
   - Use the "Advanced edit"-feature
   - Add all necesarry ENV-variables.  
     Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
-    See: `services/.env.example` for all possible variables and their explanations.
+    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/121-service/.env.example) for all possible variables and their explanations.
   - Save these changes.
 
 ---
