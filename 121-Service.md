@@ -66,9 +66,9 @@ graph LR
 > This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md`.
 > The contents of that file should be saved above.
 
-## "As is" 121 Service API Diagram
+## "As is" 121 Service Class Diagram
 
-[[/images/121-service-as-is-api-diagram.drawio.png|As is API Diagram 121 Service]]
+[[/images/121-service-as-is-class-diagram.drawio.png|As is Class Diagram 121 Service]]
 
 ## "To be" Diagram 121 Service
 
