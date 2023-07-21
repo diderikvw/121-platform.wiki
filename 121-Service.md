@@ -33,17 +33,16 @@ graph LR
   RegistrationsModule-->ProgramModule
   RegistrationsModule-->FspModule
   RegistrationsModule-->MessageModule
+  RegistrationsModule-->IntersolveVisaModule
+  IntersolveVisaModule-->TransactionsModule
   ExportMetricsModule-->ProgramModule
   ExportMetricsModule-->RegistrationsModule
   ExportMetricsModule-->PaymentsModule
   PaymentsModule-->FspModule
   PaymentsModule-->IntersolveVoucherModule
   PaymentsModule-->IntersolveVisaModule
-  IntersolveVisaModule-->TransactionsModule
-  IntersolveVisaModule-->RegistrationsModule
   PaymentsModule-->IntersolveJumboModule
   IntersolveJumboModule-->TransactionsModule
-  IntersolveJumboModule-->RegistrationsModule
   PaymentsModule-->AfricasTalkingModule
   AfricasTalkingModule-->TransactionsModule
   PaymentsModule-->BelcashModule
@@ -55,6 +54,8 @@ graph LR
   UkrPoshtaModule-->TransactionsModule
   PaymentsModule-->VodacashModule
   VodacashModule-->TransactionsModule
+  PaymentsModule-->SafaricomModule
+  SafaricomModule-->TransactionsModule
   PaymentsModule-->RegistrationsModule
   ExportMetricsModule-->TransactionsModule
   WhatsappIncomingModule-->ImageCodeModule
@@ -62,6 +63,7 @@ graph LR
   WhatsappIncomingModule-->WhatsappModule
   EspocrmModule-->RegistrationsModule
 ```
+
 
 > This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md` and will end up in the master branch on GitHub.
 > A human being then has to copy-paste the contents of that file into the Wiki page source above.
