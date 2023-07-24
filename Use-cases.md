@@ -13,10 +13,14 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-claim-digital-voucher-intersolve.drawio.png]]
 
+## Use case: Do a Payment Intersolve Jumbo
+
+[[/images/use-case-send-payment-instructions-intersolve-jumbo.drawio.png]]
+
 ## Use case: Do a Payment Intersolve Visa
 
 [[/images/use-case-do-a-payment-intersolve-visa.drawio.png]]
 
-## Use case: Do a Payment Intersolve Jumbo
+## Use case: Reissue Card Intersolve Visa
 
-[[/images/use-case-send-payment-instructions-intersolve-jumbo.drawio.png]]
+[[/images/use-case-intersolve-visa-reissue-card.drawio.png]]
