@@ -15,7 +15,6 @@ The following roles will be created by default:
 - Below is a list of features in 121, divided by interface and page and their corresponding permissions and default roles access.
 - Underneath that is a list of all available permissions in 121, including a more detailed description.
 - NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
-- TODO: the permission names below do not match the permission names in the code, find out an optimal way so the reader of this Wiki can create a script and/or do API calls appropriately.
 
 ### Features in 121 Portal
 
@@ -30,9 +29,8 @@ The following roles will be created by default:
 
 | Features               | Permission(s)                           | View | Field Validation | Run Program | Handle PII |
 | ---------------------- | --------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| See current aidworkers | ProgramMetricsREAD                      | v    |                  | v           | v          |
-| Add new aidworkers     | AidWorkerCREATE, AidWorkerProgramUPDATE |      |                  | v           |            |
-| Delete aidworkers      | AidWorkerDELETE                         |      |                  | v           |            |
+| See current aidworkers | AidWorkerProgramREAD                    | v    |                  | v           | v          |
+| Add new aidworkers     | AidWorkerProgramUPDATE                  |      |                  | v           |            |
 
 ##### Design
 
@@ -97,6 +95,19 @@ The following roles will be created by default:
 
 N.A.
 
+##### PA Profile page
+
+| Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| See personal data               | RegistrationPersonalREAD                                        | v    |                  | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
+| See payment data                | PaymentREAD, PaymentTransactionREAD                             | v    |                  | v           | v          |
+| See debit card data             | PaymentREAD, PaymentTransactionREAD, FspDebitCardREAD           |      |                  | v           | v          |
+| Pause debit card                | FspDebitCardBLOCK                                               |      |                  | v           | v          |
+| Unpause debit card              | FspDebitCardUNBLOCK                                             |      |                  | v           | v          |
+| Issue new debit card            | FspDebitCardCREATE                                              |      |                  | v           | v          |
+
+
 ### Features in Aid Worker App
 
 ##### Validation
@@ -121,10 +132,6 @@ N.A.
 | Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
 | Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
 | Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
-| Read roles with permissions | RoleREAD                     |      |                  |             |            |
-| Create new user role        | RoleCREATE                   |      |                  |             |            |
-| Update existing user role   | RoleUPDATE                   |      |                  |             |            |
-| Delete existing user role   | RoleDELETE                   |      |                  |             |            |
 
 ---
 
@@ -134,10 +141,10 @@ Below this table, you can find a description per permission
 
 | Permission                                    | View | Field Validation | Run Program | Handle PII | Administrator |
 | --------------------------------------------- | ---- | ---------------- | ----------- | ---------- | ------------- |
-| ProgramCREATE                                 |      |                  | v           |            | v             |
 | ProgramUPDATE                                 |      |                  | v           |            | v             |
 | ProgramPhaseUPDATE                            |      |                  | v           |            | v             |
 | ProgramQuestionUPDATE                         |      |                  |             |            | v             |
+| ProgramQuestionDELETE                         |      |                  |             |            | v             |
 | ProgramCustomAttributeUPDATE                  |      |                  |             |            | v             |
 | ProgramMetricsREAD                            | v    |                  | v           | v          | v             |
 | PaymentREAD                                   | v    |                  | v           | v          | v             |
@@ -145,12 +152,14 @@ Below this table, you can find a description per permission
 | PaymentFspInstructionREAD                     |      |                  |             | v          | v             |
 | PaymentTransactionREAD                        | v    |                  | v           | v          | v             |
 | PaymentVoucherREAD                            | v    |                  | v           | v          | v             |
-| PaymentVoucherInstructionUPDATE               |      |                  |             |            | v             |
+| FspDebitCardREAD                              | v    |                  | v           | v          | v             |
+| FspDebitCardBLOCK                             |      |                  | v           | v          | v             |
+| FspDebitCardUNBLOCK                           |      |                  | v           | v          | v             |
+| FspDebitCardCREATE                            |      |                  | v           | v          | v             |
 | RegistrationREAD                              | v    |                  | v           | v          | v             |
 | RegistrationCREATE                            |      |                  | v           | v          | v             |
 | RegistrationDELETE                            |      |                  | v           | v          | v             |
 | RegistrationAttributeUPDATE                   |      | v                | v           | v          | v             |
-| RegistrationReferenceIdSEARCH                 |      | v                |             |            | v             |
 | RegistrationFspREAD                           |      | v                |             |            | v             |
 | RegistrationFspUPDATE                         |      |                  |             | v          | v             |
 | RegistrationNotificationREAD                  | v    |                  |             | v          | v             |
@@ -158,7 +167,6 @@ Below this table, you can find a description per permission
 | RegistrationPersonalREAD                      | v    |                  |             | v          | v             |
 | RegistrationPersonalForValidationREAD         |      | v                |             |            | v             |
 | RegistrationPersonalEXPORT                    |      |                  |             | v          | v             |
-| RegistrationPersonalSEARCH                    |      | v                |             | v          | v             |
 | RegistrationPersonalUPDATE                    |      | v                |             | v          | v             |
 | RegistrationStatusSelectedForValidationUPDATE |      |                  | v           |            | v             |
 | RegistrationStatusNoLongerEligibleUPDATE      |      |                  |             | v          | v             |
@@ -169,20 +177,15 @@ Below this table, you can find a description per permission
 | RegistrationImportTemplateREAD                |      |                  | v           | v          | v             |
 | ActionREAD                                    | v    |                  | v           | v          | v             |
 | ActionCREATE                                  |      |                  | v           | v          | v             |
-| AidWorkerCREATE                               |      |                  | v           |            | v             |
-| AidWorkerDELETE                               |      |                  | v           |            | v             |
+| AidWorkerProgramREAD                          |      |                  | v           |            | v             |
 | AidWorkerProgramUPDATE                        |      |                  | v           |            | v             |
-| RoleREAD                                      |      |                  |             |            | v             |
-| RoleCREATE                                    |      |                  |             |            | v             |
-| RoleUPDATE                                    |      |                  |             |            | v             |
-| RoleDELETE                                    |      |                  |             |            | v             |
 
 ### Programs
 
-- ProgramCREATE: Create a program
 - ProgramUPDATE: Update a program
 - ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
 - ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
+- ProgramQuestionDELETE: Delete a program question (as asked in PA-app)
 - ProgramCustomAttributesUPDATE: Update custom attributes of program
 - ProgramMetricsREAD: Read program date for metrics/export
 
@@ -196,7 +199,13 @@ Below this table, you can find a description per permission
 ### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
 
 - PaymentVoucherREAD: Read balance of voucher & export voucher
-- PaymentVoucherInstructionUPDATE: Update voucher instructions
+
+### FSP integration - Debit card(s) - (only applicable for programs with debit card management support)
+
+- FspDebitCardREAD: See cards and card details 
+- FspDebitCardBLOCK: Block (pause) a card
+- FspDebitCardUNBLOCK: Unblock (unpause) a card
+- FspDebitCardCREATE: Issue new debit card & permanently block old card 
 
 ### Registration(s)
 
@@ -214,7 +223,6 @@ Below this table, you can find a description per permission
 - RegistrationPersonalREAD: Read all People Affected for program INCLUDING personal data & get note for registration
 - RegistrationPersonalForValidationREAD: Read registration with prefilled answers & download all program answers
 - RegistrationPersonalEXPORT: Read a list of people for export
-- RegistrationPersonalSEARCH: Read registration by name and/or phone number for PM and Field Validation
 - RegistrationPersonalUPDATE: Update note for registration & issue validation
 
 ### Registration(s) - Status
@@ -237,13 +245,5 @@ Below this table, you can find a description per permission
 
 ### User(s)
 
-- AidWorkerCREATE: Create new Aid worker user
-- AidWorkerDELETE: Delete an Aid worker
+- AidWorkerProgramREAD: See Aid workers assigned to program
 - AidWorkerProgramUPDATE: Update Aid worker to assign to program
-
-### Role(s)
-
-- RoleREAD: Read user roles with corresponding permissions
-- RoleCREATE: Create new user role
-- RoleUPDATE: Update user role
-- RoleDELETE: Delete a user role
