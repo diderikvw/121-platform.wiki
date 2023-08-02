@@ -21,6 +21,6 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-do-a-payment-intersolve-visa.drawio.png]]
 
-## Use case: Reissue Card Intersolve Visa
+## Use case: Issue New Card Intersolve Visa
 
 [[/images/use-case-intersolve-visa-reissue-card.drawio.png]]
