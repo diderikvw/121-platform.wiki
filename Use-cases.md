@@ -24,3 +24,7 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 ## Use case: Issue New Card Intersolve Visa
 
 [[/images/use-case-intersolve-visa-issue-new-card.drawio.png]]
+
+## Use case: Do a Payment Commercial Bank of Ethiopia
+
+[[/images/use-case-do-a-payment-Commercial-Bank-of-Ethiopia-Final.drawio.png]]
