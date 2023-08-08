@@ -31,6 +31,7 @@ graph LR
   IntersolveVoucherModule-->WhatsappModule
   CronjobModule-->IntersolveVisaModule
   IntersolveVisaModule-->TransactionsModule
+  IntersolveVisaModule-->MessageModule
   RegistrationsModule-->LookupModule
   RegistrationsModule-->ProgramModule
   RegistrationsModule-->FspModule
