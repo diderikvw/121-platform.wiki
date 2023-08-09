@@ -1,14 +1,14 @@
 This page contains software architecture documentation of the 121 Service, which is the server-side "back-end" of the system.
 
 The 121 Service is described in the following diagrams:
-- "As is" 121 Service Data Model: a UML Class Diagram describing the current structure of the persistent data.
+- "As is" 121 Service Entity Relationship Diagram (ERD): a diagram describing the current structure of the persistent data.
 - "As is" 121 Service Module Diagram: TODO: add brief description
 - "As is" 121 Service API Diagram: a UML Class Diagram describing the current structure of the API
 - "To be" Diagram 121 Service: a UML Class Diagram describing a structure of the API as envisioned be optimized towards from the "as is" structure (work in progress, will change with new insights)
 
-## "As is" 121 Service Data Model
+## "As is" 121 Service Entity Relationship Diagram (ERD)
 
-[[/images/121-service-as-is-data-model.drawio.png|As is Data Model 121 Service]]
+[[/images/121-service-erd.png|As is ERD 121 Service]]
 
 ## "As is" 121 Service Module Diagram
 
