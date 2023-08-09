@@ -22,3 +22,4 @@ Updating the 121 Service Entity Relationship Diagram using DBeaver:
 9. Commit and push the changes in the Wiki Repo.
 
 Alternatively to updating the "custom" ERD as described above, it is possible to quickly generate an ERD on-the-fly. See:
+[Entity Relationship Diagram]
