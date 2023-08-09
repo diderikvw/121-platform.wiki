@@ -16,7 +16,7 @@ Updating the 121 Service Entity Relationship Diagram using DBeaver:
 3. Load the 121-service.erd file from the /images folder in the Repo in DBeaver
 4. Upon opening the .erd file, most changes to the actual database are automatically changed in the ERD, like additions, changes and deletion of attributes and deletion of tables.
 5. However, new tables are not automatically added to the ERD. A simple manual action is needed: go to the Database Navigator and drag and drop the Tables node of the 121-service Schema onto the visualized ERD.
-6. Customize the ERD as you see fit, for example manually re-arranging the tables, adding notes, and/or changing which attributes of tables are shown.
+6. Customize the ERD as you see fit, for example manually re-arranging the tables, adding notes, and/or changing which attributes of tables are shown. See this [DBeaver Wiki page](https://github.com/dbeaver/dbeaver/wiki/ER-Diagrams) for more information.
 7. Save the ERD
 8. Export the ERD to .png file and overwrite the old png file in the /images folder of the Wiki repo.
 9. Commit and push the changes in the Wiki Repo.
