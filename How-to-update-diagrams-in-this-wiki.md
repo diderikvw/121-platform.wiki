@@ -6,7 +6,7 @@ Most of the diagrams in this Wiki were created and can be updated with Diagrams.
 5. Commit and push to GitHub
 
 Some diagrams were not created in Diagrams.net:
-1. At this moment the Actors and Components diagrams are copy-pasted from the now obsolete Enterprise Architect project, so for these diagrams there is no Diagrams.net source file yet.
+1. At this moment the Actors diagram is copy-pasted from the now obsolete Enterprise Architect project, so for this diagram there is no Diagrams.net source file yet.
 2. The 121 Service As Is Entity Relationship Diagram is generated and annotated in DBeaver. See below for more details.
 
 Updating the 121 Service Entity Relationship Diagram using DBeaver:
