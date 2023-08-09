@@ -1,4 +1,4 @@
-Most of the diagrams in this Wiki were created and can be updated with with Diagrams.net:
+Most of the diagrams in this Wiki were created and can be updated with Diagrams.net:
 1. Clone this Wiki repository locally, see "Clone this wiki locally" bottom right.
 2. Go to [diagrams.net](http://diagrams.net) (or install the diagrams.net desktop app) and open the diagram from the repository. Source data is included inside the png files, hence they have the extension .drawio.png, files are located in /images
 3. Edit the diagram
