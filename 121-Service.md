@@ -37,6 +37,7 @@ graph LR
   RegistrationsModule-->FspModule
   RegistrationsModule-->MessageModule
   RegistrationsModule-->IntersolveVisaModule
+  RegistrationsModule-->RegistrationChangeLogModule
   ExportMetricsModule-->ProgramModule
   ExportMetricsModule-->RegistrationsModule
   ExportMetricsModule-->PaymentsModule
@@ -62,9 +63,11 @@ graph LR
   ExportMetricsModule-->TransactionsModule
   ExportMetricsModule-->IntersolveVisaModule
   ExportMetricsModule-->IntersolveVoucherModule
+  ExportMetricsModule-->RegistrationChangeLogModule
   WhatsappIncomingModule-->ImageCodeModule
   WhatsappIncomingModule-->IntersolveVoucherModule
   WhatsappIncomingModule-->WhatsappModule
+  EspocrmModule-->RegistrationsModule
 ```
 
 
