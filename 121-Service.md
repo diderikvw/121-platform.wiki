@@ -6,7 +6,7 @@ The 121 Service is described in the following diagrams:
 
 ## "As is" 121 Service Entity Relationship Diagram (ERD)
 
-[[/images/121-service-erd.png|As is ERD 121 Service]]
+[[/images/121-service.png|As is ERD 121 Service]]
 
 ## "As is" 121 Service Module Diagram
 
