@@ -6,7 +6,7 @@
 				<path name="121-service"/>
 				<path name="121servicedata"/>
 			</entity>
-			<entity id="2" name="at_notification" fq-name="&quot;121-service&quot;.at_notification" order="1" border-width="3" font="Segoe UI:9:0" x="2038" y="3051">
+			<entity id="2" name="at_notification" fq-name="&quot;121-service&quot;.at_notification" order="1" font="Segoe UI:9:0" x="2038" y="3051">
 				<path name="121-service"/>
 				<path name="121servicedata"/>
 			</entity>
@@ -154,6 +154,10 @@
 				<path name="121-service"/>
 				<path name="121servicedata"/>
 			</entity>
+			<entity id="39" name="registration_view_entity" fq-name="&quot;121-service&quot;.registration_view_entity" order="38" font="Segoe UI:9:0" x="344" y="1816">
+				<path name="121-service"/>
+				<path name="121servicedata"/>
+			</entity>
 		</data-source>
 	</entities>
 	<relations>
@@ -192,6 +196,7 @@
 		<relation name="FK_9de58ca3e7c32731a9f6aa3d02f" fq-name="&quot;121-service&quot;.twilio_message.&quot;FK_9de58ca3e7c32731a9f6aa3d02f&quot;" type="fk" pk-ref="26" fk-ref="33"/>
 		<relation name="FK_a7153217f085fbb3a6e30588c4b" fq-name="&quot;121-service&quot;.whatsapp_pending_message.&quot;FK_a7153217f085fbb3a6e30588c4b&quot;" type="fk" pk-ref="26" fk-ref="37"/>
 		<relation name="FK_76a85e893850c2ef7ce4b6441a0" fq-name="&quot;121-service&quot;.safaricom_request.&quot;FK_76a85e893850c2ef7ce4b6441a0&quot;" type="fk" pk-ref="31" fk-ref="30"/>
+		<relation name="FK_cd56d3267e8553557ec97c6741b" fq-name="&quot;121-service&quot;.twilio_message.&quot;FK_cd56d3267e8553557ec97c6741b&quot;" type="fk" pk-ref="31" fk-ref="33"/>
 		<relation name="FK_b2e3f7568dafa9e86ae03910111" fq-name="&quot;121-service&quot;.&quot;action&quot;.&quot;FK_b2e3f7568dafa9e86ae03910111&quot;" type="fk" pk-ref="34" fk-ref="1"/>
 		<relation name="FK_578c6c920a1b5e7c87a7148eb49" fq-name="&quot;121-service&quot;.people_affected_app_data.&quot;FK_578c6c920a1b5e7c87a7148eb49&quot;" type="fk" pk-ref="34" fk-ref="16"/>
 		<relation name="FK_b60be4bf492f3ee8745dfee8806" fq-name="&quot;121-service&quot;.program_aidworker_assignment.&quot;FK_b60be4bf492f3ee8745dfee8806&quot;" type="fk" pk-ref="34" fk-ref="19"/>
