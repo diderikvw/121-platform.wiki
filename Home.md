@@ -15,7 +15,7 @@ Authentication and authorization:
 - [[Roles and Permissions]]
 
 Messaging:
-- [[Mapping of Statuses]]
+- [[Mapping of Message Statuses]]
 
 Setting up the 121 Platform:
 - [[Deployment to Azure]]
