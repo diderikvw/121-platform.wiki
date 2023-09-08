@@ -27,5 +27,8 @@ Using the 121 Platform:
 - [[Integrating with EspoCRM]]
 - [[Logging of actions]]
 
+Integration with Financial Service Providers:
+- [[Mapping of Intersolve Visa Card Statuses]]
+
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
