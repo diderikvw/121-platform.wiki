@@ -4,3 +4,4 @@ To keep the 121 Portal simple and intuitive for Portal Users the system automati
 
 The system determines the "121" Visa Card Status by loading a "definition" CVS file in the code. To see which combination of Intersolve Wallet Status, Intersolve Wallet Blocked, Visa Card Status and if a Wallet is the active Wallet for a person results in which "121" Visa Card Status and possible actions, see the CSV file located here:
 
+services/121-service/src/payments/fsp-integration/intersolve-visa/services/visaStatusMap.csv
