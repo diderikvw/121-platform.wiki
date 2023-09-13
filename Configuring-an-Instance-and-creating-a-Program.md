@@ -38,6 +38,8 @@ This page contains functional descriptions of the configuration options of an In
 8. Try WhatsApp first: if set to 'true', then invitation messages will be tried to WhatsApp first. If it fails, then it defaults to SMS.
 9. Enable maximum payments: if set to 'true' then a maximum number of payments per Person Affected can be set. If the maximum is reached, then the PA automatically goes from status 'Included' to status 'Completed' and can no longer receive payments. When the maximum is increased, the PA can be set back to 'Included' again.
 10. Languages: determines in which languages the program is available in the PA-app. IMPORTANT: English must always be one of the languages currently!
+11. Monitoring Dashboard url: You can use this to set an url to a PowerBI dashboard which will be shown in the /dashboard tab of a program instead of the default metrics.
+12. Evaluation Dashboard url: You can use this to set an url to a PowerBI dashboard which will be shown in the /evaluation tab of a program.
 
 ### Configurations that do not change functionality
 1. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
