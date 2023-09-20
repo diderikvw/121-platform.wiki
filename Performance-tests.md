@@ -2,19 +2,12 @@
 
 You can create large data sets for load/performance testing in multiple ways:
 
-## By blowing up data in the database directly
+## By using a seed script which also creates mock data
 
-NEW:
-- The below-mentioned manual script is now included in a seed script which makes it even easier to run
-- It works only for nlrc-multiple, and within that only loads data for OCW program with Visa FSP
+- You can now use the seed endpoint also to immediately create mock data
+- Currently, it works only for nlrc-multiple, and within that only loads data for OCW program. If needed for other programs, we can clone and adapt this one as needed.
 - You can specify with parameters how much registrations, transactions and messages you want
-- IMPORTANT: this seed script does not yet include blowing up Visa customers & wallets. For this you can still use the manual script mentioned below.
-
-OLD:
-- You can create a small dataset (1 PA) manually and blow this up in the database quickly
-- Use the script and instructions in https://github.com/global-121/121-platform/blob/master/features/test-registration-data/blow-up-registrations-in-db.sql
-- This is by far the quickest way to get a large dataset, especially if you e.g. also want many transactions.
-- The limitation is that there is little diversity in the data, as it's all a copy from itself.
+- The underlying scripts blow up data in the database directly, which is really fast.
 
 ## Via 121's import function
 
