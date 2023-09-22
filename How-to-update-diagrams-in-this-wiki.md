@@ -13,13 +13,10 @@ Updating the 121 Service Entity Relationship Diagram using DBeaver:
 1. Have this Wiki repo cloned locally, see above.
 2. Install DBeaver, the Community edition is sufficient. See: [dbeaver.io](https://dbeaver.io/)
 3. Open DBeaver and create a connection to the 121 Service Database. Test if the connection works.
-3. Load the 121-service.erd file from the /images folder in the Repo in DBeaver
-4. Upon opening the .erd file, most changes to the actual database are automatically changed in the ERD, like additions, changes and deletion of attributes and deletion of tables.
-5. However, new tables are not automatically added to the ERD. A simple manual action is needed: go to the Database Navigator and drag and drop the Tables node of the 121-service Schema onto the visualized ERD.
-6. Customize the ERD as you see fit, for example manually re-arranging the tables, adding notes, and/or changing which attributes of tables are shown. See this [DBeaver Wiki page](https://github.com/dbeaver/dbeaver/wiki/ER-Diagrams) for more information.
-7. Save the ERD
-8. Export the ERD to .png file and overwrite the old png file in the /images folder of the Wiki repo.
-9. Commit and push the changes in the Wiki Repo.
-
-Alternatively to updating the "custom" ERD as described above, it is possible to quickly generate an ERD on-the-fly. See:
-[[Entity Relationship Diagram]]
+4. In DBeaver go to the Projects tab, Diagrams and then right-click to select Create New ERD Diagram.
+5. Select the tables and views to be included into the diagram and give it the name 121-service-erd.
+6. Customize the generated ERD as you see fit, for example manually re-arranging the tables, adding notes, and/or changing which attributes of tables are shown. See this [DBeaver Wiki page](https://github.com/dbeaver/dbeaver/wiki/ER-Diagrams) for more information.
+7. Note: if you already have created the diagram in the past, then when opening it in DBeaver most changes to the actual database are automatically changed in the ERD, like additions, changes and deletion of attributes and deletion of tables. However, new tables are not automatically added to the ERD. A simple manual action is needed: go to the Database Navigator and drag and drop the Tables node of the 121-service Schema onto the visualized ERD.
+8. Save the ERD.
+9. Export the ERD to .png file and overwrite the old png file in the /images folder of the Wiki repo.
+10. Commit and push the changes in the Wiki Repo.
