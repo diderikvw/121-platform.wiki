@@ -11,6 +11,5 @@ Software architecture topics
 - [[Elementary Business Processes]]: a UML Use Case Diagram for each Elementary Business Process that is relevant and valuable to document in more detail than only having it in the Business Processes diagram
 - [[Use cases]]: a UML Activity Diagram for each Use Case from the Elementary Business Process Use Case Diagrams that is relevant and valuable to document in more detail
 - [[Person Affected Status]]: a UML State Machine Diagram documenting the statuses of a Person Affected
-- [[Entity Relationship Diagram]]: a page describing how to auto-generate an Entity Relationship Diagram from a live database of the system
 - [[121 Service]]: a page with various diagrams of the so-called 121 Service, which is the server-side "back-end" of the system
 - [[Guidelines Software Architecture]]: guidelines we follow while working on the 121 service.
