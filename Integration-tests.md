@@ -12,7 +12,7 @@ https://ladjs.github.io/superagent/
 
 ## How to write & run the integration test(s)
 
-The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test.
+The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test. Note that the `test` part in the name is obligatory, as this is used to distinguish Integration test files from Unit test files in the `package.json` commands.
 
 To run the tests you can use the following the commands 
 - To run all integration tests once: `docker exec 121-service npm run test:e2e:all`
