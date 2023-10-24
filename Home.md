@@ -4,7 +4,7 @@ Software Architecture:
 - [[Software Architecture]]
 
 Testing:
-- [[Unit-tests]]
+- [[Unit tests]]
 - [[End-to-end tests]]
 - [[Integration tests]]
 - [[Performance tests]]
