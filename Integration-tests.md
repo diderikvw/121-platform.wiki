@@ -10,13 +10,18 @@ We use SuperAgent for these API tests:
 
 https://ladjs.github.io/superagent/
 
-## How to write & run the integration test(s)
+## How to write Integration tests
 
-The test files can be found in the /test folder of the 121-service. You can make a new *.test.ts file to create a new test. Note that the `test` part in the name is obligatory, as this is used to distinguish Integration test files from Unit test files in the `package.json` commands.
+The test files can be found in the `/test` folder of the 121-service. You can make a new `*.test.ts` file to create a new test.  
 
-To run the tests you can use the following the commands 
-- To run all integration tests once: `docker exec 121-service npm run test:e2e:all`
-- To run and watch all intgration tests: `docker exec 121-service npm run test:watch`
-- Tu run all tests (including also unit tests) run: `docker exec 121-service npm run test`
-- To run all tests in a specific file (in this example it will run update-pa.test.ts): `docker exec 121-service npm run test -t update-pa`
+(The `.test.` part in the name is required, as this is used to 'find' all relevant files by the test-runner.)
 
+## How to run Integration tests
+
+All configuration/set-up to run the integration-tests is contained in the Docker-container of the 121-service.  
+So be sure to run all commands below within the shell of the Docker-container, or prefixed with `docker exec 121-service `
+
+- To run all integration tests once: `npm run test:e2e:all`
+- To watch for changes on all test-files: `npm run test:e2e:watch`
+- To run all tests in a specific file: (in this example it will run `update-pa.test.ts`): `npm run test:e2e:all 'update-pa'`
+- Other options are in the Jest CLI docs: https://jestjs.io/docs/cli
