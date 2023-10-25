@@ -27,6 +27,7 @@ Using the 121 Platform:
 - [[Integrating with Twilio Flex]]
 - [[Integrating with EspoCRM]]
 - [[Logging of actions]]
+- [[Not maintained functionality]]
 
 Integration with Financial Service Providers:
 - [[Mapping of Intersolve Visa Card Statuses]]
