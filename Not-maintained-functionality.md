@@ -4,4 +4,10 @@ Not maintained functionality until further notice:
 1. Aid Worker App (AW App): currently there are no organizations using the AW App
 2. Multi select program questions: no programs are using this question type
 3. XML/CSV FSP: no programs are using this generic Financial Service Provider export and import functionality
+4. Specific FSPs
+  - Africa's Talking
+  - BelCash/HelloCash
+  - BOB Finance
+  - Ukrposhta
+  - VodaCash
 
