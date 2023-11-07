@@ -45,7 +45,7 @@
   - Use the "Advanced edit"-feature
   - Add all necesarry ENV-variables.  
     Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
-    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/121-service/.env.example) for all possible variables and their explanations.
+    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
   - Save these changes.
 
 ---
