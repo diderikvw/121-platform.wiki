@@ -48,19 +48,20 @@
     - Click "**Create Messaging Service**"
     - Fill in the required fields.
 
-  - Create secrets (for default users, `RESET_SECRET`, etc)
+  - Create secrets (passwords for default users, `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET` etc)
     - For example using the Bitwarden Generator.
+
   - 
 
 
 ---
 
-- Configure the 121-service ENV-variables
+- Configure the 121-service `ENV`-variables
 
   - Go to the App Service resource in Azure Portal
   - Go to "Configuration"
   - Use the "Advanced edit"-feature
-  - Add all necesarry ENV-variables.  
+  - Add all necessary `ENV`-variables.  
     Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
     See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
   - Save these changes.
