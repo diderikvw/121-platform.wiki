@@ -36,6 +36,23 @@
     - Set "Plan type" to "Standard"
     - Set "Deployment details / Source" to "Other" (will be handled by GitHub Action workflow-file)
 
+- Create the new credentials/secrets
+
+  - Create Twilio sub-account
+    - Go to: <https://console.twilio.com/us1/account/manage-account/subaccounts>
+    - Click "**Create subaccount**"
+    - Give it the name of the client
+    - Note down the `SID`-value
+  - Create Twilio Messaging Service
+    - Go to: <https://console.twilio.com/us1/service/sms/create>
+    - Click "**Create Messaging Service**"
+    - Fill in the required fields.
+
+  - Create secrets (for default users, `RESET_SECRET`, etc)
+    - For example using the Bitwarden Generator.
+  - 
+
+
 ---
 
 - Configure the 121-service
