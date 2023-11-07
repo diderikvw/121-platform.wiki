@@ -55,7 +55,7 @@
 
 ---
 
-- Configure the 121-service
+- Configure the 121-service ENV-variables
 
   - Go to the App Service resource in Azure Portal
   - Go to "Configuration"
@@ -64,6 +64,16 @@
     Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
     See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
   - Save these changes.
+
+- Configure the 121-service CORS-settings
+  - Go to the App Service resource in Azure Portal
+  - Go to "API" / "CORS"
+  - Enable "**Enable Access-Control-Allow-Credentials**"
+  - Set the following as the "Allowed Origins":
+    - `https://<client>.121.global`
+    - `https://*.<client>.121.global`
+    - `https://<app-service-hostname>.azurewebsites.net`
+  - Click "**Save**"
 
 ---
 
