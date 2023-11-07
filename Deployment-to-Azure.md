@@ -29,7 +29,7 @@
     - Continue to "Monitoring"
     - Enable Application Insights and set it to the previously created resource
 
-  - Create Interface - Portal/Register/Verify: Azure Static Web App
+  - Create Interface - Portal/Register/~~Verify~~: Azure Static Web App
 
     - Go to: <https://portal.azure.com/#create/Microsoft.StaticApp>
     - Fill in the required fields.
@@ -106,7 +106,7 @@
   - Set "Domain" to the preferred `client-Y.121.global` value
   - Use the provided details to set the required DNS-records for the `121.global` domain.
 
-- Connect sub-domain(s) to interface(s) Portal/Register/Verify:
+- Connect sub-domain(s) to interface(s) Portal/Register/~~Verify~~:
   - Go to the Azure resource "Settings / Custom domains"-page
   - Click "**+ Add / Custom domain on other DNS**"
   - Set "Domain name" to the preferred `<interface>.client-Y.121.global` value
