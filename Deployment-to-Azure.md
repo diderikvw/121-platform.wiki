@@ -1,5 +1,42 @@
 # How To Deploy the 121-platform to Azure
 
+- Prepare client-specific secrets/credentials/names
+
+  - Define the client-name (i.e. "`nlrc`", "`krcs`", "`dorcas`", etc.)  
+    The `instance-hostname` will become: `https://<client-name>.121.global`
+
+  - Create 121-platform secrets:  
+    Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.  
+    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
+
+  - Store these instance-specific secrets in Bitwarden.
+
+    - Name: "121 Instance - client: `<client-name>` - Secrets"
+    - Username: `admin@example.org` (for now, can be client-specific later)
+    - Password: (long/42+ char. string, same as `USERCONFIG_121_SERVICE_PASSWORD_ADMIN`)
+    - URL(s):
+      - `https://<client-name>.121.global/`
+      - `https://portal.<client-name>.121.global/`
+    - `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET`; Both need to be random (long/42+ char.) strings.
+    - `POSTGRES_USER`, `POSTGRES_PASSWORD`; Use applicable values from database-server.
+
+  - Create Twilio credentials
+
+    - Create Twilio sub-account
+
+      - Go to: <https://console.twilio.com/us1/account/manage-account/subaccounts>
+      - Click "**Create subaccount**"
+      - Give it the name of the client
+      - Note down the `SID`-value (starts with "`AC`")
+
+    - Create Twilio Messaging Service
+      - Go to: <https://console.twilio.com/us1/service/sms/create>
+      - Click "**Create Messaging Service**"
+      - Fill in the required fields.
+      - Note down the "Messaging Service `SID`"-value (starts with "`MG`")
+      - Set the "Incoming messages" / "Send a webhook" / "Request URL" to:  
+        `<instance-hostname>/api/notifications/whatsapp/incoming#rp=5xx,ct`
+
 - Create the necessary (Azure) resources  
   Remember to add appropriate Tags to every newly created resource! (i.e. `group=121`, `client`,`ownerEmail`, etc.)
 
@@ -16,12 +53,12 @@
   - Create ApplicationInsights + log-analytics workspace
 
     - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
-    - Fill in the required fields
+    - Fill in the required fields; Use the naming convention: `121-<client-name>`
 
   - Create Azure App Service for 121-service
 
     - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
-    - Fill in the required fields.
+    - Fill in the required fields; Use the naming convention: `121-<client-name>`
     - Set "Publish" to "`Code`"
     - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
     - Continue to "Deployment"
@@ -32,27 +69,9 @@
   - Create Interface - Portal/Register/~~Verify~~: Azure Static Web App
 
     - Go to: <https://portal.azure.com/#create/Microsoft.StaticApp>
-    - Fill in the required fields.
+    - Fill in the required fields; Use the naming convention: `121-<portal/register/verify>-<client-name>`
     - Set "Plan type" to "Standard"
     - Set "Deployment details / Source" to "Other" (will be handled by GitHub Action workflow-file)
-
-- Create the new credentials/secrets
-
-  - Create Twilio sub-account
-    - Go to: <https://console.twilio.com/us1/account/manage-account/subaccounts>
-    - Click "**Create subaccount**"
-    - Give it the name of the client
-    - Note down the `SID`-value
-  - Create Twilio Messaging Service
-    - Go to: <https://console.twilio.com/us1/service/sms/create>
-    - Click "**Create Messaging Service**"
-    - Fill in the required fields.
-
-  - Create secrets (passwords for default users, `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET` etc)
-    - For example using the Bitwarden Generator.
-
-  - 
-
 
 ---
 
@@ -61,9 +80,7 @@
   - Go to the App Service resource in Azure Portal
   - Go to "Configuration"
   - Use the "Advanced edit"-feature
-  - Add all necessary `ENV`-variables.  
-    Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
-    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
+  - Add all necessary `ENV`-variables. Use the previously created `.env.<client-name>`-file.
   - Save these changes.
 
 - Configure the 121-service CORS-settings
