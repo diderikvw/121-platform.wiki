@@ -62,7 +62,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
     ```sql
     CREATE SCHEMA IF NOT EXISTS "121-service";
-    CREATE USER "username" WITH PASSWORD "password";
+    CREATE USER "username" WITH PASSWORD 'password';
     GRANT ALL PRIVILEGES ON DATABASE "db-name" TO "username";
     GRANT ALL PRIVILEGES ON SCHEMA "121-service" TO "username";
     ```
