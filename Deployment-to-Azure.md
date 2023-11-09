@@ -2,23 +2,26 @@
 
 ## Prepare client-specific names/secrets/credentials
 
-- Define the client-name (i.e. "`nlrc`", "`krcs`", "`dorcas`", etc.)  
-  The `instance-hostname` will become: `https://<client-name>.121.global`
+- Define the client-name.  
+  The `instance-hostname` will become: `https://<client-name>.121.global`.
+
+  As a naming-convention, for Red Cross/Red Crescent entities, we use the `<country-name>.121.global` convention.  
+  Country-names will be in `lowercase-with-dashes` and spelled as seen on the main-navigation of the [IFRC GO website](https://go.ifrc.org/), or using the API: <https://goadmin.ifrc.org/api/v2/country/?record_type=1&is_deprecated=false&is_nationalsociety=true&limit=500>
 
 - Create 121-platform secrets:  
   Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.  
   See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
 
-- Store these instance-specific secrets in Bitwarden.
+- Store these instance-specific secrets in Bitwarden:
 
   - Name: "121 Instance - client: `<client-name>` - Secrets"
-  - Username: `admin@example.org` (for now, can be client-specific later)
-  - Password: (long/42+ char. string, same as `USERCONFIG_121_SERVICE_PASSWORD_ADMIN`)
-  - URL(s):
-    - `https://<client-name>.121.global/`
-    - `https://portal.<client-name>.121.global/`
-  - `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET`; Both need to be random (long/42+ char.) strings.
-  - `POSTGRES_USER`, `POSTGRES_PASSWORD`; Use applicable values from database-server.
+  - Username: Use `USERCONFIG_121_SERVICE_EMAIL_ADMIN`
+  - Password: Use `USERCONFIG_121_SERVICE_PASSWORD_ADMIN`
+  - URL(s): `<instance-hostname>`, `https://portal.<instance-hostname>/`
+  - Store as "Custom (hidden) fields":
+    - `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET`
+    - `POSTGRES_USER`, `POSTGRES_PASSWORD`
+    - Any additional FSP-specific credentials
 
 - Create Twilio credentials
 
@@ -48,15 +51,28 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to "Settings / Databases"
   - Click "**+ Add**"
   - Set a name, click "**Save**"
-  - Click "**Connect**" next to the created database;
-  - Run query: `CREATE SCHEMA IF NOT EXISTS "121-service";`
+  - Click "**Connect**" next to the created database;  
+    Use the 'master user/password' for the specified database.
+  - Run the following queries (line by line):
+    With the values from the `.env`-file for:
+
+    - `POSTGRES_USER` for "`username`"
+    - `POSTGRES_PASSWORD` for "`password`"
+    - `POSTGRES_DBNAME` for "`db-name`"
+
+    ```sql
+    CREATE SCHEMA IF NOT EXISTS "121-service";
+    CREATE USER "username" WITH PASSWORD "password";
+    GRANT ALL PRIVILEGES ON DATABASE "db-name" TO "username";
+    GRANT ALL PRIVILEGES ON SCHEMA "121-service" TO "username";
+    ```
 
 - Create ApplicationInsights + log-analytics workspace
 
   - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
 
-- Create Azure App Service for 121-service
+- Create Azure App Service for the 121-service API
 
   - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
@@ -67,7 +83,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Continue to "Monitoring"
   - Enable Application Insights and set it to the previously created resource
 
-- Create Interface - Portal/Register/~~Verify~~: Azure Static Web App
+- Create Azure Static Web App(s) for the interface(s): Portal/Register/~~Verify~~
 
   - Go to: <https://portal.azure.com/#create/Microsoft.StaticApp>
   - Fill in the required fields; Use the naming convention: `121-<portal/register/verify>-<client-name>`
@@ -84,6 +100,9 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to "Configuration"
   - Use the "Advanced edit"-feature
   - Add all necessary `ENV`-variables. Use the previously created `.env.<client-name>`-file.
+  - Also add:
+    - `WEBSITE_RUN_FROM_PACKAGE` with value "`1`"
+    - `WEBSITE_LOAD_CERTIFICATES` with value "`*`"
   - Save these changes.
 
 - Configure the 121-service `CORS`-settings
@@ -91,9 +110,9 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to "API" / "CORS"
   - Enable "**Enable Access-Control-Allow-Credentials**"
   - Set the following as the "Allowed Origins":
-    - `https://<client>.121.global`
-    - `https://*.<client>.121.global`
-    - `https://<app-service-hostname>.azurewebsites.net`
+    - `https://<client-name>.121.global`
+    - `https://*.<client-name>.121.global`
+    - `https://121-<client-name>.azurewebsites.net`
   - Click "**Save**"
 
 ---
@@ -144,16 +163,22 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ## Connect sub-domain(s) to Azure-resources
 
+### Connect the 121-service
+
 - Go to the Azure resource "Settings / Custom domains"-page
 - Click "**+ Add custom domain**"
 - Set "Domain provider" to "All other domain services"
-- Set "Domain" to the preferred `client-Y.121.global` value
-- Use the provided details to set the required DNS-records for the `121.global` domain.
+- Set "Domain" to the preferred `<client-name>.121.global` value
+- Use the provided details to set the required DNS-records.
 
-- Connect sub-domain(s) to interface(s) Portal/Register/~~Verify~~:
-  - Go to the Azure resource "Settings / Custom domains"-page
-  - Click "**+ Add / Custom domain on other DNS**"
-  - Set "Domain name" to the preferred `<interface>.client-Y.121.global` value
-  - Use the provided details to set the required DNS-records for the `121.global` domain.
+### Connect the interface(s)
+
+- Go to the Azure resource "Settings / Custom domains"-page
+- Click "**+ Add / Custom domain on other DNS**"
+- Set "Domain name" to the preferred value:
+  - "`portal.<client-name>.121.global`"
+  - "`register.<client-name>.121.global`"
+  - "`verify.<client-name>.121.global`"
+- Use the provided details to set the required DNS-records.
 
 ---
