@@ -28,3 +28,7 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 ## Use case: Do a Payment Commercial Bank of Ethiopia
 
 [[/images/use-case-send-payment-instructions-commercial-bank-of-ethiopia.drawio.png]]
+
+## Use case: Send message to PA
+
+[[/images/use-case-send-message-to-pa.drawio.png]]
