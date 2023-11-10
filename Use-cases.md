@@ -32,3 +32,7 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 ## Use case: Send message to PA
 
 [[/images/use-case-send-message-to-pa.drawio.png]]
+
+## Use case: Do job from Message Queue
+
+[[/images/use-case-do-job-from-messsage-queue.drawio.png]]
