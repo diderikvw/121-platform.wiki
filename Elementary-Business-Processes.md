@@ -22,6 +22,6 @@ An Elementary Business Process is a Business Process that the 121 Platform suppo
 
 [[/images/ebp-send-message-to-pa.drawio.png|Send message to PA]]
 
-## Do job from Message Queue
+## Do job from Queue
 
-[[/images/ebp-do-job-from-message-queue.drawio.png|Do job from Message Queue]]
+[[/images/ebp-do-job-from-queue.drawio.png|Do job from Queue]]
