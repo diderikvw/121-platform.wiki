@@ -35,4 +35,4 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 ## Use case: Do job from Message Queue
 
-[[/images/use-case-do-job-from-messsage-queue.drawio.png]]
+[[/images/use-case-do-job-from-message-queue.drawio.png]]
