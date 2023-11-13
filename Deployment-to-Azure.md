@@ -182,3 +182,21 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Use the provided details to set the required DNS-records.
 
 ---
+
+### Create monitoring Azure Dashboard from ApplicationInsights-data
+
+- Download an existing dashboard as a `JSON`-file
+- Edit all names/references/identifiers to match the new instance
+- Go to an existing "Azure Shared Dashboard"
+- Click "**⇡ Upload**"
+- Make additional adjustments to (sub-)titles/queries
+- Click "**Share**" and include the appropriate resource-group + tags
+
+---
+
+### Update 121-Platform Status page
+
+- Edit [status/index.html](https://github.dev/global-121/status/blob/main/index.html)
+- Duplicate a `<section>` from a similar instance
+- Update all names/titles/URLs/other references for the new `client-name` instance
+- Merge the changes into `main`
