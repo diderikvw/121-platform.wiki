@@ -67,10 +67,12 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - `POSTGRES_DBNAME` for "`db-name`"
 
     ```sql
+    CREATE SCHEMA IF NOT EXISTS "121-service";
     CREATE ROLE "username" LOGIN PASSWORD 'password';
     GRANT ALL PRIVILEGES ON DATABASE "db-name" TO "username";
-    CREATE SCHEMA IF NOT EXISTS "121-service";
     GRANT ALL PRIVILEGES ON SCHEMA "121-service" TO "username";
+    ALTER DEFAULT PRIVILEGES IN SCHEMA "121-service" GRANT ALL PRIVILEGES ON TABLES TO "username";
+    ALTER DEFAULT PRIVILEGES IN SCHEMA "121-service" GRANT ALL PRIVILEGES ON SEQUENCES TO "username";
     ```
 
 - Create ApplicationInsights + log-analytics workspace
@@ -113,6 +115,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Save these changes.
 
 - Configure the 121-service `CORS`-settings
+
   - Go to the App Service resource in Azure Portal
   - Go to "API" / "CORS"
   - Enable "**Enable Access-Control-Allow-Credentials**"
@@ -120,6 +123,13 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - `https://<client-name>.121.global`
     - `https://*.<client-name>.121.global`
     - `https://121-<client-name>.azurewebsites.net`
+  - Click "**Save**"
+
+- Enable logging(Docker logs) for the 121-service
+  - Go to the App Service resource in Azure Portal
+  - Go to "Monitoring / App Service Logs"
+  - Set "Application logging" to "File System"
+  - Fill in all required fields
   - Click "**Save**"
 
 ---
