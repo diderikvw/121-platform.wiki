@@ -67,9 +67,9 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - `POSTGRES_DBNAME` for "`db-name`"
 
     ```sql
-    CREATE SCHEMA IF NOT EXISTS "121-service";
-    CREATE USER "username" WITH PASSWORD 'password';
+    CREATE ROLE "username" LOGIN PASSWORD 'password';
     GRANT ALL PRIVILEGES ON DATABASE "db-name" TO "username";
+    CREATE SCHEMA IF NOT EXISTS "121-service";
     GRANT ALL PRIVILEGES ON SCHEMA "121-service" TO "username";
     ```
 
@@ -124,6 +124,28 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
+## Connect sub-domain(s) to Azure-resources
+
+### Connect the 121-service
+
+- Go to the Azure resource "Settings / Custom domains"-page
+- Click "**+ Add custom domain**"
+- Set "Domain provider" to "All other domain services"
+- Set "Domain" to the preferred `<client-name>.121.global` value
+- Use the provided details to set the required DNS-records.
+
+### Connect the interface(s)
+
+- Go to the Azure resource "Settings / Custom domains"-page
+- Click "**+ Add / Custom domain on other DNS**"
+- Set "Domain name" to the preferred value:
+  - "`portal.<client-name>.121.global`"
+  - "`register.<client-name>.121.global`"
+  - "`verify.<client-name>.121.global`"
+- Use the provided details to set the required DNS-records.
+
+---
+
 ## Set up build/deployment-workflow in GitHub
 
 - Create a new GitHub "environment" to contain deployment secrets
@@ -165,28 +187,6 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
   - Merge these files into the `master`-branch of the `121-platform`-repository.
-
----
-
-## Connect sub-domain(s) to Azure-resources
-
-### Connect the 121-service
-
-- Go to the Azure resource "Settings / Custom domains"-page
-- Click "**+ Add custom domain**"
-- Set "Domain provider" to "All other domain services"
-- Set "Domain" to the preferred `<client-name>.121.global` value
-- Use the provided details to set the required DNS-records.
-
-### Connect the interface(s)
-
-- Go to the Azure resource "Settings / Custom domains"-page
-- Click "**+ Add / Custom domain on other DNS**"
-- Set "Domain name" to the preferred value:
-  - "`portal.<client-name>.121.global`"
-  - "`register.<client-name>.121.global`"
-  - "`verify.<client-name>.121.global`"
-- Use the provided details to set the required DNS-records.
 
 ---
 
