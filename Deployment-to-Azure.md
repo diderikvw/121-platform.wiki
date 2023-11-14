@@ -30,15 +30,21 @@
     - Go to: <https://console.twilio.com/us1/account/manage-account/subaccounts>
     - Click "**Create sub-account**"
     - Give it the name of the client
-    - Note down the `SID`-value (starts with "`AC`")
+    - Note down the `SID`-value (starts with "`AC`") as `TWILIO_SID` in the `.env`-file
+    - Open the sub-account's console and copy the "Auth Token" as `TWILIO_AUTHTOKEN` in the `.env`-file
 
   - Create Twilio Messaging Service
     - Go to: <https://console.twilio.com/us1/service/sms/create>
+    - Make sure to use the Twilio Console from the main-account (NOT the sub-account)
     - Click "**Create Messaging Service**"
     - Fill in the required fields.
-    - Note down the "Messaging Service `SID`"-value (starts with "`MG`")
-    - Set the "Incoming messages" / "Send a webhook" / "Request URL" to:  
+    - Note down the "Messaging Service `SID`"-value (starts with "`MG`") as `TWILIO_MESSAGING_SID` in the `.env`-file
+    - Set the "Incoming messages" / "Send a webhook" / "Request URL" to: (when applicable)  
       `<instance-hostname>/api/notifications/whatsapp/incoming#rp=5xx,ct`
+    - Set the "Delivery Status Callback" / "Callback URL" to:  
+      `<instance-hostname>/api/notifications/whatsapp/status#rp=5xx,ct` or;  
+      `<instance-hostname>/api/notifications/sms/status#rp=5xx,ct` (when applicable)
+    - After finishing set-up, note down "Messaging Service SID" as `TWILIO_MESSAGING_SID` in the `.env`-file
 
 ## Create the Azure-resources
 
@@ -71,6 +77,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
   - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
+  - Note down the "Connection String" as `APPLICATIONINSIGHTS_CONNECTION_STRING` in the `.env`-file.
 
 - Create Azure App Service for the 121-service API
 
