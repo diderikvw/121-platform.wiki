@@ -124,7 +124,21 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-## Create the build/deploy-workflow files
+## Set up build/deployment-workflow in GitHub
+
+- Create a new GitHub "environment" to contain deployment secrets
+
+  - Go to: <https://github.com/global-121/121-platform/settings/environments/new>
+  - Add a new environment named `client-Y` (where `Y` is the name of the client)
+  - Set the "Deployment branches" to "Protected branches"
+  - Add the environments secrets:
+    - `AZURE_WEBAPP_PUBLISH_PROFILE`  
+      You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".  
+      You need the full contents of this downloaded file.
+    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`  
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`  
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`  
+      You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
 
 - Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
   Where `client-X` is an existing reference-instance, and `client-Y` is the instance-to-be-created.
@@ -151,20 +165,6 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
   - Merge these files into the `master`-branch of the `121-platform`-repository.
-
-- Create a new GitHub "environment" to contain deployment secrets
-
-  - Go to: <https://github.com/global-121/121-platform/settings/environments/new>
-  - Add a new environment named `client-Y` (where `Y` is the name of the client)
-  - Set the "Deployment branches" to "Protected branches"
-  - Add the environments secrets:
-    - `AZURE_WEBAPP_PUBLISH_PROFILE`  
-      You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".  
-      You need the full contents of this downloaded file.
-    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`  
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`  
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`  
-      You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
 
 ---
 
