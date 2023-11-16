@@ -112,6 +112,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Also add:
     - `WEBSITE_RUN_FROM_PACKAGE` with value "`1`"
     - `WEBSITE_LOAD_CERTIFICATES` with value "`*`"
+    - Set all `MOCK_*`-flags for FSPs to "`TRUE`" (Or to production-settings when already known)
   - Save these changes.
 
 - Configure the 121-service `CORS`-settings
