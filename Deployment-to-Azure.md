@@ -200,7 +200,9 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-### Create monitoring Azure Dashboard from ApplicationInsights-data
+### Set up monitoring with Azure Application Insights
+
+### Create monitoring Dashboard
 
 - Download an existing dashboard as a `JSON`-file
 - Edit all names/references/identifiers to match the new instance
@@ -208,6 +210,18 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Click "**⇡ Upload**"
 - Make additional adjustments to (sub-)titles/queries
 - Click "**Share**" and include the appropriate resource-group + tags
+
+### Set up notifications for critical errors
+
+- Go to the previously created "Application Insights"-resource of the instance
+- Go to the "Monitoring / Alerts" page
+- Click the "**Alert rules**" button
+- Click the "**+ Add**" button
+- Set "Signal name" to "Custom log search"
+- Set the following "Search query": `requests | union exceptions | where resultCode == 500 or severityLevel > 3`
+- Set under "Alert logic" the "Threshold value" to `1`
+- On the "Actions" step, with "**+ Select action groups**" select: "121 Azure Services Monitoring"
+- Fill in all other steps/properties where necessary. (Including "Tags")
 
 ---
 
