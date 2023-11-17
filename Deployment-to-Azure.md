@@ -2,14 +2,14 @@
 
 ## Prepare client-specific names/secrets/credentials
 
-- Define the client-name.  
+- Define the client-name.
   The `instance-hostname` will become: `https://<client-name>.121.global`.
 
-  As a naming-convention, for Red Cross/Red Crescent entities, we use the `<country-name>.121.global` convention.  
+  As a naming-convention, for Red Cross/Red Crescent entities, we use the `<country-name>.121.global` convention.
   Country-names will be in `lowercase-with-dashes` and spelled as seen on the main-navigation of the [IFRC GO website](https://go.ifrc.org/), or using the API: <https://goadmin.ifrc.org/api/v2/country/?record_type=1&is_deprecated=false&is_nationalsociety=true&limit=500>
 
-- Create 121-platform secrets:  
-  Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.  
+- Create 121-platform secrets:
+  Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.
   See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
 
 - Store these instance-specific secrets in Bitwarden:
@@ -39,10 +39,10 @@
     - Click "**Create Messaging Service**"
     - Fill in the required fields.
     - Note down the "Messaging Service `SID`"-value (starts with "`MG`") as `TWILIO_MESSAGING_SID` in the `.env`-file
-    - Set the "Incoming messages" / "Send a webhook" / "Request URL" to: (when applicable)  
+    - Set the "Incoming messages" / "Send a webhook" / "Request URL" to: (when applicable)
       `<instance-hostname>/api/notifications/whatsapp/incoming#rp=5xx,ct`
-    - Set the "Delivery Status Callback" / "Callback URL" to:  
-      `<instance-hostname>/api/notifications/whatsapp/status#rp=5xx,ct` or;  
+    - Set the "Delivery Status Callback" / "Callback URL" to:
+      `<instance-hostname>/api/notifications/whatsapp/status#rp=5xx,ct` or;
       `<instance-hostname>/api/notifications/sms/status#rp=5xx,ct` (when applicable)
     - After finishing set-up, note down "Messaging Service SID" as `TWILIO_MESSAGING_SID` in the `.env`-file
 
@@ -57,7 +57,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to "Settings / Databases"
   - Click "**+ Add**"
   - Set a name, click "**Save**"
-  - Click "**Connect**" next to the created database;  
+  - Click "**Connect**" next to the created database;
     Use the 'master user/password' for the specified database.
   - Run the following queries (line by line):
     With the values from the `.env`-file for:
@@ -165,12 +165,12 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Add a new environment named `client-Y` (where `Y` is the name of the client)
   - Set the "Deployment branches" to "Protected branches"
   - Add the environments secrets:
-    - `AZURE_WEBAPP_PUBLISH_PROFILE`  
-      You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".  
+    - `AZURE_WEBAPP_PUBLISH_PROFILE`
+      You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".
       You need the full contents of this downloaded file.
-    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`  
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`  
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`  
+    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`
       You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
 
 - Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
@@ -232,3 +232,20 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Duplicate a `<section>` from a similar instance
 - Update all names/titles/URLs/other references for the new `client-name` instance
 - Merge the changes into `main`
+
+---
+
+### Deploy twilio mock service
+- Create an App Service in Azure
+- Add the following env variables:
+  - `APP_TITLE`
+  - `ENV_ICON`
+  - `ENV_NAME`
+  - `MOCK_TWILIO_URL` Should be the same as the url of the app service with /
+  - `NODE_ENV` (test)
+- Open VsCode in the twilio-mock-service folder `services/twilio-mock-service`
+- Install Azure Tools in VsCode
+- Login to Azure in VsCode
+- Under `Recourses` -> `AppServices` right click the name of the App Service you want to deploy too (`121-mock`)
+- Select `Deploy to Web App..`
+- Wait for a few minutes
