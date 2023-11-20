@@ -17,9 +17,6 @@ This page contains functional descriptions of the configuration options of an In
 
 *** If there is ever a need for these values to be program-specific, these could be switched from instance-data to program-data.
 
-## Configuration of audio in PA-app
-1. Audio files can be supplied for each text-element in the PA-app. If provided, a button appears that upon click will read the text. If not provided, no button appears.
-
 ## Creating a Program
 ### Main configurations
 1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the statuses Selected for Validation and Validated, Portal Users can download a Validation list, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.

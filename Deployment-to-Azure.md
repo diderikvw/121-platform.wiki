@@ -1,115 +1,251 @@
 # How To Deploy the 121-platform to Azure
 
-- Create the necessary (Azure) resources  
-  Remember to add appropriate Tags to every newly created resource! (i.e. `group=121`, `client`,`ownerEmail`, etc.)
+## Prepare client-specific names/secrets/credentials
 
-  - Create new database/schema
+- Define the client-name.
+  The `instance-hostname` will become: `https://<client-name>.121.global`.
 
-    - Go to: <https://portal.azure.com/#view/HubsExtension/BrowseResource/resourceType/Microsoft.DBforPostgreSQL%2Fservers>
-    - Select the prefered database-resource
-    - Go to "Settings / Databases"
-    - Click "**+ Add**"
-    - Set a name, click "**Save**"
-    - Click "**Connect**" next to the created database;
-    - Run query: `CREATE SCHEMA IF NOT EXISTS "121-service";`
+  As a naming-convention, for Red Cross/Red Crescent entities, we use the `<country-name>.121.global` convention.
+  Country-names will be in `lowercase-with-dashes` and spelled as seen on the main-navigation of the [IFRC GO website](https://go.ifrc.org/), or using the API: <https://goadmin.ifrc.org/api/v2/country/?record_type=1&is_deprecated=false&is_nationalsociety=true&limit=500>
 
-  - Create ApplicationInsights + log-analytics workspace
+- Create 121-platform secrets:
+  Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.
+  See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
 
-    - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
-    - Fill in the required fields
+- Store these instance-specific secrets in Bitwarden:
 
-  - Create Azure App Service for 121-service
+  - Name: "121 Instance - client: `<client-name>` - Secrets"
+  - Username: Use `USERCONFIG_121_SERVICE_EMAIL_ADMIN`
+  - Password: Use `USERCONFIG_121_SERVICE_PASSWORD_ADMIN`
+  - URL(s): `<instance-hostname>`, `https://portal.<instance-hostname>/`
+  - Store as "Custom (hidden) fields":
+    - `RESET_SECRET`, `SECRETS_121_SERVICE_SECRET`
+    - `POSTGRES_USER`, `POSTGRES_PASSWORD`
+    - Any additional FSP-specific credentials
 
-    - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
+- Create Twilio credentials
+
+  - Create Twilio sub-account
+
+    - Go to: <https://console.twilio.com/us1/account/manage-account/subaccounts>
+    - Click "**Create sub-account**"
+    - Give it the name of the client
+    - Note down the `SID`-value (starts with "`AC`") as `TWILIO_SID` in the `.env`-file
+    - Open the sub-account's console and copy the "Auth Token" as `TWILIO_AUTHTOKEN` in the `.env`-file
+
+  - Create Twilio Messaging Service
+    - Go to: <https://console.twilio.com/us1/service/sms/create>
+    - Make sure to use the Twilio Console from the main-account (NOT the sub-account)
+    - Click "**Create Messaging Service**"
     - Fill in the required fields.
-    - Set "Publish" to "`Code`"
-    - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
-    - Continue to "Deployment"
-    - Set "GitHub Actions settings / Continuous deployment" to "Disabled" (will be handled by GitHub Action workflow-file)
-    - Continue to "Monitoring"
-    - Enable Application Insights and set it to the previously created resource
+    - Note down the "Messaging Service `SID`"-value (starts with "`MG`") as `TWILIO_MESSAGING_SID` in the `.env`-file
+    - Set the "Incoming messages" / "Send a webhook" / "Request URL" to: (when applicable)
+      `<instance-hostname>/api/notifications/whatsapp/incoming#rp=5xx,ct`
+    - Set the "Delivery Status Callback" / "Callback URL" to:
+      `<instance-hostname>/api/notifications/whatsapp/status#rp=5xx,ct` or;
+      `<instance-hostname>/api/notifications/sms/status#rp=5xx,ct` (when applicable)
+    - After finishing set-up, note down "Messaging Service SID" as `TWILIO_MESSAGING_SID` in the `.env`-file
 
-  - Create Interface - Portal/Register/Verify: Azure Static Web App
+## Create the Azure-resources
 
-    - Go to: <https://portal.azure.com/#create/Microsoft.StaticApp>
-    - Fill in the required fields.
-    - Set "Plan type" to "Standard"
-    - Set "Deployment details / Source" to "Other" (will be handled by GitHub Action workflow-file)
+Remember to add appropriate Tags to every newly created resource! (i.e. `group=121`, `client`,`ownerEmail`, etc.)
+
+- Create new database/schema
+
+  - Go to: <https://portal.azure.com/#view/HubsExtension/BrowseResource/resourceType/Microsoft.DBforPostgreSQL%2Fservers>
+  - Select the preferred database-resource
+  - Go to "Settings / Databases"
+  - Click "**+ Add**"
+  - Set a name, click "**Save**"
+  - Click "**Connect**" next to the created database;
+    Use the 'master user/password' for the specified database.
+  - Run the following queries (line by line):
+    With the values from the `.env`-file for:
+
+    - `POSTGRES_USER` for "`username`"
+    - `POSTGRES_PASSWORD` for "`password`"
+    - `POSTGRES_DBNAME` for "`db-name`"
+
+    ```sql
+    CREATE SCHEMA IF NOT EXISTS "121-service";
+    CREATE ROLE "username" LOGIN PASSWORD 'password';
+    GRANT ALL PRIVILEGES ON DATABASE "db-name" TO "username";
+    GRANT ALL PRIVILEGES ON SCHEMA "121-service" TO "username";
+    ALTER DEFAULT PRIVILEGES IN SCHEMA "121-service" GRANT ALL PRIVILEGES ON TABLES TO "username";
+    ALTER DEFAULT PRIVILEGES IN SCHEMA "121-service" GRANT ALL PRIVILEGES ON SEQUENCES TO "username";
+    ```
+
+- Create ApplicationInsights + log-analytics workspace
+
+  - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
+  - Fill in the required fields; Use the naming convention: `121-<client-name>`
+  - Note down the "Connection String" as `APPLICATIONINSIGHTS_CONNECTION_STRING` in the `.env`-file.
+
+- Create Azure App Service for the 121-service API
+
+  - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
+  - Fill in the required fields; Use the naming convention: `121-<client-name>`
+  - Set "Publish" to "`Code`"
+  - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
+  - Continue to "Deployment"
+  - Set "GitHub Actions settings / Continuous deployment" to "Disabled" (will be handled by GitHub Action workflow-file)
+  - Continue to "Monitoring"
+  - Enable Application Insights and set it to the previously created resource
+
+- Create Azure Static Web App(s) for the interface(s): Portal/Register/~~Verify~~
+
+  - Go to: <https://portal.azure.com/#create/Microsoft.StaticApp>
+  - Fill in the required fields; Use the naming convention: `121-<portal/register/verify>-<client-name>`
+  - Set "Plan type" to "Standard"
+  - Set "Deployment details / Source" to "Other" (will be handled by GitHub Action workflow-file)
 
 ---
 
-- Configure the 121-service
+## Configure the 121-service
+
+- Configure the 121-service `ENV`-variables
 
   - Go to the App Service resource in Azure Portal
   - Go to "Configuration"
   - Use the "Advanced edit"-feature
-  - Add all necesarry ENV-variables.  
-    Re-use/copy selectively from the "Advanced edit"-output of the "Staging/Test/Other-client" App Service
-    See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/121-service/.env.example) for all possible variables and their explanations.
+  - Add all necessary `ENV`-variables. Use the previously created `.env.<client-name>`-file.
+  - Also add:
+    - `WEBSITE_RUN_FROM_PACKAGE` with value "`1`"
+    - `WEBSITE_LOAD_CERTIFICATES` with value "`*`"
+    - Set all `MOCK_*`-flags for FSPs to "`TRUE`" (Or to production-settings when already known)
   - Save these changes.
 
----
+- Configure the 121-service `CORS`-settings
 
-- Create the build/deploy-workflow files
+  - Go to the App Service resource in Azure Portal
+  - Go to "API" / "CORS"
+  - Enable "**Enable Access-Control-Allow-Credentials**"
+  - Set the following as the "Allowed Origins":
+    - `https://<client-name>.121.global`
+    - `https://*.<client-name>.121.global`
+    - `https://121-<client-name>.azurewebsites.net`
+  - Click "**Save**"
 
-  - Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
-    Where `client-X` is an existing reference-instance, and `client-Y` is the instance-to-be-created.
-
-    ```sh
-    cp .github/workflows/deploy_client-X_all.yml .github/workflows/deploy_client-Y_all.yml
-    cp .github/workflows/deploy_client-X_service.yml .github/workflows/deploy_client-Y_service.yml
-
-    # only if applicable:
-    cp .github/workflows/deploy_client-X_portal.yml .github/workflows/deploy_client-Y_portal.yml
-
-    # only if applicable:
-    cp .github/workflows/deploy_client-X_register.yml .github/workflows/deploy_client-Y_register.yml
-
-    # only if applicable:
-    cp .github/workflows/deploy_client-X_verify.yml .github/workflows/deploy_client-Y_verify.yml
-
-    ```
-
-  - Edit these files to...
-
-    - Align their `name`-properties. (Set the clients name for all)
-    - Set the `environment` to `client-Y` (this secrets-enviroment can be created later)
-    - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
-    - For all interfaces:
-      - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
-      - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://client-Y.121.global/api`)
-    - Merge these files into the `master`-branch of the `121-platform`-repository.
-
-  - Create a new GitHub "environment" to contain deployment secrets
-
-    - Go to: <https://github.com/global-121/121-platform/settings/environments/new>
-    - Add a new environment named `client-Y` (where `Y` is the name of the client)
-    - Set the "Deployment branches" to "Protected branches"
-    - Add the environments secrets:
-      - `AZURE_WEBAPP_PUBLISH_PROFILE`  
-        You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".  
-        You need the full contents of this downloaded file.
-      - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`  
-        You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
-      - `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER` (if necessary)
-        You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
-      - `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY` (if necessary)
-        You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
+- Enable logging(Docker logs) for the 121-service
+  - Go to the App Service resource in Azure Portal
+  - Go to "Monitoring / App Service Logs"
+  - Set "Application logging" to "File System"
+  - Fill in all required fields
+  - Click "**Save**"
 
 ---
 
-- Connect sub-domain(s) to 121-service:
+## Connect sub-domain(s) to Azure-resources
 
-  - Go to the Azure resource "Settings / Custom domains"-page
-  - Click "**+ Add custom domain**"
-  - Set "Domain provider" to "All other domain services"
-  - Set "Domain" to the preferred `client-Y.121.global` value
-  - Use the provided details to set the required DNS-records for the `121.global` domain.
+### Connect the 121-service
 
-- Connect sub-domain(s) to interface(s) Portal/Register/Verify:
-  - Go to the Azure resource "Settings / Custom domains"-page
-  - Click "**+ Add / Custom domain on other DNS**"
-  - Set "Domain name" to the preferred `<interface>.client-Y.121.global` value
-  - Use the provided details to set the required DNS-records for the `121.global` domain.
+- Go to the Azure resource "Settings / Custom domains"-page
+- Click "**+ Add custom domain**"
+- Set "Domain provider" to "All other domain services"
+- Set "Domain" to the preferred `<client-name>.121.global` value
+- Use the provided details to set the required DNS-records.
+
+### Connect the interface(s)
+
+- Go to the Azure resource "Settings / Custom domains"-page
+- Click "**+ Add / Custom domain on other DNS**"
+- Set "Domain name" to the preferred value:
+  - "`portal.<client-name>.121.global`"
+  - "`register.<client-name>.121.global`"
+  - "`verify.<client-name>.121.global`"
+- Use the provided details to set the required DNS-records.
 
 ---
+
+## Set up build/deployment-workflow in GitHub
+
+- Create a new GitHub "environment" to contain deployment secrets
+
+  - Go to: <https://github.com/global-121/121-platform/settings/environments/new>
+  - Add a new environment named `client-Y` (where `Y` is the name of the client)
+  - Set the "Deployment branches" to "Protected branches"
+  - Add the environments secrets:
+    - `AZURE_WEBAPP_PUBLISH_PROFILE`
+      You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".
+      You need the full contents of this downloaded file.
+    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`
+      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`
+      You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
+
+- Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
+  Where `client-X` is an existing reference-instance, and `client-Y` is the instance-to-be-created.
+
+  ```sh
+  cp .github/workflows/deploy_client-X_all.yml .github/workflows/deploy_client-Y_all.yml
+  cp .github/workflows/deploy_client-X_service.yml .github/workflows/deploy_client-Y_service.yml
+  cp .github/workflows/deploy_client-X_portal.yml .github/workflows/deploy_client-Y_portal.yml
+
+  # only if applicable:
+  cp .github/workflows/deploy_client-X_register.yml .github/workflows/deploy_client-Y_register.yml
+
+  # only if applicable:
+  cp .github/workflows/deploy_client-X_verify.yml .github/workflows/deploy_client-Y_verify.yml
+
+  ```
+
+- Edit these files to...
+
+  - Align their `name`-properties. (Set the clients name for all)
+  - Set the `environment` to `client-Y` (this GitHub-environment can be created later)
+  - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
+  - For all interfaces:
+    - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
+    - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
+  - Merge these files into the `master`-branch of the `121-platform`-repository.
+
+---
+
+### Set up monitoring with Azure Application Insights
+
+### Create monitoring Dashboard
+
+- Download an existing dashboard as a `JSON`-file
+- Edit all names/references/identifiers to match the new instance
+- Go to an existing "Azure Shared Dashboard"
+- Click "**⇡ Upload**"
+- Make additional adjustments to (sub-)titles/queries
+- Click "**Share**" and include the appropriate resource-group + tags
+
+### Set up notifications for critical errors
+
+- Go to the previously created "Application Insights"-resource of the instance
+- Go to the "Monitoring / Alerts" page
+- Click the "**Alert rules**" button
+- Click the "**+ Add**" button
+- Set "Signal name" to "Custom log search"
+- Set the following "Search query": `requests | union exceptions | where resultCode == 500 or severityLevel > 3`
+- Set under "Alert logic" the "Threshold value" to `1`
+- On the "Actions" step, with "**+ Select action groups**" select: "121 Azure Services Monitoring"
+- Fill in all other steps/properties where necessary. (Including "Tags")
+
+---
+
+### Update 121-Platform Status page
+
+- Edit [status/index.html](https://github.dev/global-121/status/blob/main/index.html)
+- Duplicate a `<section>` from a similar instance
+- Update all names/titles/URLs/other references for the new `client-name` instance
+- Merge the changes into `main`
+
+---
+
+### Deploy twilio mock service
+- Create an App Service in Azure
+- Add the following env variables:
+  - `APP_TITLE`
+  - `ENV_ICON`
+  - `ENV_NAME`
+  - `MOCK_TWILIO_URL` Should be the same as the url of the app service with /
+  - `NODE_ENV` (test)
+- Open VsCode in the twilio-mock-service folder `services/twilio-mock-service`
+- Install Azure Tools in VsCode
+- Login to Azure in VsCode
+- Under `Recourses` -> `AppServices` right click the name of the App Service you want to deploy too (`121-mock`)
+- Select `Deploy to Web App..`
+- Wait for a few minutes

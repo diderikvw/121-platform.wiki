@@ -21,7 +21,7 @@ The system must allow any organization to install the software on their own serv
 
 ## Performance Requirements
 
-*1. System must be able to handle 10,000 people affected in a program*
+*1. System must be able to handle 100,000 registrations in a program*
 
 *2. System must be able to handle 20 simultaneous active programs*
 

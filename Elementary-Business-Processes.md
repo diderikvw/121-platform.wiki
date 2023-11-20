@@ -17,3 +17,11 @@ An Elementary Business Process is a Business Process that the 121 Platform suppo
 ## Retry payment for this PA
 
 [[/images/ebp-retry-payment-for-this-pa.drawio.png|Do Payment]]
+
+## Send message to PA
+
+[[/images/ebp-send-message-to-pa.drawio.png|Send message to PA]]
+
+## Do job from Queue
+
+[[/images/ebp-do-job-from-queue.drawio.png|Do job from Queue]]
