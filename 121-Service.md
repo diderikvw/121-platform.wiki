@@ -1,14 +1,15 @@
 This page contains software architecture documentation of the 121 Service, which is the server-side "back-end" of the system.
 
-The 121 Service is described in the following diagrams:
-- "As is" 121 Service Entity Relationship Diagram (ERD): a diagram describing the current structure of the persistent data.
-- "As is" 121 Service Module Diagram: TODO: add brief description
+The 121 Service is described in the following ways:
+- 121 Service Entity Relationship Diagram (ERD): a diagram describing the current structure of the persistent data. See below.
+- 121 Service Module Diagram: TODO: add brief description. See below.
+- 121 Service Queues: a UML Class Diagram with an information model of the Redis Queue.
 
-## "As is" 121 Service Entity Relationship Diagram (ERD)
+## 121 Service Entity Relationship Diagram (ERD)
 
-[[/images/121-service-erd.png|As is ERD 121 Service]]
+[[/images/121-service-erd.png|ERD 121 Service]]
 
-## "As is" 121 Service Module Diagram
+## 121 Service Module Diagram
 
 Note that the ActionModule and UserModule are omitted from the diagram, because they are imported in almost all other modules, which would negatively affect readability of the diagram, while their functionality is quite straight-forward.
 
@@ -83,3 +84,8 @@ graph LR
 
 > This graph will be automatically generated in development-mode in `services/121-service/module-dependencies.md` and will end up in the master branch on GitHub.
 > A human being then has to copy-paste the contents of that file into the Wiki page source above.
+
+
+## 121 Service Queues
+
+[[/images/121-service-queues.drawio.png|Queues 121 Service]]
