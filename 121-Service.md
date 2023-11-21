@@ -19,25 +19,34 @@ graph LR
   ProgramModule-->LookupModule
   CronjobModule-->WhatsappModule
   WhatsappModule-->ImageCodeModule
+  WhatsappModule-->MessageTemplateModule
   CronjobModule-->IntersolveVoucherModule
   IntersolveVoucherModule-->ImageCodeModule
   IntersolveVoucherModule-->TransactionsModule
-  TransactionsModule-->MessageModule
-  MessageModule-->WhatsappModule
-  MessageModule-->SmsModule
+  TransactionsModule-->QueueMessageModule
+  TransactionsModule-->MessageTemplateModule
   IntersolveVoucherModule-->WhatsappModule
+  IntersolveVoucherModule-->QueueMessageModule
+  IntersolveVoucherModule-->MessageTemplateModule
   CronjobModule-->IntersolveVisaModule
   IntersolveVisaModule-->TransactionsModule
-  IntersolveVisaModule-->MessageModule
+  IntersolveVisaModule-->QueueMessageModule
+  CronjobModule-->CommercialBankEthiopiaModule
+  CommercialBankEthiopiaModule-->TransactionsModule
   RegistrationsModule-->LookupModule
   RegistrationsModule-->ProgramModule
   RegistrationsModule-->FspModule
-  RegistrationsModule-->MessageModule
+  RegistrationsModule-->QueueMessageModule
   RegistrationsModule-->IntersolveVisaModule
   RegistrationsModule-->RegistrationChangeLogModule
-  ExportMetricsModule-->ProgramModule
-  ExportMetricsModule-->RegistrationsModule
-  ExportMetricsModule-->PaymentsModule
+  MessageModule-->WhatsappModule
+  MessageModule-->SmsModule
+  MessageModule-->QueueMessageModule
+  MessageModule-->IntersolveVoucherModule
+  MessageModule-->MessageTemplateModule
+  MetricsModule-->ProgramModule
+  MetricsModule-->RegistrationsModule
+  MetricsModule-->PaymentsModule
   PaymentsModule-->FspModule
   PaymentsModule-->IntersolveVoucherModule
   PaymentsModule-->IntersolveVisaModule
@@ -57,15 +66,18 @@ graph LR
   PaymentsModule-->SafaricomModule
   SafaricomModule-->TransactionsModule
   PaymentsModule-->CommercialBankEthiopiaModule
-  CommercialBankEthiopiaModule-->TransactionsModule
   PaymentsModule-->RegistrationsModule
-  ExportMetricsModule-->TransactionsModule
-  ExportMetricsModule-->IntersolveVisaModule
-  ExportMetricsModule-->IntersolveVoucherModule
-  ExportMetricsModule-->RegistrationChangeLogModule
-  WhatsappIncomingModule-->ImageCodeModule
-  WhatsappIncomingModule-->IntersolveVoucherModule
-  WhatsappIncomingModule-->WhatsappModule
+  PaymentsModule-->ProgramModule
+  MetricsModule-->TransactionsModule
+  MetricsModule-->IntersolveVisaModule
+  MetricsModule-->IntersolveVoucherModule
+  MetricsModule-->RegistrationChangeLogModule
+  MessageIncomingModule-->ImageCodeModule
+  MessageIncomingModule-->IntersolveVoucherModule
+  MessageIncomingModule-->WhatsappModule
+  MessageIncomingModule-->QueueMessageModule
+  MessageIncomingModule-->MessageTemplateModule
+  NoteModule-->RegistrationsModule
 ```
 
 
