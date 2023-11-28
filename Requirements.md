@@ -21,7 +21,7 @@ The system must allow any organization to install the software on their own serv
 
 ## Performance Requirements
 
-*1. System must be able to handle 100,000 registrations in a program, giving a fast and adequate user experience, for key functionalities such as doing payments, sending messages and changing statuses. The exception is the import functionality.*
+*1. System must be able to handle 100,000 registrations in a program, giving a fast and adequate user experience, for key functionalities such as doing payments, sending messages and changing statuses. The exception is the import functionality, see section Functional Requirements below.*
 
 *2. System must be able to handle 20 simultaneous active programs*
 
@@ -62,9 +62,6 @@ Assumption for low-speed internet in the field: a slow 3G connection. For testin
 
 
 *5. Illiterate Person affected must be able to register for identity and program with human assistance (Proxy).*
-
-
-*6. System must be able to handle up to 1,000 imports in a program.*
 
 
 An illiterate person cannot read full texts and cannot remember and/or enter a username and password and does not know how to spell their own name.
@@ -128,6 +125,7 @@ This is implemented by giving the option to set a "payment amount multiplier" fo
 
 *20. The 121 Platform must support CVA programs where People Affected share phone numbers.*
 
+*21. System must be able to handle up to 1,000 imports in a program.*
 
 ## Non-functional Requirements
 
