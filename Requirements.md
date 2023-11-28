@@ -21,7 +21,7 @@ The system must allow any organization to install the software on their own serv
 
 ## Performance Requirements
 
-*1. System must be able to handle 100,000 registrations in a program*
+*1. System must be able to handle 100,000 registrations in a program, giving a fast and adequate user experience, for key functionalities such as doing payments, sending messages and changing statuses. The exception is the import functionality.*
 
 *2. System must be able to handle 20 simultaneous active programs*
 
