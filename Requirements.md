@@ -63,6 +63,10 @@ Assumption for low-speed internet in the field: a slow 3G connection. For testin
 
 *5. Illiterate Person affected must be able to register for identity and program with human assistance (Proxy).*
 
+
+*6. System must be able to handle up to 1,000 imports in a program.*
+
+
 An illiterate person cannot read full texts and cannot remember and/or enter a username and password and does not know how to spell their own name.
  
 Illiterate people often have their phone number written on a piece of paper with them or they know how to show it to someone on their phone.
