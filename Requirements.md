@@ -43,7 +43,7 @@ Assumption for low-speed internet in the field: a slow 3G connection. For testin
 
 *5. 121 Portal screens load in maximum 5 seconds with low-speed internet (fast 3G).*
 
-*6. 121 Portal functionality that could take more than 2 minutes to complete works generally works asynchronously (does not block user interaction)* The exception to this is importing registrations.
+*6. 121 Portal functionality that could take more than 2 minutes to complete works generally works asynchronously (does not block user interaction) The exception to this is importing registrations.*
 
 *7. 121 Portal informs the user about duration for functionality that takes or could take more than 10 seconds to complete.*
 
