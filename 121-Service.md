@@ -19,6 +19,8 @@ graph LR
   ProgramModule-->SmsModule
   ProgramModule-->FspModule
   ProgramModule-->LookupModule
+  ProgramModule-->ProgramAttributesModule
+  MessageTemplateModule-->ProgramAttributesModule
   CronjobModule-->WhatsappModule
   WhatsappModule-->ImageCodeModule
   WhatsappModule-->MessageTemplateModule
@@ -46,6 +48,8 @@ graph LR
   MessageModule-->QueueMessageModule
   MessageModule-->IntersolveVoucherModule
   MessageModule-->MessageTemplateModule
+  MessageModule-->ProgramModule
+  MessageModule-->ProgramAttributesModule
   MetricsModule-->ProgramModule
   MetricsModule-->RegistrationsModule
   MetricsModule-->PaymentsModule
