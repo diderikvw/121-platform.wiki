@@ -28,6 +28,7 @@ graph LR
   IntersolveVoucherModule-->ImageCodeModule
   IntersolveVoucherModule-->TransactionsModule
   TransactionsModule-->QueueMessageModule
+  QueueMessageModule-->ProgramAttributesModule
   TransactionsModule-->MessageTemplateModule
   IntersolveVoucherModule-->WhatsappModule
   IntersolveVoucherModule-->QueueMessageModule
@@ -49,7 +50,6 @@ graph LR
   MessageModule-->IntersolveVoucherModule
   MessageModule-->MessageTemplateModule
   MessageModule-->ProgramModule
-  MessageModule-->ProgramAttributesModule
   MetricsModule-->ProgramModule
   MetricsModule-->RegistrationsModule
   MetricsModule-->PaymentsModule
