@@ -29,7 +29,6 @@ This page contains functional descriptions of the configuration options of an In
 2. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
 3. Payment amount multiplier formula: A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions. The format should be 'A + B * question1 + C * question2 (etc.)', e.g. '0 + 1 * householdSize'. If this formula is filled in, then any manual updating of this multiplier is disabled. If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
 4. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
-5. Notification messages: a collection of notification messages that the Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available.
 6. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
 7. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate provisionary future payment dates.
 8. Try WhatsApp first: if set to 'true', then invitation messages will be tried to WhatsApp first. If it fails, then it defaults to SMS. (NOTE: currently only set this to 'true' if the program has FSP 'Intersolve voucher WhatsApp' configured.)
@@ -98,6 +97,10 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - EditableInPortal: a boolean (true/false) whether the question should be editable in the edit pop-up/page.
 - ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 - Duplicate check: yes or no, indicates if the data in the answers to this question are included in the check for duplicates.
+
+## Create message templates
+You can specify notification message templates that the 121-Platform automatically sends via SMS or Whatsapp, for example after a Person Affected finished Registration or when a digital voucher is available, or to optionally use when performing bulk actions such as 'include' or 'invite'. Message templates must follow specific keys and are specified per language.
+
 
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
