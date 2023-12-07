@@ -2,13 +2,18 @@ This page contains an overview of the Roles and their related Permissions. A Use
 
 The following roles will be created by default:
 
-| Role | Description |
-|------|-------------|
-| View | Portal Users who are allowed to view only and cannot perform any actions |
-| Field Validation | Allows Users to use the Aid-Worker-App to 'validate' registration-data with People Affected |
-| Run Program | Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII |
-| Handle PII (Personally Identifiable Information) | Portal Users who should be able to see _all_ information of People Affected |
-| Administrator | "Technical IT people" who can do everything, including requests to the API for which no UI currently exists |
+| Role            | Description                                                           |
+|-----------------|-----------------------------------------------------------------------|
+| View            | Portal Users who are allowed to view only and cannot perform any actions |
+| Field Validation| Allows Users to use the Aid-Worker-App to 'validate' registration-data with People Affected |
+| Run Program     | Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII |
+| Cva Manager      | Manager for Cash and Voucher Assistance (CVA)                           |
+| Cva Officer      | Officer for Cash and Voucher Assistance (CVA)                           |
+| Finance Manager  | Manager for Finance operations                                          |
+| Finance Officer  | Officer for Finance operations                                          |
+| Program Admin    | Program Administrator, responsible for overall program management     |
+| Personal Data    | Users who should be able to see _all_ information of People Affected   |
+| Kobo User        | Users who interact with Kobo
 
 ## Available features in 121-system
 
@@ -20,24 +25,24 @@ The following roles will be created by default:
 
 ##### Dashboard
 
-| Features                  | Permission         | View | Field Validation | Run Program | Handle PII |
-| ------------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
-| See data in table         | ProgramMetricsREAD | v    |                  | v           | v          |
-| See payment data in table | PaymentREAD        | v    |                  | v           | v          |
+| Features                  | Permission           | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ------------------------- | -------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
+| See data in table         | ProgramMetricsREAD   | v            |                 | v            | v          | v    |          | v          | v          | v              | v              |
+| See payment data in table | PaymentREAD          | v            |                 | v            | v          | v    |          | v          | v          | v              | v              |
 
 ##### Aidworkers
 
-| Features               | Permission(s)                           | View | Field Validation | Run Program | Handle PII |
-| ---------------------- | --------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| See current aidworkers | AidWorkerProgramREAD                    | v    |                  | v           | v          |
-| Add new aidworkers     | AidWorkerProgramUPDATE                  |      |                  | v           |            |
+| Features               | Permission(s)                           | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ---------------------- | --------------------------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
+| See current aidworkers | AidWorkerProgramREAD                    | v            |                 |              | v          |      |          |           | v           |                |                |
+| Add new aidworkers     | AidWorkerProgramUPDATE                  | v            |                |              | v          |      |          |            | v           |                |                |
 
 ##### Design
 
-| Features              | Permission(s)      | View | Field Validation | Run Program | Handle PII |
-| --------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
-| See program details   | ProgramMetricsREAD | v    |                  | v           | v          |
-| Open for registration | ProgramPhaseUPDATE |      |                  | v           |            |
+| Features              | Permission(s)      | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| --------------------- | ------------------ | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
+| See program details   | ProgramMetricsREAD | v            |                 | v            | v          | v    |          | v          | v           | v              | v              |
+| Open for registration | ProgramPhaseUPDATE | v            |                 |              | v          |      |          | v          |             |                |              |
 
 ##### Registration & Validation
 
