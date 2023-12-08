@@ -101,15 +101,16 @@ N.A.
 
 ##### PA Profile page
 
-| Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| See personal data               | RegistrationPersonalREAD                                        | v    |                  | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
-| See payment data                | PaymentREAD, PaymentTransactionREAD                             | v    |                  | v           | v          |
-| See debit card data             | PaymentREAD, PaymentTransactionREAD, FspDebitCardREAD           |      |                  | v           | v          |
-| Pause debit card                | FspDebitCardBLOCK                                               |      |                  | v           | v          |
-| Unpause debit card              | FspDebitCardUNBLOCK                                             |      |                  | v           | v          |
-| Issue new debit card            | FspDebitCardCREATE                                              |      |                  | v           | v          |
+| Features                        | Permission(s)                                                   | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ------------------------------- | --------------------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
+| See personal data               | RegistrationPersonalREAD                                        | v            | v    |          | v          | v          | v              | v              |
+| Change PA details from popup    | RegistrationPersonalUPDATE                                      | v              |     |          | v           | v           |                |                |
+| See payment data                | PaymentREAD, PaymentTransactionREAD                             | v            | v    |          | v           | v           | v              | v              |
+| See debit card data             | PaymentREAD, PaymentTransactionREAD, FspDebitCardREAD           | v             | v    |          | v           | v           | v              | v              |
+| Pause debit card                | FspDebitCardBLOCK                                               | v             |      |          | v           | v           | v              | v              |
+| Unpause debit card              | FspDebitCardUNBLOCK                                             | v             |      |          | v           |            | v              | v              |
+| Issue new debit card            | FspDebitCardCREATE                                              | v             |      |          |            |            |               |               |
+
 
 
 ### Features in Aid Worker App
