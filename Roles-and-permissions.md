@@ -5,15 +5,12 @@ The following roles will be created by default:
 | Role            | Description                                                           |
 |-----------------|-----------------------------------------------------------------------|
 | View            | Portal Users who are allowed to view only and cannot perform any actions |
-| Field Validation| Allows Users to use the Aid-Worker-App to 'validate' registration-data with People Affected |
-| Run Program     | Portal Users who should be able to 'run a program', meaning to do actions necessary, but not necessarily see PII |
 | Cva Manager      | Manager for Cash and Voucher Assistance (CVA)                           |
 | Cva Officer      | Officer for Cash and Voucher Assistance (CVA)                           |
 | Finance Manager  | Manager for Finance operations                                          |
 | Finance Officer  | Officer for Finance operations                                          |
 | Program Admin    | Program Administrator, responsible for overall program management     |
-| Personal Data    | Users who should be able to see _all_ information of People Affected   |
-| Kobo User        | Users who interact with Kobo
+| Kobo User        | Users who interact with Kobo |
 
 ## Available features in 121-system
 
@@ -25,59 +22,60 @@ The following roles will be created by default:
 
 ##### Dashboard
 
-| Features                  | Permission           | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| ------------------------- | -------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
-| See data in table         | ProgramMetricsREAD   | v            |                 | v            | v          | v    |          | v          | v          | v              | v              |
-| See payment data in table | PaymentREAD          | v            |                 | v            | v          | v    |          | v          | v          | v              | v              |
+| Features                  | Permission         | View | Field Validation | Run Program | Handle PII |
+| ------------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
+| See data in table         | ProgramMetricsREAD | v    |                  | v           | v          |
+| See payment data in table | PaymentREAD        | v    |                  | v           | v          |
 
 ##### Aidworkers
 
-| Features               | Permission(s)                           | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| ---------------------- | --------------------------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
-| See current aidworkers | AidWorkerProgramREAD                    | v            |                 |              | v          |      |          |           | v           |                |                |
-| Add new aidworkers     | AidWorkerProgramUPDATE                  | v            |                |              | v          |      |          |            | v           |                |                |
+| Features               | Permission(s)                           | View | Field Validation | Run Program | Handle PII |
+| ---------------------- | --------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| See current aidworkers | AidWorkerProgramREAD                    | v    |                  | v           | v          |
+| Add new aidworkers     | AidWorkerProgramUPDATE                  |      |                  | v           |            |
 
 ##### Design
 
-| Features              | Permission(s)      | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| --------------------- | ------------------ | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
-| See program details   | ProgramMetricsREAD | v            |                 | v            | v          | v    |          | v          | v           | v              | v              |
-| Open for registration | ProgramPhaseUPDATE | v            |                 |              | v          |      |          | v          |             |                |              |
+| Features              | Permission(s)      | View | Field Validation | Run Program | Handle PII |
+| --------------------- | ------------------ | ---- | ---------------- | ----------- | ---------- |
+| See program details   | ProgramMetricsREAD | v    |                  | v           | v          |
+| Open for registration | ProgramPhaseUPDATE |      |                  | v           |            |
 
 ##### Registration & Validation
 
-| Features                        | Permission(s)                                      | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| ------------------------------- | -------------------------------------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
-| Import PAs                     | RegistrationCREATE| v            |                 |              | v          |      |    v     |      v     |       v     |                |                |
-| Import PAs           | RegistrationImportTemplateREAD | v            |                 |    v         | v          |      |          |      v     |  v           |               |                |
-| Export PAs                      | RegistrationPersonalEXPORT                         | v            |                 |  v           |            |      |          |       v    |    v        |                |                |
-| Move to inclusion               | ProgramPhaseUPDATE                                 | v            |                 |              | v          |      |          |      v      |             |                |                |
-| Change Allow new registrations  | ProgramUPDATE                                      | v            |                 |              | v          |      |          |      v      |             |                |                |
-| Invite for registration         | RegistrationStatusInvitedUPDATE                    | v            |                 |   v          |            |      |          |     v       |      v       |               |                |
-| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           | v            |                 |    v          |            |      |          |      v      |      v       |               |               |
-| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      | v            |                 |              |    v        |      |          |      v      |      v       |               |                |
-| Send message to PAs             | RegistrationNotificationCREATE                     | v            |                 |     v         | v          |      |          |      v      |     v        |               |               |
-| Delete PA                       | RegistrationDELETE                                 | v            |                 |     v         | v          |      |          |      v      |             |               |               |
-| See PA table                    | RegistrationREAD                                   | v            |                 |      v        | v          | v    |          |       v     |     v        | v              | v              |
-| Open detailed info per PA popup | RegistrationPersonalREAD                           | v            |       v          |      v        |            |  v   |          |      v      |      v       |       v        |      v         |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v            | v               | v            | v          |      |          |       v     |    v         |               |               |
-| Change PA details from popup    | RegistrationPersonalUPDATE                         | v            | v               | v            |            |      |          |      v      |     v        |              |                |
-
+| Features                        | Permission(s)                                      | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | -------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Create PAs                      | RegistrationCREATE                                 |      |                  | v           | v          |
+| Import registrations            | RegistrationImportTemplateREAD                     |      |                  | v           | v          |
+| Export PAs                      | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Export Selected for validation  | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Export list of duplicates       | RegistrationPersonalEXPORT                         |      |                  |             | v          |
+| Move to inclusion               | ProgramPhaseUPDATE                                 |      |                  | v           |            |
+| Change Allow new registrations  | ProgramUPDATE                                      |      |                  | v           |            |
+| Invite for registration         | RegistrationStatusInvitedUPDATE                    |      |                  |             | v          |
+| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           |      |                  |             | v          |
+| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      |      |                  |             | v          |
+| Send message to PAs             | RegistrationNotificationCREATE                     |      |                  | v           | v          |
+| Delete PA                       | RegistrationDELETE                                 |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                                   | v    |                  | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD                           | v    |                  |             | v          |
+| Open detailed info per PA popup | RegistrationPersonalREAD                           | v    |                  |             | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         |      | v                |             | v          |
 
 ##### Inclusion
 
-| Features                        | Permission(s)                           | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| ------------------------------- | --------------------------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
-| Export inclusion list           | RegistrationPersonalEXPORT              | v            |                 |   v           |            |      |          |       v     |     v        |               |                |
-| Include in program              | RegistrationStatusIncludedUPDATE        | v            |                 |   v           | v          |      |          |       v     |             |                |                |
-| Reject from program             | RegistrationStatusRejectedUPDATE       | v            |                 |    v          | v          |      |          |      v      |    v         |                |                |
-| Send message to PAs             | RegistrationNotificationCREATE          | v            |                 |   v           | v          |      |          |       v     |     v        |              |               |
-| See PA table                    | RegistrationREAD                        | v            |                 |   v           | v          | v    |          |      v      |      v       | v              | v              |
-| See PA table incl. PII          | RegistrationPersonalREAD                | v            |    v             |   v           |            | v    |          |      v      |      v       | v              | v              |
-| Change PA custom attributes     | RegistrationAttributeUPDATE             | v            | v               | v            | v          |      |          |      v      |      v       |               |               |
-| Change PA details from popup    | RegistrationPersonalUPDATE              | v            | v               | v            |            |      |          |      v      |      v       |               |                |
-| Move to payment                 | ProgramPhaseUPDATE                      | v            |                 |              | v          |      |          |      v      |             |                |                |
-
+| Features                        | Permission(s)                    | View | Field Validation | Run Program | Handle PII |
+| ------------------------------- | -------------------------------- | ---- | ---------------- | ----------- | ---------- |
+| Export inclusion list           | RegistrationPersonalEXPORT       |      |                  |             | v          |
+| Include in program              | RegistrationStatusIncludedUPDATE |      |                  | v           | v          |
+| Reject from program             | RegistrationStatusRejectedUPDATE |      |                  | v           | v          |
+| Send message to PAs             | RegistrationNotificationCREATE   |      |                  | v           | v          |
+| See PA table                    | RegistrationREAD                 | v    |                  | v           | v          |
+| See PA table incl. PII          | RegistrationPersonalREAD         | v    |                  |             | v          |
+| Change PA custom attributes     | RegistrationAttributeUPDATE      |      | v                | v           | v          |
+| Change PA details from popup    | RegistrationPersonalUPDATE       |      | v                |             | v          |
+| Move to payment                 | ProgramPhaseUPDATE               |      |                  | v           |            |
 
 ##### Payment
 
