@@ -117,11 +117,12 @@ N.A.
 
 ##### Validation
 
-| Features                 | Permission(s)                                                        | View | Field Validation | Run Program | Handle PII |
-| ------------------------ | -------------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Download validation data | RegistrationPersonalForValidationREAD                                |      | v                |             |            |
-| Find PA by phonenumber   | RegistrationPersonalSEARCH, RegistrationPersonalForValidationREAD    |      | v                |             |            |
-| Upload validation data   | RegistrationPersonalUPDATE, RegistrationAttributeUPDATE              |      | v                |             | v          |
+| Features                 | Permission(s)                                                        | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ------------------------ | -------------------------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
+| Download validation data | RegistrationPersonalForValidationREAD                                | v             |      |          | v           | v           |                |                |
+| Find PA by phonenumber   | RegistrationPersonalForValidationREAD                                | v             |      |          | v           | v           |                |                |
+| Upload validation data   | RegistrationPersonalUPDATE, RegistrationAttributeUPDATE              | v             |      |          | v           | v           |               |               |
+
 
 ##### Account
 
