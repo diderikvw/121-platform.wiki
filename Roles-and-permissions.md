@@ -126,18 +126,20 @@ N.A.
 
 ##### Account
 
-| Features        | Permission(s) | View | Field Validation | Run Program | Handle PII |
-| --------------- | ------------- | ---- | ---------------- | ----------- | ---------- |
-| Change password | N.A.          |      | v                |             |            |
+| Features        | Permission(s) | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| --------------- | ------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
+| Change password | N.A.          | v             |      |          |            |            |                |                |
+
 
 ### Features for functions called via API
 
-| Features                    | Permission(s)                | View | Field Validation | Run Program | Handle PII |
-| --------------------------- | ---------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Create User                 | AidworkerCREATE              |      |                  | v           |            |
-| Export monitoring data      | ProgramMetricsREAD           | v    |                  | v           | v          |
-| Update program questions    | ProgramQuestionUPDATE        |      |                  |             |            |
-| Update custom attributes    | ProgramCustomAttributeUPDATE |      |                  |             |            |
+| Features                    | Permission(s)                | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| --------------------------- | ---------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
+| Create User                 | AidworkerCREATE              | v             |      |          |            |            |                |                |
+| Export monitoring data      | ProgramMetricsREAD           | v            | v     |          | v           | v           | v              | v              |
+| Update program questions    | ProgramQuestionUPDATE        | v             |     |          |            |            |                |                |
+| Update custom attributes    | ProgramCustomAttributeUPDATE | v             |    |          |            |            |                |                |
+
 
 ---
 
