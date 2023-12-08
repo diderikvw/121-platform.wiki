@@ -79,19 +79,21 @@ The following roles will be created by default:
 
 ##### Payment
 
-| Features                        | Permission(s)                                                   | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | --------------------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| See payment data                | PaymentTransactionREAD                                          | v    |                  | v           | v          |
-| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE                          |      |                  | v           | v          |
-| Reject from program             | RegistrationStatusRejectedUPDATE                                |      |                  | v           | v          |
-| Send message to PAs             | RegistrationNotificationCREATE                                  |      |                  | v           | v          |
-| Export Report                   | RegistrationPersonalEXPORT, PaymentREAD, PaymentTransactionREAD |      |                  |             | v          |
-| Do payment                      | PaymentREAD, PaymentCREATE, PaymentTransactionREAD              |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                                                | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD                                        | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                                     |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE                                      |      | v                |             | v          |
-| Move to evaluation              | ProgramPhaseUPDATE                                              |      |                  | v           |            |
+| Features                        | Permission(s)                                      | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ------------------------------- | -------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
+| See payment data                | PaymentTransactionREAD                             | v             | v    |          | v           | v           | v                | v               |
+| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE             | v             |      |          | v           | v           |                |                |
+| Reject from program             | RegistrationStatusRejectedUPDATE                   | v             |      |          | v           | v           |                |                |
+| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           | v           |                |                |
+| Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           | v           |                |                |
+| Payment READ                    | PaymentREAD                                        | v             | v     |          | v           | v           | v               | v               |
+| Do payment                      | PaymentCREATE                                      | v             |      |          |            |            | v               |                |
+| See PA table                    | RegistrationREAD                                   | v             | v     |          | v           | v           | v               | v               |
+| See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v     |          | v           | v           | v               | v               |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           | v           |                |                |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           | v           |                |                |
+| Move to evaluation              | ProgramPhaseUPDATE                                 | v             |      |          | v           |            |                |                |
+
 
 ##### Evaluation
 
