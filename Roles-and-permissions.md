@@ -46,25 +46,23 @@ The following roles will be created by default:
 
 ##### Registration & Validation
 
-| Features                        | Permission(s)                                      | View | Field Validation | Run Program | Handle PII |
-| ------------------------------- | -------------------------------------------------- | ---- | ---------------- | ----------- | ---------- |
-| Import PAs                      | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
-| Import registrations            | RegistrationCREATE, RegistrationImportTemplateREAD |      |                  | v           | v          |
-| Export PAs                      | RegistrationPersonalEXPORT                         |      |                  |             | v          |
-| Export Selected for validation  | RegistrationPersonalEXPORT                         |      |                  |             | v          |
-| Export list of duplicates       | RegistrationPersonalEXPORT                         |      |                  |             | v          |
-| Move to inclusion               | ProgramPhaseUPDATE                                 |      |                  | v           |            |
-| Change Allow new registrations  | ProgramUPDATE                                      |      |                  | v           |            |
-| Invite for registration         | RegistrationStatusInvitedUPDATE                    |      |                  |             | v          |
-| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           |      |                  |             | v          |
-| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      |      |                  |             | v          |
-| Send message to PAs             | RegistrationNotificationCREATE                     |      |                  | v           | v          |
-| Delete PA                       | RegistrationDELETE                                 |      |                  | v           | v          |
-| See PA table                    | RegistrationREAD                                   | v    |                  | v           | v          |
-| See PA table incl. PII          | RegistrationPersonalREAD                           | v    |                  |             | v          |
-| Open detailed info per PA popup | RegistrationPersonalREAD                           | v    |                  |             | v          |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                        |      | v                | v           | v          |
-| Change PA details from popup    | RegistrationPersonalUPDATE                         |      | v                |             | v          |
+| Features                        | Permission(s)                                      | ProgramAdmin | FieldValidation | PersonalData | RunProgram | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
+| ------------------------------- | -------------------------------------------------- | ------------ | --------------- | ------------ | ---------- | ---- | -------- | ---------- | ----------- | -------------- | -------------- |
+| Import PAs                     | RegistrationCREATE| v            |                 |              | v          |      |    v     |      v     |       v     |                |                |
+| Import PAs           | RegistrationImportTemplateREAD | v            |                 |    v         | v          |      |          |      v     |  v           |               |                |
+| Export PAs                      | RegistrationPersonalEXPORT                         | v            |                 |  v           |            |      |          |       v    |    v        |                |                |
+| Move to inclusion               | ProgramPhaseUPDATE                                 | v            |                 |              | v          |      |          |      v      |             |                |                |
+| Change Allow new registrations  | ProgramUPDATE                                      | v            |                 |              | v          |      |          |      v      |             |                |                |
+| Invite for registration         | RegistrationStatusInvitedUPDATE                    | v            |                 |   v          |            |      |          |     v       |      v       |               |                |
+| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           | v            |                 |    v          |            |      |          |      v      |      v       |               |               |
+| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      | v            |                 |              |    v        |      |          |      v      |      v       |               |                |
+| Send message to PAs             | RegistrationNotificationCREATE                     | v            |                 |     v         | v          |      |          |      v      |     v        |               |               |
+| Delete PA                       | RegistrationDELETE                                 | v            |                 |     v         | v          |      |          |      v      |             |               |               |
+| See PA table                    | RegistrationREAD                                   | v            |                 |      v        | v          | v    |          |       v     |     v        | v              | v              |
+| Open detailed info per PA popup | RegistrationPersonalREAD                           | v            |       v          |      v        |            |  v   |          |      v      |      v       |       v        |      v         |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v            | v               | v            | v          |      |          |       v     |    v         |               |               |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         | v            | v               | v            |            |      |          |      v      |     v        |              |                |
+
 
 ##### Inclusion
 
