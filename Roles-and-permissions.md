@@ -4,12 +4,12 @@ The following roles will be created by default:
 
 | Role            | Description                                                           |
 |-----------------|-----------------------------------------------------------------------|
-| View            | Portal Users who are allowed to view only and cannot perform any actions |
+| Program Admin    | Program Administrator, responsible for overall program management     |
 | Cva Manager      | Manager for Cash and Voucher Assistance (CVA)                           |
 | Cva Officer      | Officer for Cash and Voucher Assistance (CVA)                           |
 | Finance Manager  | Manager for Finance operations                                          |
 | Finance Officer  | Officer for Finance operations                                          |
-| Program Admin    | Program Administrator, responsible for overall program management     |
+| View            | Portal Users who are allowed to view only and cannot perform any actions |
 | Kobo User        | Users who interact with Kobo |
 
 ## Available features in 121-system
@@ -32,8 +32,8 @@ The following roles will be created by default:
 
 | Features               | Permission(s)           | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ---------------------- | ----------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
-| See current aidworkers | AidWorkerProgramREAD    | v            |      |          | v          |            |                |                |
-| Add new aidworkers     | AidWorkerProgramUPDATE  | v            |      |          | v          |            |                |                |
+| See program team       | AidWorkerProgramREAD    | v            |      |          | v          |            |                |                |
+| Add/edit team members  | AidWorkerProgramUPDATE  | v            |      |          | v          |            |                |                |
 
 ##### Design
 
@@ -46,20 +46,20 @@ The following roles will be created by default:
 
 | Features                        | Permission(s)                                      | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ------------------------------- | -------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
-| Create PAs                      | RegistrationCREATE                                 | v             |      | v        | v           | v           |                |                |
-| Import registrations            | RegistrationImportTemplateREAD                     | v             |      |          | v           | v           |                |                |
-| Export PAs                      | RegistrationPersonalEXPORT                         | v             |      |          | v           | v           |                |                |
-| Move to inclusion               | ProgramPhaseUPDATE                                 | v             |      |          | v           |            |                |                |
-| Change Allow new registrations  | ProgramUPDATE                                      | v             |      |          | v           |            |                |                |
-| Invite for registration         | RegistrationStatusInvitedUPDATE                    | v             |      |          | v           | v           |                |                |
-| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           | v             |      |          | v           | v           |                |                |
-| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      | v             |      |          | v           | v           |                |                |
-| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           | v           |                |                |
-| Delete PA                       | RegistrationDELETE                                 | v             |      |          | v           |            |                |                |
-| See PA table                    | RegistrationREAD                                   | v            | v     |          | v           | v           | v               | v               |
-| Open detailed info per PA popup | RegistrationPersonalREAD                           | v            | v     |          | v           | v           | v               | v               |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           | v           |                |                |
-| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           | v           |                |                |
+| Create PAs                      | RegistrationCREATE                                 | v             |      | v        | v         |v           |                |                |
+| Import registrations            | RegistrationImportTemplateREAD                     | v             |      |          | v         | v           |                |                |
+| Export PAs                      | RegistrationPersonalEXPORT                         | v             |      |          | v         | v           |                |                |
+| Move to inclusion               | ProgramPhaseUPDATE                                 | v             |      |          |           |            |                |                |
+| Change Allow new registrations  | ProgramUPDATE                                      | v             |      |          |           |            |                |                |
+| Invite for registration         | RegistrationStatusInvitedUPDATE                    | v             |      |          | v         | v           |                |                |
+| Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           | v             |      |          | v         | v           |                |                |
+| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      | v             |      |          | v         | v           |                |                |
+| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v         | v           |                |                |
+| Delete PA                       | RegistrationDELETE                                 | v             |      |          |           |            |                |                |
+| See PA table                    | RegistrationREAD                                   | v            | v     |          | v         | v           | v             | v               |
+| Open detailed info per PA popup | RegistrationPersonalREAD                           | v            | v     |          | v           | v         | v             | v               |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           |           |                |                |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           |           |                |                |
 
 
 ##### Inclusion
@@ -81,18 +81,18 @@ The following roles will be created by default:
 
 | Features                        | Permission(s)                                      | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ------------------------------- | -------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
-| See payment data                | PaymentTransactionREAD                             | v             | v    |          | v           | v           | v                | v               |
-| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE             | v             |      |          | v           | v           |                |                |
-| Reject from program             | RegistrationStatusRejectedUPDATE                   | v             |      |          | v           | v           |                |                |
-| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           | v           |                |                |
-| Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           | v           |                |                |
-| Payment READ                    | PaymentREAD                                        | v             | v     |          | v           | v           | v               | v               |
-| Do payment                      | PaymentCREATE                                      | v             |      |          |            |            | v               |                |
-| See PA table                    | RegistrationREAD                                   | v             | v     |          | v           | v           | v               | v               |
-| See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v     |          | v           | v           | v               | v               |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           | v           |                |                |
-| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           | v           |                |                |
-| Move to evaluation              | ProgramPhaseUPDATE                                 | v             |      |          | v           |            |                |                |
+| See payment data                | PaymentTransactionREAD                             | v             | v    |          | v           | v        | v              | v              |
+| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE             | v             |      |          | v           |           |                |               |
+| Reject from program             | RegistrationStatusRejectedUPDATE                   | v             |      |          | v           |           |                |                |
+| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           |           |                |                |
+| Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           |           |                |                |
+| Payment READ                    | PaymentREAD                                        | v             | v     |          | v           | v        | v              |                |
+| Do payment                      | PaymentCREATE                                      | v             |      |          |            |            |                |                |
+| See PA table                    | RegistrationREAD                                   | v             | v     |          | v           | v         | v             |                |
+| See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v     |          | v           | v           | v           |                |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           |            |                |                |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           |            |                |                |
+| Move to evaluation              | ProgramPhaseUPDATE                                 | v             |      |          |            |            |                |                |
 
 
 ##### Evaluation
@@ -164,6 +164,7 @@ Below this table, you can find a description per permission
 | FspDebitCardBLOCK                             | v            |      |            | v           | v          | v             | v
 | FspDebitCardUNBLOCK                           | v            |      |            | v           |           | v             | v
 | FspDebitCardCREATE                            | v            |      |            |            |           |              |
+| FspDebitCardEXPORT                            | v            |      |            |            |           |              |
 | RegistrationREAD                              | v            | v     |            | v           | v          | v             | v
 | RegistrationCREATE                            | v            |      | v           | v           | v          |              |
 | RegistrationDELETE                            | v            |      |            | v           |           |              |
@@ -182,6 +183,7 @@ Below this table, you can find a description per permission
 | RegistrationStatusRejectedUPDATE              | v             |     |             | v           | v          |              |
 | RegistrationStatusInclusionEndedUPDATE        | v             |     |             | v           | v          |              |
 | RegistrationStatusInvitedUPDATE               | v             |     |             | v            | v          |              |
+| RegistrationStatusPausedUPDATE                | v             |     |             | v            | v          |              |
 | RegistrationImportTemplateREAD                | v             |     |             | v           | v          |              |
 | ActionREAD                                    | v            | v     |            | v           | v          | v             | v
 | ActionCREATE                                  | v             |     |             |            |           |              |
@@ -215,6 +217,7 @@ Below this table, you can find a description per permission
 - FspDebitCardBLOCK: Block (pause) a card
 - FspDebitCardUNBLOCK: Unblock (unpause) a card
 - FspDebitCardCREATE: Issue new debit card & permanently block old card 
+- FspDebitCardEXPORT: Export data about all debit cards 
 
 ### Registration(s)
 
@@ -242,6 +245,7 @@ Below this table, you can find a description per permission
 - RegistrationStatusRejectedUPDATE: Update set of People Affected to Rejected
 - RegistrationStatusInclusionEndedUPDATE: Update set of People Affected to Inclusion ended
 - RegistrationStatusInvitedUPDATE: Update set of PAs to Invited for registration
+- RegistrationStatusPausedUPDATE: Update set of PAs to Paused
 
 ### Registration(s) - Import
 
