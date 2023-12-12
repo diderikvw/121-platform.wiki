@@ -1,0 +1,17 @@
+### Introduction
+ 
+The scope feature has been introduced to facilitate access control within the 121 platform. This allows for assigning access to registrations based on geographical or organizational units. The scope field has been added to the aidworker assignment per program and registrations.
+
+### How Scope Works
+ 
+The scope is stored as a string that represents the geographical or organizational unit that a user has access to. This can be a whole region or a specific part of a region. Here are some examples:
+
+    zeeland.goes: This represents access to only the 'Goes' area within 'Zeeland'.
+    limburg.maastricht: This represents access to only the 'Maastricht' area within 'Limburg'.
+    utrecht.redcross: This represent access to only the redcross organisation in 'Utrecht'.
+
+Registrations would typically have the lowest level of scope in a program, while aidworkers can be assigned to have any level of hierarchy. If you want to view or modify entities, you can only do so for entities that have the same scope as you. For example, a registration with the scope 'limburg.maastricht' can be modified by an aid worker that has been assignet the scope 'limburg.maastricht' or the scope 'limburg' or by an aidworker that has not been assigned a scope.
+
+When an entity is created, the same scope field is applied to it. This means that when a registration, note, or transaction is created, they have the same scope field as the registration to which it is related.
+
+In summary, the scope feature is a powerful tool for managing access control within the system. It allows for granular control over who can access what resources, based on geographical or organizational units.
