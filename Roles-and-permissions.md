@@ -4,6 +4,7 @@ The following roles will be created by default:
 
 | Role            | Description                                                           |
 |-----------------|-----------------------------------------------------------------------|
+| Admin            | System administrator          |
 | Program Admin    | Program Administrator, responsible for overall program management     |
 | Cva Manager      | Manager for Cash and Voucher Assistance (CVA)                           |
 | Cva Officer      | Officer for Cash and Voucher Assistance (CVA)                           |
@@ -16,7 +17,7 @@ The following roles will be created by default:
 
 - Below is a list of features in 121, divided by interface and page and their corresponding permissions and default roles access.
 - Underneath that is a list of all available permissions in 121, including a more detailed description.
-- NOTE: The administrator role is omitted in the overviews because it has all permissions mentioned.
+- NOTE: The system administrator role is omitted in the overviews because it has all permissions mentioned.
 
 ### Features in 121 Portal
 
@@ -25,7 +26,6 @@ The following roles will be created by default:
 | Features                  | Permission         | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ------------------------- | ------------------ | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
 | See data in table         | ProgramMetricsREAD | v            | v    |          | v          | v          | v              | v              |
-| See payment data in table | PaymentREAD        | v            | v    |          | v          | v           | v               | v                |
 
 
 ##### Aidworkers
@@ -87,7 +87,7 @@ The following roles will be created by default:
 | Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           |           |                |                |
 | Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           |           |                |                |
 | Payment READ                    | PaymentREAD                                        | v             | v     |          | v           | v        | v              |                |
-| Do payment                      | PaymentCREATE                                      | v             |      |          |            |            |                |                |
+| Do payment                      | PaymentCREATE                                      |               |      |          |            |            |                |                |
 | See PA table                    | RegistrationREAD                                   | v             | v     |          | v           | v         | v             |                |
 | See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v     |          | v           | v           | v           |                |
 | Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           |            |                |                |
@@ -156,7 +156,7 @@ Below this table, you can find a description per permission
 | ProgramCustomAttributeUPDATE                  | v            |      |          |            |            |                |                |
 | ProgramMetricsREAD                            | v            | v    |          | v          | v          | v              | v              |
 | PaymentREAD                                   | v            | v    |          | v          | v          | v              | v              |
-| PaymentCREATE                                 | v            |      |          |            |            | v              |                |
+| PaymentCREATE                                 |              |      |          |            |            | v              |                |
 | PaymentFspInstructionREAD                     | v            |      |          |            |            |                |                |
 | PaymentTransactionREAD                        | v            | v     |           | v           | v          | v             | v
 | PaymentVoucherREAD                            | v            | v     |            | v           | v          | v             | v
