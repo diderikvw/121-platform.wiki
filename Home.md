@@ -14,6 +14,7 @@ Translation:
 
 Authentication and authorization:
 - [[Roles and Permissions]]
+- [[Registration scope]]
 
 Messaging:
 - [[Mapping of Message Statuses]]
