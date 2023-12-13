@@ -16,38 +16,31 @@ Note that the ActionModule and UserModule are omitted from the diagram, because 
 
 ```mermaid
 graph LR
-  ProgramModule-->SmsModule
   ProgramModule-->FspModule
   ProgramModule-->LookupModule
   ProgramModule-->ProgramAttributesModule
   MessageTemplateModule-->ProgramAttributesModule
-  CronjobModule-->WhatsappModule
-  WhatsappModule-->ImageCodeModule
-  WhatsappModule-->MessageTemplateModule
-  CronjobModule-->IntersolveVoucherModule
-  IntersolveVoucherModule-->ImageCodeModule
-  IntersolveVoucherModule-->TransactionsModule
-  TransactionsModule-->QueueMessageModule
-  QueueMessageModule-->ProgramAttributesModule
-  TransactionsModule-->MessageTemplateModule
-  IntersolveVoucherModule-->WhatsappModule
-  IntersolveVoucherModule-->QueueMessageModule
-  IntersolveVoucherModule-->MessageTemplateModule
-  CronjobModule-->IntersolveVisaModule
-  IntersolveVisaModule-->TransactionsModule
-  IntersolveVisaModule-->QueueMessageModule
-  CronjobModule-->CommercialBankEthiopiaModule
-  CommercialBankEthiopiaModule-->TransactionsModule
   RegistrationsModule-->LookupModule
   RegistrationsModule-->ProgramModule
   RegistrationsModule-->FspModule
   RegistrationsModule-->QueueMessageModule
+  QueueMessageModule-->ProgramAttributesModule
   RegistrationsModule-->IntersolveVisaModule
+  IntersolveVisaModule-->TransactionsModule
+  TransactionsModule-->QueueMessageModule
+  TransactionsModule-->MessageTemplateModule
+  IntersolveVisaModule-->QueueMessageModule
   RegistrationsModule-->RegistrationChangeLogModule
   MessageModule-->WhatsappModule
+  WhatsappModule-->ImageCodeModule
+  WhatsappModule-->MessageTemplateModule
   MessageModule-->SmsModule
   MessageModule-->QueueMessageModule
   MessageModule-->IntersolveVoucherModule
+  IntersolveVoucherModule-->ImageCodeModule
+  IntersolveVoucherModule-->TransactionsModule
+  IntersolveVoucherModule-->QueueMessageModule
+  IntersolveVoucherModule-->MessageTemplateModule
   MessageModule-->MessageTemplateModule
   MessageModule-->ProgramModule
   MetricsModule-->ProgramModule
@@ -72,6 +65,7 @@ graph LR
   PaymentsModule-->SafaricomModule
   SafaricomModule-->TransactionsModule
   PaymentsModule-->CommercialBankEthiopiaModule
+  CommercialBankEthiopiaModule-->TransactionsModule
   PaymentsModule-->RegistrationsModule
   PaymentsModule-->ProgramModule
   MetricsModule-->TransactionsModule
