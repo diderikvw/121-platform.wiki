@@ -21,7 +21,7 @@ Registrations would typically have the lowest level of scope in a program, while
 | Person A (`zeeland.middelburg`) | 🚫 | ✅ | ✅ |
 | Person B (`zeeland.goes`) | ✅ | ✅ | ✅ |
 | Person C (`utrecht`) | 🚫 | 🚫 | ✅ |
-| Person D (``) | 🚫 | 🚫 | ✅ |
+| Person D (` `) | 🚫 | 🚫 | ✅ |
 
 When an entity is created, the same scope field is applied to it. This means that when a registration, note, or transaction is created, they have the same scope field as the registration to which it is related.
 
