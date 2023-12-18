@@ -12,8 +12,8 @@ The scope is stored as a string that represents the geographical or organization
 | `limburg.maastricht` | Access to only the "Maastricht" area within "Limburg" |
 | `utrecht.redcross` | Access to only the "Red Cross"-organization in "Utrecht" |
 
-Registrations would typically have the lowest level of scope in a program, while aidworkers can be assigned to have any level of hierarchy. If you want to view or modify entities, you can only do so for entities that have the same scope as you. For example, a registration with the scope 'limburg.maastricht' can be modified by an aid worker that has been assignet the scope 'limburg.maastricht' or the scope 'limburg' or by an aidworker that has not been assigned a scope.
+Registrations would typically have the lowest level of scope in a program, while aid-workers can be assigned to have any level of hierarchy. If you want to view or modify entities, you can only do so for entities that have the same scope as you. For example, a registration with the scope "`limburg.maastricht`" can be modified by an aid worker that has been assigned the scope "`limburg.maastricht`" or the scope "`limburg`" or by an aid-worker that has not been assigned a scope (i.e. "`scope: ''`").
 
 When an entity is created, the same scope field is applied to it. This means that when a registration, note, or transaction is created, they have the same scope field as the registration to which it is related.
 
-In summary, the scope feature is a powerful tool for managing access control within the system. It allows for granular control over who can access what resources, based on geographical or organizational units.
+In summary, the scope feature is a powerful tool for managing access control within the system. It allows for granular control over who can access what resources, based on geographical or organizational units (or anything else that can be (hierarchically) named/defined).
