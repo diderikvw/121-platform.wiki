@@ -8,9 +8,11 @@ The scope is stored as a string that represents the geographical or organization
 
 | Scope | Description |
 |-------|-------------|
+| `zeeland.middelburg` | Access to only the "Middelburg" area within "Zeeland" |
 | `zeeland.goes` | Access to only the "Goes" area within "Zeeland" |
+| `zeeland` | Access to the whole "Zeeland" region (so includes "Goes" + "Middelburg") |
 | `limburg.maastricht` | Access to only the "Maastricht" area within "Limburg" |
-| `utrecht.redcross` | Access to only the "Red Cross"-organization in "Utrecht" |
+| `utrecht.red-cross` | Access to only the "Red Cross"-organization in "Utrecht" |
 
 Registrations would typically have the lowest level of scope in a program, while aid-workers can be assigned to have any level of hierarchy. If you want to view or modify entities, you can only do so for entities that have the same scope as you. For example, a registration with the scope "`limburg.maastricht`" can be modified by an aid worker that has been assigned the scope "`limburg.maastricht`" or the scope "`limburg`" or by an aid-worker that has not been assigned a scope (i.e. "`scope: ''`").
 
