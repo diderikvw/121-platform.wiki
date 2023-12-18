@@ -16,8 +16,8 @@ The scope is stored as a string that represents the geographical or organization
 
 Registrations would typically have the lowest level of scope in a program, while aid-workers can be assigned to have any level of hierarchy. If you want to view or modify entities, you can only do so for entities that have the same scope as you. For example, a registration with the scope "`limburg.maastricht`" can be modified by an aid worker that has been assigned the scope "`limburg.maastricht`" or the scope "`limburg`" or by an aid-worker that has not been assigned a scope (i.e. "`scope: ''`").
 
-| Registration (name+scope) |: Aid-Worker <br> "Goes" :|: Aid-Worker <br> "Zeeland" :|: Aid-Worker <br> `''` :|
-|-|-|-|-|
+| Registration (name+scope) | Aid-Worker <br> "Goes" | Aid-Worker <br> "Zeeland" | Aid-Worker <br> `''` |
+|-|:-:|:-:|:-:|
 | Person A (`zeeland.middelburg`) | 🚫 | ✅ | ✅ |
 | Person B (`zeeland.goes`) | ✅ | ✅ | ✅ |
 | Person C (`utrecht`) | 🚫 | 🚫 | ✅ |
