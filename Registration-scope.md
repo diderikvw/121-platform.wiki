@@ -3,6 +3,8 @@
 The scope feature has been introduced to facilitate access control within the 121 platform. This allows for assigning access to registrations based on geographical or organizational units. The scope field has been added to the aidworker assignment per program and registrations.
 
 ### How Scope Works
+
+First of all, scope only has effect if scope is enabled for a program. This is assumed in the remainder.
  
 The scope is stored as a string that represents the geographical or organizational unit that a user has access to. This can be a whole region or a specific part of a region. Here are some examples:
 
