@@ -59,6 +59,7 @@ The following roles will be created by default:
 | See PA table                    | RegistrationREAD                                   | v            | v     |          | v         | v           | v             | v               |
 | Open detailed info per PA popup | RegistrationPersonalREAD                           | v            | v     |          | v           | v         | v             | v               |
 | Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           |           |                |                |
+| Change PA finance details from popup | RegistrationAttributeFinancialUPDATE          | v             |     |          | v           |           |                |                |
 | Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           |           |                |                |
 
 
@@ -104,7 +105,9 @@ N.A.
 | Features                        | Permission(s)                                                   | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ------------------------------- | --------------------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
 | See personal data               | RegistrationPersonalREAD                                        | v            | v    |          | v          | v          | v              | v              |
-| Change PA details from popup    | RegistrationPersonalUPDATE                                      | v              |     |          | v           | v           |                |                |
+| Add note                        | RegistrationPersonalUPDATE                                      | v            |     |          | v         | v           |         |           |
+| Change PA details from popup    | RegistrationAttributeUPDATE                                      | v              |     |          | v           | v           |                |                |
+| Change PA finance details from popup | RegistrationAttributeFinancialUPDATE          | v             |     |          | v           |           |                |                |
 | See payment data                | PaymentREAD, PaymentTransactionREAD                             | v            | v    |          | v           | v           | v              | v              |
 | See debit card data             | PaymentREAD, PaymentTransactionREAD, FspDebitCardREAD           | v             | v    |          | v           | v           | v              | v              |
 | Pause debit card                | FspDebitCardBLOCK                                               | v             |      |          | v           | v           | v              | v              |
@@ -169,6 +172,7 @@ Below this table, you can find a description per permission
 | RegistrationCREATE                            | v            |      | v           | v           | v          |              |
 | RegistrationDELETE                            | v            |      |            | v           |           |              |
 | RegistrationAttributeUPDATE                   | v            |     |           | v           | v          |              |
+| RegistrationAttributeFinancialUPDATE          | v            |     |           | v           |            |              |
 | RegistrationFspREAD                           | v            |     |            |             |            |              |
 | RegistrationFspUPDATE                         | v            |      |            |             |           |              |
 | RegistrationNotificationREAD                  | v            | v     |            | v            | v          |              |
@@ -224,7 +228,8 @@ Below this table, you can find a description per permission
 - RegistrationREAD: Read all People Affected for program EXCLUDING personal data
 - RegistrationCREATE: Create set of registered PA's (import) & create set of PA's to invite (import)
 - RegistrationDELETE: Delete registrations
-- RegistrationAttributeUPDATE: Update attribute for registration
+- RegistrationAttributeUPDATE: Update (non-financial) attribute for registration
+- RegistrationAttributeFinancialUPDATE: Update financial attribute for registration (multiplier, max payments)
 - RegistrationFspREAD: Read FSP and attributes
 - RegistrationFspUPDATE: Update specific FSP and attributes
 - RegistratonNotificationREAD: Read message history
