@@ -6,4 +6,6 @@ This is a diagram that models the third party integrations that are made in the 
   * Some FSPs are connected via an API integration and in others users can download a csv file which has to be manually provided to the FSP
   * Some FSPs provide reconciliation data which provides insight in the status of cash or voucher assistance
 
+[[/images/3d-party-integration-component-diagram.drawio.png|3rd party integrations component diagram 121 Service]]
+
 
