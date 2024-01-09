@@ -2,10 +2,7 @@ This Wiki gives more background information on a range of topics that cannot be 
 
 Software Architecture:
 - [[Software Architecture]]
-
-Integration with external systems: 
-
-See [[3d party integrations]] for an overview.
+- [[Integrations with external systems]]
 
 Testing:
 - [[Unit tests]]
