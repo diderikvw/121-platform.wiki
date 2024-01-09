@@ -4,7 +4,8 @@ Software Architecture:
 - [[Software Architecture]]
 
 Integration with external systems: 
-See [[3rd party integrations]] for an overview.
+
+See [[3d party integrations]] for an overview.
 
 Testing:
 - [[Unit tests]]
