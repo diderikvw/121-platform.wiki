@@ -1,10 +1,12 @@
 ## Process for getting English text translated to other languages
 Date: 21 November 2023
 
-## Tool to use
+## Tools to use
 - Transifex: <https://www.transifex.com/redcrossnl/121-platform/>
 
-## PA App copy process
+## Translation process 
+
+### PA App copy
 1. English copy is created
    - Developers write English copy in JSON-file (`en.json`)
    - This is possibly based on copywriter-input, but moving that into JSON is left out of this process.
@@ -32,28 +34,25 @@ Date: 21 November 2023
      This potentially leads to changes into Transifex (step 3), and subsequently to new code in 121-platform (step 4)
 6. If the initial WhatsApp-message is added/changed for a language (i.e: `program.notifications[languageCode].whatsappPayment`), this must be added to the _approved message templates_ in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
 
-## Other copy process
+### Seed-data copy
 1. Extract the English copy to upload on Transifex from seed data:
    - For files other than message-template, use the [process-translation-files](https://github.com/global-121/121-platform/blob/master/services/121-service/seed-data/process-translation-files.js) script following the `Prepare file for transifex` instructions found in the file.
    - For message-template files, use the [process-message-template-files](https://github.com/global-121/121-platform/blob/master/services/121-service/seed-data/process-message-template-files.js) script following the `Prepare file for transifex` instructions found in the file.
 
 2. Follow the same process as for the PA App copy
 
-## Iteration
-- The whole process starts again with a new batch of English content available (see ‘Triggers’)
-- We can automate the integration of `en.json` in Transifex, but even so, we ‘inform translators of new content’ only every now and then, instead of it being a continual process.
+### 121 Portal copy
+1. We do not use Transifex for this.
+2. For now translations are being done by developers directly in the code, by using Google Translate, Copilot or something similar.
+3. This can be re-evaluated in the future when exactly correct translations are important for a specific 121 implementation.
 
 
-## Additional one-time steps
-- Invite translators/reviewers to Transifex-team
-- Do short introduction / training session for translators (do during next actual translation round)
-- Do short introduction / training session for reviewers (do during next actual translation round)
+## When to execute this process
 
-
-## Triggers 
+### Triggers 
 When do we start a new round of translation:
 - A new program is added (process needs to be created)
-- A new language is added (process needs to be created))
+- A new language is added (process needs to be created)
 - We or users notice that a text translation is missing in production during active program
 - We or users notice that a text translation is (or could be) wrong in production during active program
 
@@ -71,3 +70,8 @@ Nothing for this process needs to happen for:
 - An existing translation key is removed
 - A language is removed
 - A program is removed/finished
+
+### Additional one-time steps
+- Invite translators/reviewers to Transifex-team
+- Do short introduction / training session for translators (do during next actual translation round)
+- Do short introduction / training session for reviewers (do during next actual translation round)
