@@ -1,12 +1,12 @@
 ## Process for getting English text translated to other languages
 Date: 21 November 2023
 
-## Tools to use
-- Transifex: <https://www.transifex.com/redcrossnl/121-platform/>
-
 ## Translation process 
 
 ### PA App copy
+
+Tool to use: Transifex: <https://www.transifex.com/redcrossnl/121-platform/>
+
 1. English copy is created
    - Developers write English copy in JSON-file (`en.json`)
    - This is possibly based on copywriter-input, but moving that into JSON is left out of this process.
