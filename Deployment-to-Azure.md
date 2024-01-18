@@ -10,7 +10,7 @@
 
 - Create 121-platform secrets:
   Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.
-  See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
+  See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/main/services/.env.example) for all possible variables and their explanations.
 
 - Store these instance-specific secrets in Bitwarden:
 
@@ -86,7 +86,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
   - Set "Publish" to "`Code`"
-  - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
+  - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/main/services/121-service/.node-version)-file)
   - Continue to "Deployment"
   - Set "GitHub Actions settings / Continuous deployment" to "Disabled" (will be handled by GitHub Action workflow-file)
   - Continue to "Monitoring"
@@ -197,7 +197,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - For all interfaces:
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
-  - Merge these files into the `master`-branch of the `121-platform`-repository.
+  - Merge these files into the `main`-branch of the `121-platform`-repository.
 
 ---
 

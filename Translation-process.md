@@ -32,12 +32,12 @@ Tool to use: Transifex: <https://www.transifex.com/redcrossnl/121-platform/>
    - Go through whole PA-App flow
    - Confirm written translation.  
      This potentially leads to changes into Transifex (step 3), and subsequently to new code in 121-platform (step 4)
-6. If the initial WhatsApp-message is added/changed for a language (i.e: `program.notifications[languageCode].whatsappPayment`), this must be added to the _approved message templates_ in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/master/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
+6. If the initial WhatsApp-message is added/changed for a language (i.e: `program.notifications[languageCode].whatsappPayment`), this must be added to the _approved message templates_ in Twilio. See [WORKFLOWS](https://github.com/global-121/121-platform/blob/main/services/121-service/WORKFLOWS.md#add-initial-whatsapp-message-to-twilio-approved-messages) for specific instructions. 
 
 ### Seed-data copy
 1. Extract the English copy to upload on Transifex from seed data:
-   - For files other than message-template, use the [process-translation-files](https://github.com/global-121/121-platform/blob/master/services/121-service/seed-data/process-translation-files.js) script following the `Prepare file for transifex` instructions found in the file.
-   - For message-template files, use the [process-message-template-files](https://github.com/global-121/121-platform/blob/master/services/121-service/seed-data/process-message-template-files.js) script following the `Prepare file for transifex` instructions found in the file.
+   - For files other than message-template, use the [process-translation-files](https://github.com/global-121/121-platform/blob/main/services/121-service/seed-data/process-translation-files.js) script following the `Prepare file for transifex` instructions found in the file.
+   - For message-template files, use the [process-message-template-files](https://github.com/global-121/121-platform/blob/main/services/121-service/seed-data/process-message-template-files.js) script following the `Prepare file for transifex` instructions found in the file.
 
 2. Follow the same process as for the PA App copy
 
@@ -64,7 +64,7 @@ For the following triggers, we don't start a new round at every item, but "every
 
 Special notice for the following case: an existing translation key is changed
 - For written English, Transifex will solve this automatically. As the translation will disappear when the English value has changed even though the key is the same.
-- So if developers change English content, this should be documented. For now this happens in: <https://github.com/global-121/121-platform/blame/master/interfaces/PA-App/src/assets/i18n/en.json>.
+- So if developers change English content, this should be documented. For now this happens in: <https://github.com/global-121/121-platform/blame/main/interfaces/PA-App/src/assets/i18n/en.json>.
 
 Nothing for this process needs to happen for:
 - An existing translation key is removed
