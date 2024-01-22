@@ -237,7 +237,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 # Development/Demo purposes only
 
-## Deploy the (third-party) 121-Mock-service manually
+## Deploy the (third-party) Mock-service manually
 - Create an App Service in Azure
 - Add the following `ENV`-variables:
   - `APP_TITLE`
