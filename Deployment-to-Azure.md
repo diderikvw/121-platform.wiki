@@ -194,8 +194,11 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
   - Align their `name`-properties. (Set the clients name for all)
   - Set the `environment` to `client-Y` (this GitHub-environment can be created later)
-  - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
+  - For the 121-service:
+    - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
   - For all interfaces:
+    - (optional) Set the `envIcon` value.
+    - Set the `envContentSecurityPolicy` value to enable/support all required features. (See [`interfaces/README.md`](https://github.com/global-121/121-platform/blob/main/interfaces/README.md#server-side-configuration).
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
   - Merge these files into the `main`-branch of the `121-platform`-repository.
