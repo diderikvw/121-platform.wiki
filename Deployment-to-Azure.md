@@ -201,7 +201,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-### Set up monitoring with Azure Application Insights
+## Set up monitoring with Azure Application Insights
 
 ### Create monitoring Dashboard
 
@@ -235,19 +235,22 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-### Deploy twilio mock service
+# Development/Demo purposes only
+
+## Deploy the (third-party) 121-Mock-service manually
 - Create an App Service in Azure
-- Add the following env variables:
+- Add the following `ENV`-variables:
   - `APP_TITLE`
   - `ENV_ICON`
   - `ENV_NAME`
-  - `MOCK_TWILIO_URL` Should be the same as the url of the app service with /
-  - `NODE_ENV` (test)
-- Open VsCode in the twilio-mock-service folder `services/twilio-mock-service`
-- `npm i` (Not in docker)
-- Install Azure Tools in VsCode
-- Login to Azure in VsCode
-- Under `Recourses` -> `AppServices` right click the name of the App Service you want to deploy too (`121-mock`)
-- Select `Deploy to Web App..`
+  - `MOCK_TWILIO_URL` Should be the same as the URL of the app-service with trailing `/`
+  - `NODE_ENV`
+- In VSCode (locally):
+  - Open the folder `services/twilio-mock-service`
+  - Run `npm install` (Not in Docker)
+  - Install the extension "Azure Tools"(`ms-vscode.vscode-node-azure-pack`) or "Azure App Services"(`ms-azuretools.vscode-azureappservice`)
+  - Login to Azure for these extensions
+  - Under `Resources` → `App Services` right click the name of the App Service you want to deploy to (`121-mock`)
+  - Select `Deploy to Web App..`
   - Ensure that it does not exclude the node_modules folder (Check .vscode folder)
-- Wait for a few minutes
+  - Wait for a few minutes
