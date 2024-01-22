@@ -168,10 +168,11 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - `AZURE_WEBAPP_PUBLISH_PROFILE`
       You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".
       You need the full contents of this downloaded file.
-    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`
-      You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
+    - Azure Static Web App Deploy-token(s):  
+      You can find these in each Azure resource's "Overview"-page when clicking on "Manage deployment token".
+      - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL` For the Portal to be used.
+      - (optional) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER` - Only when the Register/PA-App will be used.
+      - (optional) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY` - Only when the Verify/AW-App will be used.
 
 - Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
   Where `client-X` is an existing reference-instance, and `client-Y` is the instance-to-be-created.
