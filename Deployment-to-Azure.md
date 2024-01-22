@@ -197,8 +197,8 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - For the 121-service:
     - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
   - For all interfaces:
-    - (optional) Set the `envIcon` value.
-    - Set the `envContentSecurityPolicy` value to enable/support all required features. (See [`interfaces/README.md`](https://github.com/global-121/121-platform/blob/main/interfaces/README.md#server-side-configuration).
+    - (optional) Set the `envIcon` value. [Convert an `.ico`-file](https://rodekruis.github.io/browser-tools/image-to-data-url/) and only include the `base64`-part.
+    - Set the `envContentSecurityPolicy` value to enable/support all required features. (See "Server-side Configuration" in [`interfaces/README.md`](https://github.com/global-121/121-platform/blob/main/interfaces/README.md#server-side-configuration)).
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
   - Merge these files into the `main`-branch of the `121-platform`-repository.
