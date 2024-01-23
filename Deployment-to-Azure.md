@@ -235,7 +235,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-### Deploy twilio mock service
+### Deploy 121 mock service
 - Create an App Service in Azure
 - Add the following env variables:
   - `APP_TITLE`
@@ -243,7 +243,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - `ENV_NAME`
   - `MOCK_TWILIO_URL` Should be the same as the url of the app service with /
   - `NODE_ENV` (test)
-- Open VsCode in the twilio-mock-service folder `services/twilio-mock-service`
+- Open VsCode in the mock-service folder `services/mock-service`
 - `npm i` (Not in docker)
 - Install Azure Tools in VsCode
 - Login to Azure in VsCode
