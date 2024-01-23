@@ -17,5 +17,5 @@ https://martinfowler.com/bliki/GivenWhenThen.html
 
 See the features folder in the code Repository with all test scenarios we are using:
 
-https://github.com/global-121/121-platform/tree/master/features
+https://github.com/global-121/121-platform/tree/main/features
 

@@ -10,7 +10,7 @@
 
 - Create 121-platform secrets:
   Use a (temporary!) local `.env.<client-name>`-file to store these secrets locally.
-  See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/master/services/.env.example) for all possible variables and their explanations.
+  See: [`services/.env.example`](https://github.com/global-121/121-platform/blob/main/services/.env.example) for all possible variables and their explanations.
 
 - Store these instance-specific secrets in Bitwarden:
 
@@ -86,7 +86,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
   - Go to: <https://portal.azure.com/#create/Microsoft.WebSite>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
   - Set "Publish" to "`Code`"
-  - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/master/services/121-service/.node-version)-file)
+  - Set "Runtime stack" to "Node" (with a version that matches [`services/121-service/.node-version`](https://github.com/global-121/121-platform/blob/main/services/121-service/.node-version)-file)
   - Continue to "Deployment"
   - Set "GitHub Actions settings / Continuous deployment" to "Disabled" (will be handled by GitHub Action workflow-file)
   - Continue to "Monitoring"
@@ -168,10 +168,11 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
     - `AZURE_WEBAPP_PUBLISH_PROFILE`
       You can find this in the Azure resource "Overview"-page when clicking "Download Publish profile".
       You need the full contents of this downloaded file.
-    - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL`
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER`
-      (if necessary) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY`
-      You can find this in the Azure resource "Overview"-page when clicking on "Manage deployment token"
+    - Azure Static Web App Deploy-token(s):  
+      You can find these in each Azure resource's "Overview"-page when clicking on "Manage deployment token".
+      - `AZURE_STATIC_WEB_APPS_API_TOKEN_PORTAL` For the Portal to be used.
+      - (optional) `AZURE_STATIC_WEB_APPS_API_TOKEN_REGISTER` - Only when the Register/PA-App will be used.
+      - (optional) `AZURE_STATIC_WEB_APPS_API_TOKEN_VERIFY` - Only when the Verify/AW-App will be used.
 
 - Copy only relevant workflow files from `.github/workflows/deploy_staging_*.yml` (or from another `client-*`).
   Where `client-X` is an existing reference-instance, and `client-Y` is the instance-to-be-created.
@@ -193,15 +194,18 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
   - Align their `name`-properties. (Set the clients name for all)
   - Set the `environment` to `client-Y` (this GitHub-environment can be created later)
-  - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
+  - For the 121-service:
+    - Set the `AZURE_WEBAPP_NAME` to the name of the Azure App Service
   - For all interfaces:
+    - (optional) Set the `envIcon` value. [Convert an `.ico`-file](https://rodekruis.github.io/browser-tools/image-to-data-url/) and only include the `base64`-part.
+    - Set the `envContentSecurityPolicy` value to enable/support all required features. (See "Server-side Configuration" in [`interfaces/README.md`](https://github.com/global-121/121-platform/blob/main/interfaces/README.md#server-side-configuration)).
     - Set the `NG_AI_IKEY`, `NG_AI_ENDPOINT`, `APPLICATIONINSIGHTS_CONNECTION_STRING` to their applicable values
     - Set the `NG_URL_121_SERVICE_API` to the external, public URL of the Azure App Service (`https://<client-name>.121.global/api`)
-  - Merge these files into the `master`-branch of the `121-platform`-repository.
+  - Merge these files into the `main`-branch of the `121-platform`-repository.
 
 ---
 
-### Set up monitoring with Azure Application Insights
+## Set up monitoring with Azure Application Insights
 
 ### Create monitoring Dashboard
 
@@ -235,19 +239,22 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
-### Deploy 121 mock service
+# Development/Demo purposes only
+
+## Deploy the (third-party) Mock-service manually
 - Create an App Service in Azure
-- Add the following env variables:
+- Add the following `ENV`-variables:
   - `APP_TITLE`
   - `ENV_ICON`
   - `ENV_NAME`
-  - `MOCK_TWILIO_URL` Should be the same as the url of the app service with /
-  - `NODE_ENV` (test)
-- Open VsCode in the mock-service folder `services/mock-service`
-- `npm i` (Not in docker)
-- Install Azure Tools in VsCode
-- Login to Azure in VsCode
-- Under `Recourses` -> `AppServices` right click the name of the App Service you want to deploy too (`121-mock`)
-- Select `Deploy to Web App..`
+  - `MOCK_SERVICE_URL` Should be the same as the URL of the app-service with trailing `/`
+  - `NODE_ENV`
+- In VSCode (locally):
+  - Open the folder `services/mock-service`
+  - Run `npm install` (Not in Docker)
+  - Install the extension "Azure Tools"(`ms-vscode.vscode-node-azure-pack`) or "Azure App Services"(`ms-azuretools.vscode-azureappservice`)
+  - Login to Azure for these extensions
+  - Under `Resources` → `App Services` right click the name of the App Service you want to deploy to (`121-mock`)
+  - Select `Deploy to Web App..`
   - Ensure that it does not exclude the node_modules folder (Check .vscode folder)
-- Wait for a few minutes
+  - Wait for a few minutes
