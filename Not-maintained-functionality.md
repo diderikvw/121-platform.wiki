@@ -14,4 +14,5 @@ Not maintained functionality until further notice:
    - BOB Finance
    - Ukrposhta
    - VodaCash
+   - Jumbo
 
