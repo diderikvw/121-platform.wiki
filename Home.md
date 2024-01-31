@@ -29,6 +29,7 @@ Using the 121 Platform:
 - [[Integrating with Twilio Flex]]
 - [[Integrating with EspoCRM]]
 - [[Logging of actions]]
+- [[Exchange Rates]]
 - [[Not maintained functionality]]
 
 Integration with Financial Service Providers:
