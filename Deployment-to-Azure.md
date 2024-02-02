@@ -139,7 +139,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ### Connect the 121-service
 
-- Go to the Azure resource "Settings / Custom domains"-page
+- Go to the app service Azure resource "Settings / Custom domains"-page
 - Click "**+ Add custom domain**"
 - Set "Domain provider" to "All other domain services"
 - Set "Domain" to the preferred `<client-name>.121.global` value
