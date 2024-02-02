@@ -210,7 +210,10 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 ### Create monitoring Dashboard
 
 - Download an existing dashboard as a `JSON`-file
-- Edit all names/references/identifiers to match the new instance
+- Edit all names/references/identifiers to match the new instance. For example:
+  - Replace 121-<existing-client-name> with 121-<new-client-name>
+  - Replace <existing-client-name>.121 with <new-client-name>.121
+  - Replace the existing human readable client name 
 - Go to an existing "Azure Shared Dashboard"
 - Click "**⇡ Upload**"
 - Make additional adjustments to (sub-)titles/queries
