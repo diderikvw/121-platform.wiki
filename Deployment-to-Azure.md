@@ -79,7 +79,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
   - Go to: <https://portal.azure.com/#create/Microsoft.AppInsights>
   - Fill in the required fields; Use the naming convention: `121-<client-name>`
-  - Note down the "Connection String" as `APPLICATIONINSIGHTS_CONNECTION_STRING` in the `.env`-file.
+  - Note down the "Connection String" as `APPLICATIONINSIGHTS_CONNECTION_STRING`, `APPLICATION_INSIGHT_ENDPOINT` and APPLICATION_INSIGHT_IKEY in the `.env`-file.
 
 - Create Azure App Service for the 121-service API
 
