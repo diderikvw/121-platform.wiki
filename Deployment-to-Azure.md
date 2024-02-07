@@ -227,7 +227,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Click the "**+ Add**" button
 - Set "Signal name" to "Custom log search"
 - Set the following "Search query": `requests | union exceptions | where resultCode == 500 or severityLevel > 3`
-- Set under "Alert logic" the "Threshold value" to `1`
+- Set under "Alert logic" the "Operator" to `Greater than or equal to` "Threshold value" to `1`
 - On the "Actions" step, with "**+ Select action groups**" select: "121 Azure Services Monitoring"
 - Fill in all other steps/properties where necessary. (Including "Tags")
 
