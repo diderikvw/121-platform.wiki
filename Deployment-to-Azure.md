@@ -227,7 +227,7 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Click the "**+ Add**" button
 - Set "Signal name" to "Custom log search"
 - Set the following "Search query": `requests | union exceptions | where resultCode == 500 or severityLevel > 3`
-- Set under "Alert logic" the "Threshold value" to `1`
+- Set under "Alert logic" the "Operator" to `Greater than or equal to` "Threshold value" to `1`
 - On the "Actions" step, with "**+ Select action groups**" select: "121 Azure Services Monitoring"
 - Fill in all other steps/properties where necessary. (Including "Tags")
 
@@ -241,6 +241,12 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 - Merge the changes into `main`
 
 ---
+
+### Deploying code to the newly created instance
+
+- When you have merged in the newly created workflow files you'll be able to deploy to the new instance
+- It's good to note that if you want to deploy a release branch, you should create a new release. As the 'old' releases don't contain the .yml files
+- If you cant or don't want to do this, there's the possibility to deploy the main branch. But this is less preferred
 
 # Development/Demo purposes only
 
