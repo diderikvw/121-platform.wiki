@@ -242,6 +242,12 @@ Remember to add appropriate Tags to every newly created resource! (i.e. `group=1
 
 ---
 
+### Deploying code to the newly created instance
+
+- When you have merged in the newly created workflow files you'll be able to deploy to the new instance
+- It's good to note that if you want to deploy a release branch, you should create a new release. As the 'old' releases don't contain the .yml files
+- If you cant or don't want to do this, there's the possibility to deploy the main branch. But this is less preferred
+
 # Development/Demo purposes only
 
 ## Deploy the (third-party) Mock-service manually
