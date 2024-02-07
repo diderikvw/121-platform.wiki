@@ -53,7 +53,7 @@ The following roles will be created by default:
 | Change Allow new registrations  | ProgramUPDATE                                      | v             |      |          |           |            |                |                |
 | Invite for registration         | RegistrationStatusInvitedUPDATE                    | v             |      |          | v         | v           |                |                |
 | Mark as no longer eligible      | RegistrationStatusNoLongerEligibleUPDATE           | v             |      |          | v         | v           |                |                |
-| Select for validation           | RegistrationStatusSelectedForValidationUPDATE      | v             |      |          | v         | v           |                |                |
+| Mark as validated           | RegistrationStatusMarkAsValidatedUPDATE      | v             |      |          | v         | v           |                |                |
 | Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v         | v           |                |                |
 | Delete PA                       | RegistrationDELETE                                 | v             |      |          |           |            |                |                |
 | See PA table                    | RegistrationREAD                                   | v            | v     |          | v         | v           | v             | v               |
@@ -181,7 +181,7 @@ Below this table, you can find a description per permission
 | RegistrationPersonalForValidationREAD         | v             |    |             | v            | v           |              |
 | RegistrationPersonalEXPORT                    | v             |     |             | v            | v          |              |
 | RegistrationPersonalUPDATE                    | v             |    |             | v            | v          |              |
-| RegistrationStatusSelectedForValidationUPDATE | v             |     |             | v           | v           |              |
+| RegistrationStatusMarkAsValidatedUPDATE       | v             |     |             | v           | v           |              |
 | RegistrationStatusNoLongerEligibleUPDATE      | v             |     |             | v            | v          |              |
 | RegistrationStatusIncludedUPDATE              | v             |     |             | v           |           |              |
 | RegistrationStatusRejectedUPDATE              | v             |     |             | v           | v          |              |
@@ -244,7 +244,7 @@ Below this table, you can find a description per permission
 
 ### Registration(s) - Status
 
-- RegistrationStatusSelectedForValidationUPDATE: Update set of People Affected to Selected for validation
+- RegistrationStatusMarkAsValidatedUPDATE: Update set of People Affected to Validated
 - RegistrationStatusNoLongerEligibleUPDATE: Update set of People Affected to No longer eligible
 - RegistrationStatusIncludedUPDATE: Update set of People Affected to Included
 - RegistrationStatusRejectedUPDATE: Update set of People Affected to Rejected
