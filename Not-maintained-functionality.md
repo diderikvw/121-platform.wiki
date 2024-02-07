@@ -6,8 +6,6 @@ Not maintained functionality until further notice:
   Currently no organizations use it.
 - **Multi select program questions**  
   No programs use this question type.
-- **XML/CSV FSP**  
-  No programs use this generic Financial Service Provider export- and import-functionality
 - **Specific FSPs**
    - Africa's Talking
    - BelCash/HelloCash
