@@ -17,9 +17,6 @@ Authentication and authorization:
 - [[Roles and Permissions]]
 - [[Registration scope]]
 
-Messaging:
-- [[Mapping of Message Statuses]]
-
 Setting up the 121 Platform:
 - [[Deployment to Azure]]
 - [[Configuring an Instance and creating a Program]]
@@ -31,9 +28,11 @@ Using the 121 Platform:
 - [[Logging of actions]]
 - [[Exchange Rates]]
 - [[Not maintained functionality]]
-
-Integration with Financial Service Providers:
-- [[Mapping of Intersolve Visa Card Statuses]]
+- Messaging
+  - [[Mapping of Message Statuses]]
+- Integration with Financial Service Providers:
+  - [[Mapping of Intersolve Visa Card Statuses]]
+  - [[Export Payment Instructions FSP]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]

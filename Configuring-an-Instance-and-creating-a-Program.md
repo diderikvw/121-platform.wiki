@@ -105,6 +105,7 @@ You can specify notification message templates that the 121-Platform automatical
 
 ## Add Financial Service Provider(s)
 1. You can include one or more Financial Service Providers
+    1. Except that maximum 1 manual (non-api) FSP is allowed within 1 payment round.
 2. Per Financial Service Provider:
     1. FSP portal name: as displayed in 121-portal.
     2. FSP PA-app name: as displayed in PA-app (where PA chooses this FSP)
