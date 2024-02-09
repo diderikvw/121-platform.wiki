@@ -9,6 +9,7 @@ The following diagram shows the Statuses that a Person Affected can have during 
 - Invited: a Person Affected received an invite notification to register for a Program
 - Registered: a Person Affected completed the registration in the PA App
 - Validated: a Person Affected was validated in the AW App or in the Portal
+- Declined: a Person Affected was declined (available in Portal only)
 - Included: a Person Affected was included for receiving payments via the 121 Portal
 - Rejected: a Person Affected was found to be incorrectly registered via the 121 Portal and should not be considered for inclusion
 - Inclusion ended: a Person Affected who was issued one payment or more and who will not receive anymore payments
