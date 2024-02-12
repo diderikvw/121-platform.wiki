@@ -5,19 +5,17 @@ This manual generic FSP can be used when no API-FSP integration is available for
 - You can configure which columns are included in the export in 2 ways:
     - at program setup, by specifying `columnsToExport` in the initial program-json, see example below:
 
-```
-"financialServiceProviders": [
-    {
-      "fsp": "Excel",
-      "configuration": [
-        {
-          "name": "columnsToExport",
-          "value": "[\"name\", \"birthdate\", \"documentid\"]"
-        }
-      ]
-    }
-  ]
-```
+`"financialServiceProviders": [`
+    `{`
+      `"fsp": "Excel",`
+      `"configuration": [`
+        `{`
+          `"name": "columnsToExport",`
+          `"value": "[\"name\", \"birthdate\", \"documentid\"]"`
+        `}`
+      `]`
+    `}`
+  `]`
 
     - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
 - `columnsToExport` must be an array of strings, where the array-elements can be any program-questions, program-custom-attributes or root-level registration attributes (e.g. `paymentAmountMultiplier`). 
