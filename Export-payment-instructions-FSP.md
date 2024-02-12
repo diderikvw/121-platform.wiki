@@ -5,7 +5,7 @@ This manual generic FSP can be used when no API-FSP integration is available for
 - You can configure which columns are included in the export in 2 ways:
     - at program setup, by specifying `columnsToExport` in the initial program-json, see example below:
 
-```json
+```
 "financialServiceProviders": [
     {
       "fsp": "Excel",
