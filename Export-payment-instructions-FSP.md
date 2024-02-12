@@ -17,7 +17,7 @@ This manual generic FSP can be used when no API-FSP integration is available for
       ]
     }
   ]
-```
+````
 
     - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
 - `columnsToExport` must be an array of strings, where the array-elements can be any program-questions, program-custom-attributes or root-level registration attributes (e.g. `paymentAmountMultiplier`). 
