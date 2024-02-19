@@ -51,5 +51,9 @@ This manual generic FSP can be used when no API-FSP integration is available for
   - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
   - `columnToMatch` must be a string, and can be any registration root-level attribute (e.g. "phoneNumber") or program-question or program-custom-attribute.
   - Note that no validation on the existence of `columnToMatch` is done. If not recognized, then simply no records will be matched.
-- The import-file must of CSV-format.
-- The file must contain a column `status`, which is failed with values `success` or `error`. If no such column, or other values, an error will be thrown.
+- The import-file 
+  - must of CSV-format.
+  - The file must contain a column `status`, which is failed with values `success` or `error`. If no such column, or other values, an error will be thrown.
+- Edge cases
+  - If the file contains multiple records with the same value for `columnToMatch` then the later record will simply overwrite the earlier.
+  - If there are multiple registrations with the same value for `columnToMatch` in the database, then the first matching registration (in no particular order) will be used to update the transaction of.
