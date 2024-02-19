@@ -13,7 +13,7 @@ This manual generic FSP can be used when no API-FSP integration is available for
          "configuration": [
            {
              "name": "columnsToExport",
-             "value": "[\"name\", \"birthdate\", \"documentid\"]"
+             "value": ["name", "birthdate", "documentid"]
            }
          ]
        }
@@ -38,7 +38,7 @@ This manual generic FSP can be used when no API-FSP integration is available for
            "configuration": [
              {
                "name": "columnsToExport",
-               "value": "[\"name\", \"birthdate\", \"documentid\"]"
+               "value": ["name", "birthdate", "documentid"]
              },
              {
                "name": "columnToMatch",
