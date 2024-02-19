@@ -32,7 +32,7 @@ Using the 121 Platform:
   - [[Mapping of Message Statuses]]
 - Integration with Financial Service Providers:
   - [[Mapping of Intersolve Visa Card Statuses]]
-  - [[Export Payment Instructions FSP]]
+  - [[Excel Payment Instructions FSP]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
