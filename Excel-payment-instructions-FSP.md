@@ -7,18 +7,18 @@ This manual generic FSP can be used when no API-FSP integration is available for
 - You can configure which columns are included in the export in 2 ways:
     - at program setup, by specifying `columnsToExport` in the initial program-json
     ```
-"financialServiceProviders": [
-    {
-      "fsp": "Excel",
-      "configuration": [
-        {
-          "name": "columnsToExport",
-          "value": "[\"name\", \"birthdate\", \"documentid\"]"
-        }
-      ]
-    }
-  ]
-```
+    "financialServiceProviders": [
+       {
+         "fsp": "Excel",
+         "configuration": [
+           {
+             "name": "columnsToExport",
+             "value": "[\"name\", \"birthdate\", \"documentid\"]"
+           }
+         ]
+       }
+      ]
+    ```
     - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
 
 - `columnsToExport` must be an array of strings, where the array-elements can be any program-questions, program-custom-attributes or root-level registration attributes (e.g. `paymentAmountMultiplier`). 
@@ -32,21 +32,22 @@ This manual generic FSP can be used when no API-FSP integration is available for
 - Beforehand specify on which column the uploaded data must be matched to the 121 registration data:
   - at program setup, by specifying `columnToMatch` in the initial program-json
       ```
-"financialServiceProviders": [
-    {
-      "fsp": "Excel",
-      "configuration": [
-        {
-          "name": "columnsToExport",
-          "value": "[\"name\", \"birthdate\", \"documentid\"]"
-        },
-        {
-          "name": "columnToMatch",
-          "value": "documentid"
-        }
-      ]
-    }
-  ]
+      "financialServiceProviders": [
+         {
+           "fsp": "Excel",
+           "configuration": [
+             {
+               "name": "columnsToExport",
+               "value": "[\"name\", \"birthdate\", \"documentid\"]"
+             },
+             {
+               "name": "columnToMatch",
+               "value": "documentid"
+             }
+           ]
+         }
+      ]
+      ```
   - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
   - `columnToMatch` must be a string, and can be any registration root-level attribute (e.g. "phoneNumber") or program-question or program-custom-attribute.
   - Note that no validation on the existence of `columnToMatch` is done. If not recognized, then simply no records will be matched.
