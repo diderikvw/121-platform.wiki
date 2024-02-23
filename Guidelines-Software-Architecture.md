@@ -44,5 +44,5 @@ This page contains the guidelines we have for backend development.The intended a
 - Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
 - Class names are singular for Entities. For example: ProgramEntity. With file name: program.entity.ts.
 - Base folder names of a Module are plural. For example: src/programs/
-- Entity classes do not have the suffix "Entity". For example: class Program. In this way TypeORM creates sensible table names by default (snail cased) without having "_entity" in the table name.
+- Entity classes do not have the suffix "Entity". For example: class Program. In this way TypeORM creates sensible table names by default (snake cased) without having "_entity" in the table name.
 - Module, Service and Controller classes do have a suffix. For example: class ProgramsModule, class ProgramsService, class ProgramsService
