@@ -39,4 +39,8 @@ This page contains the guidelines we have for backend development.The intended a
 - Improve documentation in separate PBI: #18132
 
 
+### Naming guidelines
+
+- Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
+- Class names are singular for Entities. For example: ProgramEntity. With file name: program.entity.ts.
 
