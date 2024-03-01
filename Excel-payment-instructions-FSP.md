@@ -20,6 +20,13 @@ This manual generic FSP can be used when no API-FSP integration is available for
       ]
     ```
     - later by creating or updating a program-fsp-configuration using either `POST /api/programs/{programId}/fsp-configuration` or `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}`.
+    ```
+    {
+       "fspId": 15,
+       "name": "columnsToExport",
+       "value": "[\"name\",\"phoneNumber\"]"
+    }
+    ```
 
 - `columnsToExport` must be an array of strings, where the array-elements can be any program-questions, program-custom-attributes or root-level registration attributes (e.g. `paymentAmountMultiplier`). 
 - There is only validation on whether the supplied `value` is a string or an array of strings, but not specifically if in the case of `name=columnsToExport` it is an array of strings, which it should be. 
