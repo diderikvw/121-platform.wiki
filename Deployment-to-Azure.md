@@ -38,6 +38,10 @@
     - Make sure to use the Twilio Console from the main-account (NOT the sub-account)
     - Click "**Create Messaging Service**"
     - Fill in the required fields.
+    - Setup senders:
+      - Buy a Dutch phonenumber and attach is to that Messaging Service
+      - Setup an Alphanumeric number if needed. (Check this page https://help.twilio.com/articles/223133767-International-support-for-Alphanumeric-Sender-ID)
+      - Buy setup a Whatsapp phonenumber if needed
     - Note down the "Messaging Service `SID`"-value (starts with "`MG`") as `TWILIO_MESSAGING_SID` in the `.env`-file
     - Set the "Incoming messages" / "Send a webhook" / "Request URL" to: (when applicable)
       `<instance-hostname>/api/notifications/whatsapp/incoming#rp=5xx,ct`
