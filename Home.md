@@ -18,7 +18,6 @@ Authentication and authorization:
 - [[Registration scope]]
 
 Setting up the 121 Platform:
-- [[Deployment to Azure]]
 - [[Configuring an Instance and creating a Program]]
 
 Using the 121 Platform:
