@@ -11,6 +11,5 @@ Not maintained functionality until further notice:
    - BelCash/HelloCash
    - BOB Finance
    - Ukrposhta
-   - VodaCash
    - Jumbo
 
