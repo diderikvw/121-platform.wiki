@@ -14,9 +14,9 @@ A generated Entity Relationship Diagram (ERD) of the Database of the 121 Service
 
 A generated diagram showing the interdependencies of the main NestJS Modules of the 121 Service.
 
-## 121 Service Queues
+## [[121 Service Queues]]
 
-[[/images/121-service-queues.drawio.png|Queues 121 Service]]
+A diagram modeling the Redis queues used in the 121 Service.
 
 ## 121 Service Class Diagram
 
