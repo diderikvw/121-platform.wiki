@@ -8,8 +8,6 @@ Understanding of UML diagrams and terminology is assumed.
 
 Guidelines we follow while working on the 121 service.
 
----
-
 ## [[Requirements]]
 
 A categorized list of system requirements for the 121 Platform, both non-functional and high-level functional. More detailed functional requirements are modeled into diagrams. See below. 
