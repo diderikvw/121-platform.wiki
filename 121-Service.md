@@ -10,7 +10,9 @@ A generated Entity Relationship Diagram (ERD) of the Database of the 121 Service
 
 ## 121 Service API
 
-A Swagger UI generated from the code, when you have the 121 Service running locally probably at: http://localhost:3000/docs/
+A Swagger UI generated from the code, when you have the 121 Service running locally probably at: 
+
+http://localhost:3000/docs/
 
 ## [[121 Service Queues]]
 
