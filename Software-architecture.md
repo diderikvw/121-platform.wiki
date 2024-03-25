@@ -4,9 +4,20 @@ The intended audience is at the moment mostly the 121 Development Team itself, t
 
 Understanding of UML diagrams and terminology is assumed.
 
-Software architecture topics
-1. [[Guidelines Software Architecture]]: guidelines we follow while working on the 121 service.
-2. [[Requirements]]: a categorized list of system requirements
+## [[Guidelines Software Architecture]]
+
+Guidelines we follow while working on the 121 service.
+
+## [[Requirements]]
+
+A categorized list of system requirements for the 121 Platform, both non-functional and high-level functional. More detailed functional requirements are modeled into diagrams. See below. 
+
+## Behavioral diagrams
+
+Diagrams that model the behavior of the 121 Platform.
+
+
+2. : 
 3. [[Actors]]: a UML Use Case Diagram documenting the Actors for the system
 4. [[Business Processes]]: a non-UML diagram giving a categorized overview of all business processes in scope for the system
 5. [[Elementary Business Processes]]: a UML Use Case Diagram for each Elementary Business Process that is relevant and valuable to document in more detail than only having it in the Business Processes diagram
