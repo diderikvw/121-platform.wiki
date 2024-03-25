@@ -8,9 +8,7 @@ The 121 Service is described in the following ways:
 
 ## [[Entity Relationship Diagram]]
 
-121 Service Entity Relationship Diagram (ERD)
-
-
+A generated Entity Relationship Diagram (ERD) of the Database of the 121 Service.
 
 ## 121 Service Module Diagram
 
