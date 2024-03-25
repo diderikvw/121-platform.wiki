@@ -18,7 +18,6 @@ A generated diagram showing the interdependencies of the main NestJS Modules of 
 
 A diagram modeling the Redis queues used in the 121 Service.
 
-## 121 Service Class Diagram
+## [[121 Service Class Diagram]]
 
-[[/images/121-service-as-is-class-diagram.drawio.png|121 Service Class Diagram]]
-
+A diagram modeling the main classes in the 121 Service, like: Modules, Controllers, Services, TypeORM Entities and DTOs.
