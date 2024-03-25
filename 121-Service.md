@@ -111,3 +111,8 @@ graph LR
 ## 121 Service Queues
 
 [[/images/121-service-queues.drawio.png|Queues 121 Service]]
+
+## 121 Service Class Diagram
+
+[[/images/121-service-as-is-class-diagram.drawio.png|121 Service Class Diagram]]
+
