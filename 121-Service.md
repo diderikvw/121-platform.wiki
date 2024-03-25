@@ -6,9 +6,11 @@ The 121 Service is described in the following ways:
 - 121 Service Queues: a UML Class Diagram with an information model of the Redis Queue.
 - 121 Service API: a Swagger UI generated from the code, when you have the 121 Service running locally probably at: http://localhost:3000/docs/
 
-## 121 Service Entity Relationship Diagram (ERD)
+## [[Entity Relationship Diagram]]
 
-[[/images/121-service-erd.png|ERD 121 Service]]
+121 Service Entity Relationship Diagram (ERD)
+
+
 
 ## 121 Service Module Diagram
 
