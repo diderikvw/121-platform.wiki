@@ -32,6 +32,7 @@ Using the 121 Platform:
 - Integration with Financial Service Providers:
   - [[Mapping of Intersolve Visa Card Statuses]]
   - [[Excel Payment Instructions FSP]]
+  - [[Configure FSP Display Name]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
