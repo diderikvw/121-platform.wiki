@@ -45,3 +45,17 @@ This page contains the guidelines we have for backend development.The intended a
 - Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
 - Class names are singular for Entities. For example: ProgramEntity. With file name: program.entity.ts.
 - Base folder names of a Module are plural. For example: src/programs/
+
+
+
+### 121 Service guidelines
+
+1. Every NestJS Module has a single and clearly defined responsibility.
+
+2. Every Service has a single and clearly defined responsibility.
+
+3. All database interactions are in Repositories.
+
+4. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
+
+5. Functions only accept and return DTOs and not Entities.
