@@ -59,3 +59,51 @@ This page contains the guidelines we have for backend development.The intended a
 4. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
 
 5. Functions only accept and return DTOs and not Entities.
+
+### 121 Platform guidelines
+
+#### File / Folder structure
+
+This is our desired file & folder structure:
+
+```md
+app
+├── components
+│   └── component-name
+│       ├── component-name.component.html
+│       ├── component-name.component.scss
+│       ├── component-name.component.spec.ts
+│       └── component-name.component.ts
+├── directives
+│   ├── directive-name.directive.ts
+│   └── directive-name.directive.spec.ts
+├── enums
+│   └── enum-name.enum.ts
+├── mocks
+│   ├── mock-name.mock.ts
+│   └── helpers.ts
+├── models
+│   └── model-name.model.ts
+├── pages
+│   └── page-name
+│       ├── page-name.module.ts
+│       ├── page-name.page.html
+│       ├── page-name.page.scss
+│       └── page-name.page.ts
+└── services
+    ├── service-name.service.spec.ts
+    └── service-name.service.ts
+```
+
+- No new top-level (ie. direct descendants of `app`) folders should be added.
+- Domain-specific folders should be inside `app/pages`
+- The `models` folder should only contain the representation of entities that come from the backend
+- A domain-specific folder (such as `app/pages/payment`) or a top-level component folder (such as `app/components/data-table`) can replicate app's top-level folder structure. For example, we could have a `components` and `directives` folder within `app/pages/payments` or an `enum` folder/file within `app/components/data-table`.
+
+**When creating a new component/enum/directive, where do I put it?**
+
+By default, create it close to where it would be used. (ie. create a component that is specific to `payments` within the `payments` domain). 
+
+Only move it to the equivalent top-level folder when
+- It will inevitably be used by more than one domain (eg. a design atom like `Button`)
+- It becomes used by more than one domain
