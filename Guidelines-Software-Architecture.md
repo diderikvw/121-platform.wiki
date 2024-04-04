@@ -76,17 +76,21 @@ app
 │       ├── component-name.component.spec.ts
 │       └── component-name.component.ts
 ├── directives
-│   ├── directive-name.directive.ts
-│   └── directive-name.directive.spec.ts
+│   ├── directive-name.directive.spec.ts
+│   └── directive-name.directive.ts
 ├── enums
 │   └── enum-name.enum.ts
 ├── mocks
 │   ├── mock-name.mock.ts
 │   └── helpers.ts
 ├── models
+│   ├── model-name.api.model.ts
 │   └── model-name.model.ts
-├── pages
-│   └── page-name
+├── pages/
+│   └── page-name/
+│       ├── components/
+|       |   └── page-specific-component/
+|       |       ├── ...
 │       ├── page-name.module.ts
 │       ├── page-name.page.html
 │       ├── page-name.page.scss
