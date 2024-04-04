@@ -48,7 +48,7 @@ This page contains the guidelines we have for backend development.The intended a
 
 
 
-### 121 Service guidelines
+### 121 Service Guidelines
 
 1. Every NestJS Module has a single and clearly defined responsibility.
 
@@ -60,7 +60,8 @@ This page contains the guidelines we have for backend development.The intended a
 
 5. Functions only accept and return DTOs and not Entities.
 
-### 121 Platform guidelines
+
+### 121 Portal Guidelines
 
 #### File / Folder structure
 
