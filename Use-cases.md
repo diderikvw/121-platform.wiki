@@ -1,6 +1,10 @@
 This page contains documentation for a selection of Use Cases of an [[Elementary Business Process|Elementary Business Processes]] or part of it that can be considered as complex and need more detailed documentation. The conceptual "inner workings" of a Use Case are visualized as a so-called Scenario: a conceptual dialogue between the System (121 Platform) and an Actor. This Scenario is visualized as a UML Activity Diagram. Read more about [UML Activity Diagrams on Wikipedia](https://en.wikipedia.org/wiki/Activity_diagram).
 
 
+## Use case: Log in via SSO
+
+[[/images/use-case-log-in-via-sso.drawio.png]]
+
 ## Use case: Do a Payment Intersolve Voucher
 
 [[/images/use-case-send-payment-instructions-intersolve-voucher.drawio.png]]
