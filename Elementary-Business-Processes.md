@@ -2,6 +2,11 @@ This page contains UML Use Case Diagrams for a selection of Elementary [[Busines
 
 An Elementary Business Process is a Business Process that the 121 Platform supports and that can be performed at One Time at One Place by One Person (the OTOPOP principle). In this case a "Person" can also be an external system. See [[Actors]].
 
+## Log in via SSO
+
+[[/images/ebp-log-in-via-sso.drawio.png|Log in via SSO]]
+
+
 ## Do Payment
 
 [[/images/ebp-do-payment.drawio.png|Do Payment]]
