@@ -17,3 +17,5 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 - Financial Service Provider (FSP): an external system that can deliver (mobile/digital) money and/or (digital) vouchers to People Affected
 - Intersolve: an FSP operating in The Netherlands that a.o. can deliver digital supermarket vouchers
 - VodaCash: an FSP operating in Democratic Republic of Congo, part of VodaCom
+- Safaricom: an FSP operating in Kenya, for using M-PESA mobile money
+- Commercial Bank of Ethiopia: a bank operating in Ethiopia
