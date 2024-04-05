@@ -16,6 +16,7 @@ Translation:
 Authentication and authorization:
 - [[Roles and Permissions]]
 - [[Registration scope]]
+- [[Single Sign-On]]
 
 Setting up the 121 Platform:
 - [[Configuring an Instance and creating a Program]]
