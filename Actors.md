@@ -19,3 +19,4 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 - VodaCash: an FSP operating in Democratic Republic of Congo, part of VodaCom
 - Safaricom: an FSP operating in Kenya, for using M-PESA mobile money
 - Commercial Bank of Ethiopia: a bank operating in Ethiopia
+- Microsoft Entra ID: an external system used to provide Single Sign-On (SSO) for 121 Portal Users
