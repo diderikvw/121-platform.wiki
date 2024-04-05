@@ -5,8 +5,7 @@ The term Actors is part of the Unified Modeling Language (UML). See for more inf
 [[/images/actors.drawio.png|Actors 121 platform]]
 
 ## Description of Stereotypes
-- << Person Affected App (PA App) >>: User of the Person Affected App
-- << 121 Portal & Aid Worker App (AW App) >>: User of the 121-portal and/or Aid Worker App 
+- << 121 Portal >>: User of the 121-portal and/or Aid Worker App 
 - << role >>: A role that a User can have. A role relates to a set of permissions in the system. A User can have multiple roles. Note that the roles depicted here are default roles. In addition, any custom roles can be created with a custom set of permissions.
 
 ## Description of Actors
