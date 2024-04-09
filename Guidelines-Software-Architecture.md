@@ -30,7 +30,7 @@ This page contains the guidelines we have for backend development.The intended a
 - Apply proper status codes in response:
   - Document all specifically relevant status codes per endpoint
 - Naming:
-  - Don't use verbs, only nouns
+  - Don't use verbs, only nouns; there can be exceptions, for example for tasks that go beyond simple manipulation of a resource, like retrying or approving a payment. In that case use /retry or /approve at the end.
   - Use plural/singular per best practice
   - Use IDs in names as per this table
   - Limit to 2 levels in naming ("/noun/id/noun/id") > figure out how this works in practice
