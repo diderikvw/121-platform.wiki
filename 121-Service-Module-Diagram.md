@@ -1,10 +1,24 @@
-This page contains a generated diagram of the dependencies between the main NestJS modules of the 121 Service.
+This page contains two diagrams that visualize the dependencies between the main NestJS modules of the 121 Service:
+
+1. A manually created and updated diagram
+
+2. An automatically generated diagram
+
+---
+
+## Manual 121 Service Module Dependency Diagram
+
+[[/images/121-service-as-is-module-diagram.drawio.png|121 Service Module Diagram]]
+
+---
+
+## Automatically generated 121 Service Module Dependency Diagram
 
 This graph is automatically generated in development-mode in services/121-service/module-dependencies.md and will end up in the main branch on GitHub. A human being then has to copy-paste the contents of that file into the Wiki page source below.
 
 Note that the ActionModule and UserModule are omitted from the diagram, because they are imported in almost all other modules, which would negatively affect readability of the diagram, while their functionality is quite straight-forward.
 
-[[/images/121-service-as-is-module-diagram.drawio.png|121 Service Module Diagram]]
+
 
 ```mermaid
 graph LR
