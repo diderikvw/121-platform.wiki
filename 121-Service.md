@@ -20,4 +20,4 @@ A diagram modeling the Redis queues used in the 121 Service.
 
 ## [[121 Service Module Diagram]]
 
-A generated diagram showing the inter-dependencies of the main NestJS Modules of the 121 Service.
+Diagrams showing the inter-dependencies of the main NestJS Modules of the 121 Service.
