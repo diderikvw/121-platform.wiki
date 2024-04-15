@@ -4,6 +4,7 @@ This graph is automatically generated in development-mode in services/121-servic
 
 Note that the ActionModule and UserModule are omitted from the diagram, because they are imported in almost all other modules, which would negatively affect readability of the diagram, while their functionality is quite straight-forward.
 
+[[/images/121-service-as-is-module-diagram.drawio.png|121 Service Module Diagram]]
 
 ```mermaid
 graph LR
