@@ -24,6 +24,9 @@ The page where to find these endpoints can be accessed through:
   - Response body
     - Might give you the details you are looking for :)
 
-## Highlight on most used API endpoints
+## Highlight of 121 API endpoints
 ### financial-service-providers
-- `/api/financial-service-providers`
+- `GET /api/financial-service-providers`
+
+### notifications
+- `GET /api/notifications/{programId}/message-templates`
