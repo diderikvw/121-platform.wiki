@@ -31,6 +31,7 @@ There are different methods, the ones used by 121 API endpoints are listed here:
 - `PATCH` - The PATCH method applies partial modifications to a resource.
 - `PUT` - The PUT method replaces all current representations of the target resource with the request payload.
 - `DELETE` - The DELETE method deletes the specified resource.
+
 Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 ## Highlight of 121 API endpoints
