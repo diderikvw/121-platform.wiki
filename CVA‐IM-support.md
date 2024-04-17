@@ -6,7 +6,7 @@ The page where to find these endpoints can be accessed through:
 - Navigate to instance you want to modify
 - Click on `121-service | vx`, on the top right
 
-## How to use API endpoint
+## How to use 121 API endpoint
 - Click on the API endpoint you want to use
 - Click on `Try it out`
 - Depending on type of endpoint, give input, eg:
