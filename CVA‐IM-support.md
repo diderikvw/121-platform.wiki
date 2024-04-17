@@ -25,4 +25,5 @@ The page where to find these endpoints can be accessed through:
     - Might give you the details you are looking for :)
 
 ## Highlight on most used API endpoints
+### financial-service-providers
 - `/api/financial-service-providers`
