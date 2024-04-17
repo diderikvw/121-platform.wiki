@@ -43,4 +43,26 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - `POST /api/notifications/{programId}/message-templates` - Create message template
 - `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally language
 - `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template
- 
+
+### programs
+- `POST /api/programs` - Create a program
+- `GET /api/programs/{programId}` - Get program by id
+- `DELETE /api/programs/{programId}` - Delete program and all related data
+- `PATCH /api/programs/{programId}` - Update program
+- _Some more_
+
+### programs/registrations
+- `/api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
+
+### roles
+- `GET /api/roles` - Get all user roles
+- `POST /api/roles` - Create new user role
+- `PUT /api/roles/{userRoleId}` - Update existing user role
+- `DELETE /api/roles/{userRoleId}` - Delete existing user role
+
+### users
+- `GET /api/programs/{programId}/users/search` - Search for user based on username
+- `POST /api/users` - Sign up new user
+- `DELETE /api/users/{userId}` - Delete user by userId
+- `POST /api/users/login` - Log in existing user
+
