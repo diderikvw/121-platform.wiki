@@ -52,7 +52,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - _Some more_
 
 ### programs/registrations
-- `/api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
+- `PATCH /api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
 
 ### roles
 - `GET /api/roles` - Get all user roles
