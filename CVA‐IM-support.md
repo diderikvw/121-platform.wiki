@@ -24,9 +24,22 @@ The page where to find these endpoints can be accessed through:
   - Response body
     - Might give you the details you are looking for :)
 
+## Different HTTP request methods
+There are different methods, the ones used by 121 API endpoints are listed here:
+- `GET` - The GET method requests a representation of the specified resource. Requests using GET should only retrieve data.
+- `POST` - The POST method submits an entity to the specified resource, often causing a change in state or side effects on the server.
+- `PATCH` - The PATCH method applies partial modifications to a resource.
+- `PUT` - The PUT method replaces all current representations of the target resource with the request payload.
+- `DELETE` - The DELETE method deletes the specified resource.
+Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+
 ## Highlight of 121 API endpoints
 ### financial-service-providers
-- `GET /api/financial-service-providers`
+- `GET /api/financial-service-providers` - Get all Financial Service Providers
 
 ### notifications
-- `GET /api/notifications/{programId}/message-templates`
+- `GET /api/notifications/{programId}/message-templates` - Get all message templates per program
+- `POST /api/notifications/{programId}/message-templates` - Create message template
+- `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally language
+- `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template
+ 
