@@ -1,4 +1,4 @@
-# API endpoints
+# 121 API endpoints
 Some configurations of the 121 platform can be executed through the 121 interface, for other configurations you need to use the 121 API endpoints.
 
 The page where to find these endpoints can be accessed through:
