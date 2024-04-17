@@ -6,4 +6,23 @@ The page where to find these endpoints can be accessed through:
 - Navigate to instance you want to modify
 - Click on `121-service | vx`, on the top right
 
+## How to use API endpoint
+- Click on the API endpoint you want to use
+- Click on `Try it out`
+- Depending on type of endpoint, give input, eg:
+  - Specific field that is asked for - might be required or not
+  - Request body - an example is given already, which you can use to understand how the body should look like
+- Click on `Execute`
+- Review response
+  - Response code
+    - [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
+    - [Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (200 – 299)
+    - [Redirection messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#redirection_messages) (300 – 399)
+    - [Client error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses) (400 – 499)
+    - [Server error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#server_error_responses) (500 – 599)
+    - Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+  - Response body
+    - Might give you the details you are looking for :)
+
 ## Highlight on most used API endpoints
+- `/api/financial-service-providers`
