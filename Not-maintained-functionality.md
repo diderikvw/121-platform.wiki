@@ -2,8 +2,6 @@ This page contains a list of the functionalities that are currently in the 121 P
 
 Not maintained functionality until further notice:
 
-- **Aid Worker/Verify App (AW-App)**  
-  Currently no organizations use it.
 - **Multi select program questions**  
   No programs use this question type.
 - **Specific FSPs**
