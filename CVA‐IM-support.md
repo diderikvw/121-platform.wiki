@@ -66,3 +66,13 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - `DELETE /api/users/{userId}` - Delete user by userId
 - `POST /api/users/login` - Log in existing user
 
+
+# FAQ
+
+## Topic X
+- Creation of program fails, what can I check?
+  - No (dropdown) answer has been set to None / NaN
+  - Admin role has been set up in the instance
+- Kobo Connect does not work, what can I check?
+  - select_one / dropdown questions have a default answer (??)
+
