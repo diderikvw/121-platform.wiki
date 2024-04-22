@@ -75,6 +75,6 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - Admin role has been set up in the instance
 - Kobo Connect does not work, what can I check?
   - select_one / dropdown questions have a default answer (??)
-  - phoneNumber should always be part of the payload (can be empty if allowEmptyPhoneNumber to true)
+  - phoneNumber should always be part of the payload (can be empty if allowEmptyPhoneNumber is set to true)
 - Can I do deduplication on name?
   - xxx
