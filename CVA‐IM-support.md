@@ -107,7 +107,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
     - You go to the program and click on "Team" in the top left
     - You search for the user you want to update and click on the three dots on the right, then "Edit"
     - The role can be changed, then click on "Save"
-  - Also see documentation on (Roles and Permissions)[https://github.com/global-121/121-platform/wiki/Roles-and-permissions]
+  - Also see documentation on [Roles and Permissions](https://github.com/global-121/121-platform/wiki/Roles-and-permissions)
 - How do I remove a user?
   - A user can be removed from a program (by the program team) by going to Team, three dots and click "Remove from Team"
   - If a user is not assigned to any program, the user can log in but not see any data
