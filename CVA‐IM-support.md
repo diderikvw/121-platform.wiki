@@ -4,7 +4,7 @@ Some configurations of the 121 platform can be executed through the 121 interfac
 The page where to find these endpoints can be accessed through:
 - https://status.121.global/
 - Navigate to instance you want to modify
-- Click on `121-service | v_x_`, on the top right
+- Click on `121-service | vx`, on the top right
 
 ## How to use 121 API endpoint
 - Click on the API endpoint you want to use
@@ -38,6 +38,10 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 ### financial-service-providers
 - `GET /api/financial-service-providers` - Get all Financial Service Providers
 
+### instance
+- `POST /api/scripts/reset` - Reset instance database
+  - _Explanation of seed scripts and other inputs_
+
 ### notifications
 - `GET /api/notifications/{programId}/message-templates` - Get all message templates per program
 - `POST /api/notifications/{programId}/message-templates` - Create message template
@@ -50,7 +54,12 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - `GET /api/programs/{programId}` - Get program by id
 - `DELETE /api/programs/{programId}` - Delete program and all related data
 - `PATCH /api/programs/{programId}` - Update program
-- _Some more_
+- `GET /api/programs/{programId}/fsp-configuration` - Get all ProgramFspConfigurationEntity for a specific program
+- `POST /api/programs/{programId}/fsp-configuration` - Create ProgramFspConfigurationEntity for a program
+- `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` - Update ProgramFsPConfigurationEntity
+- `POST /api/programs/{programId}/program-questions` - Create program question
+- `PATCH /api/programs/{programId}/program-questions/{programQuestionId}` - Update program question
+- `DELETE /api/programs/{programId}/program-questions/{programQuestionId}` - Delete program question and related answers
 
 ### programs/registrations
 - `PATCH /api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
@@ -69,6 +78,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 ## Tips
 - Note that for PATCH endpoint you do not need to fill all the fields in the body, you can just put there the things you want to change
+- Some FSPs _(only Excel?)_ can be configured per program, with the FSP configuration. For Excel, read more documentation how to use the API endpoint here: https://github.com/global-121/121-platform/wiki/Excel-payment-instructions-FSP
 
 
 # FAQ
