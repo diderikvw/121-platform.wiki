@@ -83,15 +83,21 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 # FAQ
 
-## Topic X
+## Set up of program
 - Creation of program fails, what can I check?
   - No (dropdown) answer has been set to None / NaN
   - Admin role has been set up in the instance
 - Kobo Connect does not work, what can I check?
   - select_one / dropdown questions have a default answer (??)
   - phoneNumber should always be part of the payload (can be empty if allowEmptyPhoneNumber is set to true)
-- Can I do deduplication on name?
-  - xxx
+- How do I set up deduplication?
+  - In the JSON object of the questions of the program, there is a key called `duplicateCheck`, which has a value of either `true` or `false`
+  - If the `duplicateCheck` of a question is set to `true`, this field will be taken into account when exporting the "duplicate report"
+- Can I do deduplication on name (first and last)?
+  - At the moment you can choose the fields which should be taken into account for the duplicate report, where it will only deduplicate against that field itself
+  - It is possible to include both first and last name in the duplicate report, but it will treat it as two separate fields
+  - It is possible to, when importing the registrations (either Kobo or manual) to concatenate the first and last name into one name field and use this field in the deduplication report, BUT unfortunately, when the first or last name gets updated, the one field name will not - thus this is not a great option
+
 ## User management
 - How do I add a new user?
   - Use `POST /api/users`, with the email as username and generate a strong password
