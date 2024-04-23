@@ -95,6 +95,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - select_one / dropdown questions should have a default answer _(once this was a problem, but it doesn't seem to be anymore?)_
   - phoneNumber should always be part of the payload
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
+- _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
 - How do I add a field after set up of the program?
   - Use `POST /api/programs/{programId}/program-questions`
 - How do I edit a field after set up of the program?
