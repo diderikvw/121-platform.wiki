@@ -93,10 +93,11 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - How do I set up deduplication?
   - In the JSON object of the questions of the program, there is a key called `duplicateCheck`, which has a value of either `true` or `false`
   - If the `duplicateCheck` of a question is set to `true`, this field will be taken into account when exporting the "duplicate report"
-- Can I do deduplication on name (first and last)?
+- Can I do deduplication on first and last name?
   - At the moment you can choose the fields which should be taken into account for the duplicate report, where it will only deduplicate against that field itself
-  - It is possible to include both first and last name in the duplicate report, but it will treat it as two separate fields
-  - It is possible to, when importing the registrations (either Kobo or manual) to concatenate the first and last name into one name field and use this field in the deduplication report, BUT unfortunately, when the first or last name gets updated, the one field name will not - thus this is not a great option
+  - It is possible to include both first and last name in the duplicate report, but it will be treated as two separate fields
+  - It is possible to, when importing the registrations (either via Kobo or manual) to concatenate the first and last name into one name field and use this field in the deduplication report, BUT unfortunately, when the first or last name gets updated in the 121 platform, the one field name will not be automatically updated and thus should also be manually updated to not show up in the deduplication report anymore - thus this option is not optimal
+  - In short, there is no easy way yet to deduplicate on both first and last name if those are separate questions in the program set up
 
 ## User management
 - How do I add a new user?
