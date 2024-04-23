@@ -4,7 +4,7 @@ Some configurations of the 121 platform can be executed through the 121 interfac
 The page where to find these endpoints can be accessed through:
 - https://status.121.global/
 - Navigate to instance you want to modify
-- Click on `121-service | vx`, on the top right
+- Click on `121-service | v_x_`, on the top right
 
 ## How to use 121 API endpoint
 - Click on the API endpoint you want to use
@@ -46,6 +46,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 ### programs
 - `POST /api/programs` - Create a program
+  - _Explanation of creation from Kobo_
 - `GET /api/programs/{programId}` - Get program by id
 - `DELETE /api/programs/{programId}` - Delete program and all related data
 - `PATCH /api/programs/{programId}` - Update program
@@ -65,6 +66,9 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - `POST /api/users` - Sign up new user
 - `DELETE /api/users/{userId}` - Delete user by userId
 - `POST /api/users/login` - Log in existing user
+
+## Tips
+- Note that for PATCH endpoint you do not need to fill all the fields in the body, you can just put there the things you want to change
 
 
 # FAQ
