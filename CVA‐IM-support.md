@@ -77,7 +77,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - `POST /api/users/login` - Log in existing user
 
 ## Tips
-- Note that for PATCH endpoint you do not need to fill all the fields in the body, you can just put there the things you want to change
+- Note that for PATCH endpoint you do not need to fill all the fields in the body, you can only give the input on the things you want to change
 - Some FSPs _(only Excel?)_ can be configured per program, with the FSP configuration. For Excel, read more documentation how to use the API endpoint here: https://github.com/global-121/121-platform/wiki/Excel-payment-instructions-FSP
 
 
