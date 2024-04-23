@@ -84,6 +84,9 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 # FAQ
 
 ## Set up of program
+- How do I create a new program?
+  - _Create program from interface?!_
+  - _Information on xlsTo121_
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
     - Could happen when using xlsTo121 (option None -> NaN)
@@ -92,6 +95,12 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - select_one / dropdown questions should have a default answer _(once this was a problem, but it doesn't seem to be anymore?)_
   - phoneNumber should always be part of the payload
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
+- How do I add a field after set up of the program?
+  - Use `POST /api/programs/{programId}/program-questions`
+- How do I edit a field after set up of the program?
+  - Use `PATCH /api/programs/{programId}/program-questions/{programQuestionId}`
+- How do I delete a field after set up of the program?
+  - Use `DELETE /api/programs/{programId}/program-questions/{programQuestionId}`
 - How do I set up deduplication?
   - In the JSON object of the questions of the program, there is a key called `duplicateCheck`, which has a value of either `true` or `false`
   - If the `duplicateCheck` of a question is set to `true`, this field will be taken into account when exporting the "duplicate report"
