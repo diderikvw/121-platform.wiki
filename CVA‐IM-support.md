@@ -85,11 +85,13 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 ## Set up of program
 - Creation of program fails, what can I check?
-  - No (dropdown) answer has been set to None / NaN
-  - Admin role has been set up in the instance
+  - No option of a dropdown question is set to NaN
+    - Could happen when using xlsTo121 (option None -> NaN)
+  - Admin role should be set up in the instance, although the admin user does not even has to have this role assigned
 - Kobo Connect does not work, what can I check?
-  - select_one / dropdown questions have a default answer (??)
-  - phoneNumber should always be part of the payload (can be empty if allowEmptyPhoneNumber is set to true)
+  - select_one / dropdown questions should have a default answer _(once this was a problem, but it doesn't seem to be anymore?)_
+  - phoneNumber should always be part of the payload
+    - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
 - How do I set up deduplication?
   - In the JSON object of the questions of the program, there is a key called `duplicateCheck`, which has a value of either `true` or `false`
   - If the `duplicateCheck` of a question is set to `true`, this field will be taken into account when exporting the "duplicate report"
