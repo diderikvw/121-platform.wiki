@@ -23,6 +23,8 @@ The page where to find these endpoints can be accessed through:
     - Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
   - Response body
     - Might give you the details you are looking for :)
+- Important! In order to be able to use the API endpoints, you should be logged in _as an admin_. You can do this by going to `POST /api/users/login` (see below) and use the credentials from Bitwarden.
+
 
 ## Different HTTP request methods
 There are different methods, the ones used by 121 API endpoints are listed here:
