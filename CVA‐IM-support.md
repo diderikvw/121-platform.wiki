@@ -89,7 +89,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 - How do I create a new program?
   - Prepare Kobo form so that it is correctly set up
     - Add "Program configuration" questions, like the "design phase" attributes, or other meta data
-      - Review the following template to see which program configurations are necessary: TEMPLATE
+      - Review the following template to see which program configurations are necessary: [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM?csf=1&web=1&e=Ko3Lhv)
         - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created_
       - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders`
     - Add tags for questions
