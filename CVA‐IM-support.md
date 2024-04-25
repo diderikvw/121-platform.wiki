@@ -100,7 +100,6 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - If not there already, create a Kobo user for the instance with the role to only create registrations
   - Add the Kobo user to the newly created program
   - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
-
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
     - Could happen when using xlsTo121 (option None -> NaN)
