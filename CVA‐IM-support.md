@@ -87,6 +87,12 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 ## Set up of program
 - How do I create a new program?
+  - Prepare Kobo form correctly
+    - Tags (not twice the same)
+    - Program design
+    - FSP questions
+      - Should be called same as in 121 (list of names) - or change in Kobo Connect
+    - Phone number should be called phoneNumber
   - Go to "Create program" in the menu
   - Set the Kobo Token and Kobo Asset ID
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
