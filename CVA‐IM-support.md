@@ -87,9 +87,10 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 
 ## Set up of program
 - How do I create a new program?
-  - Prepare Kobo form correctly
+  - Prepare Kobo form so that it is correctly set up
     - Tags (not twice the same)
-    - Program design
+    - Program configuration questions (add csv template with required fields)
+      - comma separated values: fullnaming convention, languages, fsps
     - FSP questions
       - Should be called same as in 121 (list of names) - or change in Kobo Connect
     - Phone number should be called phoneNumber
@@ -100,6 +101,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - If not there already, create a Kobo user for the instance with the role to only create registrations
   - Add the Kobo user to the newly created program
   - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
+  - Test if it works :)
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
     - Could happen when using xlsTo121 (option None -> NaN)
