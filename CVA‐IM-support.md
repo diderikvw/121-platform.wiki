@@ -88,10 +88,13 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 ## Set up of program
 - How do I create a new program?
   - Go to "Create program" in the menu
-  - Put in the Kobo Token and Kobo Asset ID
-    - Kobo Token: Go to _kobo.ifrc.org/token_ while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
+  - Set the Kobo Token and Kobo Asset ID
+    - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
     - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (https://kobo.ifrc.org/#/forms/*[assetID]*/summary
+  - If not there already, create a Kobo user for the instance with the role to only create registrations
+  - Add the Kobo user to the newly created program
   - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
+
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
     - Could happen when using xlsTo121 (option None -> NaN)
