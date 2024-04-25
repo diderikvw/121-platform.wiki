@@ -97,14 +97,14 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - Go to "Create program" in the menu
   - Set the Kobo Token and Kobo Asset ID
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
-    - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (https://kobo.ifrc.org/#/forms/*[assetID]*/summary
+    - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/*[assetID]*/summary)
   - If not there already, create a Kobo user for the instance with the role to only create registrations
   - Add the Kobo user to the newly created program
   - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
   - Test if it works :)
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
-    - Could happen when using xlsTo121 (option None -> NaN)
+    - Could happen when using xlsTo121 (option None -> NaN) - _Interesting to check how this works with the "Create program" functionality_
   - Admin role should be set up in the instance, although the admin user does not even has to have this role assigned
 - Kobo Connect does not work, what can I check?
   - select_one / dropdown questions should have a default answer _(once this was a problem, but it doesn't seem to be anymore?)_
