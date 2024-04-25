@@ -155,3 +155,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - A user can also be completely deleted, by using `DELETE /api/users/{userId}`
     - Get the id of the user to remove by using `GET /api/users`
   - At the moment it is not possible to set a user to "inactive"
+
+## Other
+- How can I inspect the form definition of my Kobo form?
+  - Go to: kobo.ifrc.org/api/v2/assets/**[assetID]**
