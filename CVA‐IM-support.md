@@ -90,7 +90,7 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
   - Prepare Kobo form so that it is correctly set up
     - Add "Program configuration" questions, like the "design phase" attributes, or other meta data
       - Review the following template to see which program configurations are necessary: TEMPLATE
-        - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created
+        - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created_
       - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders`
     - Add tags for questions
       1. that are FSP questions, so that these questions are not created again
