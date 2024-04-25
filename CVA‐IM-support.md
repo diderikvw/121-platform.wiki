@@ -88,12 +88,19 @@ Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web
 ## Set up of program
 - How do I create a new program?
   - Prepare Kobo form so that it is correctly set up
-    - Tags (not twice the same)
-    - Program configuration questions (add csv template with required fields)
-      - comma separated values: fullnaming convention, languages, fsps
-    - FSP questions
-      - Should be called same as in 121 (list of names) - or change in Kobo Connect
-    - Phone number should be called phoneNumber
+    - Add "Program configuration" questions, like the "design phase" attributes, or other meta data
+      - Review the following template to see which program configurations are necessary: TEMPLATE
+        - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created
+      - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders`
+    - Add tags for questions
+      1. that are FSP questions, so that these questions are not created again
+      2. that the program team would like to deduplicate on
+      - How:
+        - In XLS Form: Add column `hxl` and add tags in this format: `#121+dedupe` or `#121+fsp`
+        - In Kobo Builder: ![image](https://github.com/global-121/121-platform/assets/26870656/503393a0-fde7-4653-842b-2023b58d816a)
+      - NB: One field can only contain one of the two tags. If a field is a FSP question AND it should be a field used for deduplication, this can be done currently by updating the FSP question via the API endpoints, which means it's done on an instance level.
+    - FSP questions should have the exact same internal name as in 121, OR the Kobo Connect headers should be changed later to the correct internal name used in 121
+    - Phone number should be called `phoneNumber`
   - Go to "Create program" in the menu
   - Set the Kobo Token and Kobo Asset ID
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
