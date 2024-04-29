@@ -23,11 +23,20 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 ## Use case: Do a Payment Intersolve Visa
 
-[[/images/use-case-send-payment-instructions-intersolve-visa.drawio.png]]
+[[/images/use-case-do-payment-intersolve-visa.drawio.png]]
+
+## Use case: Process Intersolve Visa Transfer Job
+
+[[/images/use-case-process-intersolve-visa-transfer-job.drawio.png]]
 
 ## Use case: Issue New Card Intersolve Visa
 
 [[/images/use-case-intersolve-visa-issue-new-card.drawio.png]]
+
+## Use case: Pause Intersolve Visa Card
+
+[[/images/use-case-payse-intersolve-visa-card.drawio.png]]
+
 
 ## Use case: Do a Payment Commercial Bank of Ethiopia
 
