@@ -37,7 +37,10 @@ There are different methods, the ones used by 121 API endpoints are listed here:
 Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 ## Highlight of 121 API endpoints
-- idNumber
+This part will highlight some API endpoints that have been used as CVA-IM support
+
+Tips:
+- To get the id of the program, go to the program in the portal and check the url, eg: `https://portal.demo.121.global/program/[id]/payment` 
 
 ### financial-service-providers
 - `GET /api/financial-service-providers` - Get all Financial Service Providers
