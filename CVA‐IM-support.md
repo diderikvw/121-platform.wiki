@@ -37,6 +37,8 @@ There are different methods, the ones used by 121 API endpoints are listed here:
 Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 ## Highlight of 121 API endpoints
+- idNumber
+
 ### financial-service-providers
 - `GET /api/financial-service-providers` - Get all Financial Service Providers
 
