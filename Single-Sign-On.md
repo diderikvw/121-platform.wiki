@@ -4,7 +4,7 @@ At the moment SSO has been implemented for use with Single Tenant Microsoft Entr
 
 To use SSO you need to have a Tenant-ID and Client-ID from the Microsoft Entra ID App-Registration that was created for a 121 Platform instance.
 
-SSO is configured per instance using the `ENV`-variables of both the [121 Portal](../../blob/main/interfaces/Portal/.env.example#L23-L29) and the [121 Service](../../blob/main/services/.env.example#L87-L94):
+SSO is configured per instance using the `ENV`-variables of both the [121 Portal](../blob/main/interfaces/Portal/.env.example#L23-L29) and the [121 Service](../blob/main/services/.env.example#L87-L94):
 
 - `USE_SSO_AZURE_ENTRA`: `TRUE`
 - `AZURE_ENTRA_CLIENT_ID`: `<the specific Client-ID>`
