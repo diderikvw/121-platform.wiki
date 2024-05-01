@@ -4,8 +4,8 @@ The following diagram shows the Statuses that a Person Affected can have during 
 
 ## Description of each Status
 
-- Registered: a Person Affected completed the registration in the PA App
-- Validated: a Person Affected was validated in the AW App or in the Portal
+- Registered: a Person Affected completed the registration
+- Validated: a Person Affected was validated in the Portal
 - Declined: a Person Affected was declined (available in Portal only)
 - Included: a Person Affected was included for receiving payments via the 121 Portal
 - Paused: A Person Affected who is temporarily not included because an action needs to be completed. For example, a phone number needs to be updated.

@@ -17,7 +17,7 @@ Notes for data to import:
 
 ## Import Registrations
 
-This feature can be used to directly imort People Affected - including all their attributes that would otherwise be filled in via the PA-app - as registrations in the 121 portal with status 'registered'. A use case is when registation is done in some other way than the PA-app (e.g. Kobo). 
+This feature can be used to directly import People Affected as registrations in the 121 portal with status 'registered'.
 
 For now this feature is mostly used for developing/testing/demo'ing purposes and not in actual programs. This documentation should be further expanded once that situation changes.
 

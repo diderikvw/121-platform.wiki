@@ -7,20 +7,19 @@ With installing an Instance comes the configuration of that Instance. And with c
 This page contains functional descriptions of the configuration options of an Instance and the options when creating a Program. A User may create a document in plain language describing the desired options. An administrator then needs to manually transform this document into a seed script.
 
 ## Configuration of an Instance
-1. Available languages: set which languages are available in PA-app. For each language a full translation of all text has to be made, processed and reviewed.
-2. Organization name
-3. Organization logo: the logo that is shown in the PA-app and AW-app.
-4. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
-5. Data policy: Data policy accessible from PA-app.***
-6. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
-7. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
+1. Organization name
+2. Organization logo: the logo that is shown in the PA-app and AW-app.
+3. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
+4. Data policy: Data policy accessible from PA-app.***
+5. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
+6. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
 
 *** If there is ever a need for these values to be program-specific, these could be switched from instance-data to program-data.
 
 ## Creating a Program
 ### Main configurations
-1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", People Affected can get the status Validated, Aid Worker accounts can be created/managed and the Aid Worker App (AW App) is available for validating the data of People Affected.
-2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration in the PA App. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
+1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", and People Affected can get the status Validated.
+2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
 3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'. It's possible to configure these attributes to be shown in the table in the Portal by setting the 'phases' property.
 4. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 5. Enable 'scope': If enabled, than 'scope' can be set for both registrations and users of this program, whereby users with a certain scope, can and only see/edit registrations within their scope. See more on [[Registration-scope]].
@@ -29,18 +28,17 @@ This page contains functional descriptions of the configuration options of an In
 1. Distribution duration: the number of Payments that will be done during the Program. Can be updated during a program by admin-user if needed.
 2. Transfer value: the default transfer value per PA for each Payment. Can be changed manually before each Payment.
 3. Payment amount multiplier formula: A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions. The format should be 'A + B * question1 + C * question2 (etc.)', e.g. '0 + 1 * householdSize'. If this formula is filled in, then any manual updating of this multiplier is disabled. If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
-4. Meeting documents: a list of documents that a Person Affected should bring to their validation appointment. The PA App shows this list of documents text at the end of the Registration.
-6. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
-7. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate provisionary future payment dates.
-8. Try WhatsApp first: if set to 'true', then invitation messages will be tried to WhatsApp first. If it fails, then it defaults to SMS. (NOTE: currently only set this to 'true' if the program has FSP 'Intersolve voucher WhatsApp' configured.)
-9. Enable maximum payments: if set to 'true' then a maximum number of payments per Person Affected can be set. If the maximum is reached, then the PA automatically goes from status 'Included' to status 'Completed' and can no longer receive payments. When the maximum is increased, the PA can be set back to 'Included' again.
-10. Languages: determines in which languages the program is available in the PA-app. IMPORTANT: English must always be one of the languages currently!
-11. Monitoring Dashboard URL: optionally set a URL to a PowerBI Dashboard which will be shown in the 121 Portal Dashboard page of a program instead of the default metrics. The 121 Platform only allows URLs from domain: https://app.powerbi.com
-12. Evaluation Dashboard url: optionally set a URL to a PowerBI Dashboard which will be shown in the 121 Portal Evaluation tab of a program. The 121 Platform only allows URLs from domain: https://app.powerbi.com
+4. Notification-number example value: an example of the phone number format a Person Affected needs to input during registration, for receiving notifications via SMS. The example should include the country code.
+5. Distribution frequency: the interval with which payments will be done in the Program, can be week or month. Used to calculate provisionary future payment dates.
+6. Try WhatsApp first: if set to 'true', then invitation messages will be tried to WhatsApp first. If it fails, then it defaults to SMS. (NOTE: currently only set this to 'true' if the program has FSP 'Intersolve voucher WhatsApp' configured.)
+7. Enable maximum payments: if set to 'true' then a maximum number of payments per Person Affected can be set. If the maximum is reached, then the PA automatically goes from status 'Included' to status 'Completed' and can no longer receive payments. When the maximum is increased, the PA can be set back to 'Included' again.
+8. Languages: determines in which languages the program is available in the PA-app. IMPORTANT: English must always be one of the languages currently!
+9. Monitoring Dashboard URL: optionally set a URL to a PowerBI Dashboard which will be shown in the 121 Portal Dashboard page of a program instead of the default metrics. The 121 Platform only allows URLs from domain: https://app.powerbi.com
+10. Evaluation Dashboard url: optionally set a URL to a PowerBI Dashboard which will be shown in the 121 Portal Evaluation tab of a program. The 121 Platform only allows URLs from domain: https://app.powerbi.com
 
 ### Configurations that do not change functionality
 1. Location: the geographical location of the Program. Is only shown in the Dashboard and has no effect on any functionality.
-2. Title: the title of the Program, as shown for selection to a Person Affected during Registration in the PA App and in the Portal.
+2. Title: the title of the Program, as shown in the Portal.
 3. NGO: The name of the NGO running the Program. Is only shown in the Dashboard and has no effect on any functionality.
 4. Start date: start date of the program. Is only shown in the Dashboard and has no effect on any functionality.
 5. End date: end date of the program. Is only shown in the Dashboard and has no effect on any functionality.

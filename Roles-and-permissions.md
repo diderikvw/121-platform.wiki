@@ -174,7 +174,6 @@ Below this table, you can find a description per permission
 | RegistrationDELETE                            | v            |      |            | v           |           |              |
 | RegistrationAttributeUPDATE                   | v            |     |           | v           | v          |              |
 | RegistrationAttributeFinancialUPDATE          | v            |     |           | v           |            |              |
-| RegistrationFspREAD                           | v            |     |            |             |            |              |
 | RegistrationFspUPDATE                         | v            |      |            |             |           |              |
 | RegistrationNotificationREAD                  | v            | v     |            | v            | v          |              |
 | RegistrationNotificationCREATE                | v            |      |            | v           | v          |              |
@@ -201,8 +200,8 @@ Below this table, you can find a description per permission
 
 - ProgramUPDATE: Update a program
 - ProgramPhaseUPDATE: Update specific phase of program. (For example: Move to next phase)
-- ProgramQuestionUPDATE: Update program questions (as asked in PA-app)
-- ProgramQuestionDELETE: Delete a program question (as asked in PA-app)
+- ProgramQuestionUPDATE: Update program questions
+- ProgramQuestionDELETE: Delete a program question
 - ProgramCustomAttributesUPDATE: Update custom attributes of program
 - ProgramMetricsREAD: Read program date for metrics/export
 
@@ -232,7 +231,6 @@ Below this table, you can find a description per permission
 - RegistrationDELETE: Delete registrations
 - RegistrationAttributeUPDATE: Update (non-financial) attribute for registration
 - RegistrationAttributeFinancialUPDATE: Update financial attribute for registration (multiplier, max payments)
-- RegistrationFspREAD: Read FSP and attributes
 - RegistrationFspUPDATE: Update specific FSP and attributes
 - RegistratonNotificationREAD: Read message history
 - RegistratonNotificationCREATE: Create (and send) message to list of registrations
