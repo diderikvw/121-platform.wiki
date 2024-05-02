@@ -7,7 +7,11 @@ With installing an Instance comes the configuration of that Instance. And with c
 This page contains functional descriptions of the configuration options of an Instance and the options when creating a Program. A User may create a document in plain language describing the desired options. An administrator then needs to manually transform this document into a seed script.
 
 ## Configuration of an Instance
-1. Organization name
+
+Currently only supports the configuration of the following properties:
+
+1. Instance name
+1. Instance display name (as shown in the Portal)
 
 ## Creating a Program
 ### Main configurations
