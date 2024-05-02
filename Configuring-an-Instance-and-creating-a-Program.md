@@ -8,13 +8,6 @@ This page contains functional descriptions of the configuration options of an In
 
 ## Configuration of an Instance
 1. Organization name
-2. Organization logo: the logo that is shown in the PA-app and AW-app.
-3. Organization favicon: the small logo that is shown in the browser tab for all interfaces.
-4. Data policy: Data policy accessible from PA-app.***
-5. Contact details (optional): organization contact details. If provided, will appear in beginning of PA-app right after language-selection.***
-6. Monitoring question (optional): post-registration survey question on e.g. ease of registration. If provided will appear at very end of PA-app***
-
-*** If there is ever a need for these values to be program-specific, these could be switched from instance-data to program-data.
 
 ## Creating a Program
 ### Main configurations
