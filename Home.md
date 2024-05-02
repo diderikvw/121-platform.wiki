@@ -37,3 +37,6 @@ Using the 121 Platform:
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
+
+Development guides:
+- [[Git rebase]]
