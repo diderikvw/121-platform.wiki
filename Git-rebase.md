@@ -126,3 +126,23 @@ Did you rebase via GitHub UI? Then you need to "pull with rebase":
 Don't push anything to remote. Abort the rebase with the following command and ask for help:
 
     git rebase --abort
+
+## Cheatsheet
+
+```shell
+# Before rebasing:
+git checkout <BRANCH_YOU_WANT_TO_REBASE>
+git fetch origin
+git status
+# Make sure everything is up to date with origin.
+# Then start rebase, for example, if <TARGET_BRANCH> is main:
+git rebase -i origin/main
+# At this point, you edit the rebase file, either in rebase-editor or with an editor of your choice.
+# If there are conflicts, you solve them (either in VSCode or manually).
+# Then, for each file with conflicts solved:
+git add/rm FILE # Or you can do this in VSCode
+# Once all conflicts are solved, resume the rebase with:
+git rebase --continue
+# Once the rebase is complete, you push with:
+git push --force # DESTRUCTIVE OPERATION
+```
