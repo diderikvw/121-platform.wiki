@@ -24,4 +24,16 @@ To configure cover letter code use the API call `POST /api/programs/{programId}/
 *** if there is no cover letter code for Intersolve integration then the payout is going to fail for PAs and it will display error with message `No coverLetterCode found for financial service provider under program ${programId}. Please update the program's financial service provider cofinguration.`
 
 # Configure Brand Code
-`Content still needs to be written`
+To configure and transmit the brand code from the 121 application to Intersolve Visa, you can configure it through the FSP configuration. we retrieve this code based on the specific program requirements and send it to Intersolve accordingly.
+
+### How to configure brand code by program
+To configure brand code use the API call `POST /api/programs/{programId}/fsp-configuration` with following payload as body to configure it for specific program:
+
+```
+{
+  "fspId": 4,
+  "name": "brandCode",
+  "value": "K218_001"
+}
+```
+
