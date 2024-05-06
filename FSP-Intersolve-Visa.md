@@ -8,7 +8,7 @@ The system determines the "121" Visa Card Status by loading a "definition" CSV f
 services/121-service/src/payments/fsp-integration/intersolve-visa/services/visaStatusMap.csv
 
 # Configure Cover Letter Code 
-We can configure and send cover letter code from our 121 application to Intersolve visa during the debit card generation. To configure the cover letter code we are currently using FSP configuration to store the code into our 121 application for program specific integration and then during the card generation we read that cover letter code configuration according to program and send it to Intersolve.
+To streamline the process of generating debit cards, you can configure and transmit it from the 121 application to Intersolve Visa. The configuration of the cover letter code is managed through the FSP configuration, which integrates the code into our 121 application for program-specific purposes. Subsequently, during card generation, we retrieve this code based on the specific program requirements and send it to Intersolve.
 
 ### How to configure cover letter code by program
 To configure cover letter code use the API call `POST /api/programs/{programId}/fsp-configuration` with following payload as body to configure it for specific program:
@@ -24,12 +24,4 @@ To configure cover letter code use the API call `POST /api/programs/{programId}/
 *** if there is no cover letter code for Intersolve integration then the payout is going to fail for PAs and it will display error with message `No coverLetterCode found for financial service provider under program ${programId}. Please update the program's financial service provider cofinguration.`
 
 # Configure Brand Code
-To configure Brand code, use the API call `POST /api/programs/{programId}/fsp-configuration` with the following payload as body to configure it for specific program:
-
- ```
-{
-  "fspId": 4,
-  "name": "brandCode",
-  "value": "K259_001"
-}
-```
+`Content still needs to be written`
