@@ -31,7 +31,7 @@ Using the 121 Platform:
 - Messaging
   - [[Mapping of Message Statuses]]
 - Integration with Financial Service Providers:
-  - [[Mapping of Intersolve Visa Card Statuses]]
+  - [[Intersolve Visa Integration (mapping of visa card status & cover letter code configuration)]]
   - [[Excel Payment Instructions FSP]]
   - [[Configure FSP Display Name]]
 
