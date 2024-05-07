@@ -20,7 +20,7 @@ The 121 product can benefit from CVA-IM support in several ways:
   - Also a demo instance can be found here
 - Navigate to the instance you want to enter or modify
 - In order to:
-  - Go to the Portal, click: `Portal vx` (bottom right)
+  - Go to the Portal, click: `Portal | vx` (bottom right)
   - Go to the endpoints, click: `121-service | vx` (top right)
 
 ## 121 API endpoints
