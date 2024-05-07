@@ -106,6 +106,10 @@ Tips:
 
 # FAQ
 
+## Instances
+- Is an instance set up per client?
+  - At the moment, there is an instance set up per client, but in the future the idea is to have all clients on one general instance
+
 ## Set up of program
 - How do I create a new program?
   - Prepare Kobo form so that it is correctly set up
