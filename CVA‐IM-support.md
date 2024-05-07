@@ -11,7 +11,7 @@ The 121 product can benefit from CVA-IM support in several ways:
 
 # Way of working CVA-IM team
 - The CVA-IM team works in sprints of 2 weeks
-- The board related to 121 tasks can be found here: (CVA-IM board 121)[https://github.com/orgs/rodekruis/projects/1/views/29]
+- The board related to 121 tasks can be found here: [CVA-IM board 121](https://github.com/orgs/rodekruis/projects/1/views/29)
 
 # 121 API endpoints
 Some configurations of the 121 platform can be executed through the 121 interface, for other configurations you need to use the 121 API endpoints.
