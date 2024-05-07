@@ -138,6 +138,8 @@ Tips:
   - It is possible to include both first and last name in the duplicate report, but it will be treated as two separate fields
   - It is possible to, when importing the registrations (either via Kobo or manual) to concatenate the first and last name into one name field and use this field in the deduplication report, BUT unfortunately, when the first or last name gets updated in the 121 platform, the one field name will not be automatically updated and thus should also be manually updated to not show up in the deduplication report anymore - thus this option is not optimal
   - In short, there is no easy way yet to deduplicate on both first and last name if those are separate questions in the program set up
+- How do I embed a monitoring / PDM dashboard in 121?
+  - Use the `"evaluationDashboardUrl": "example.org"` and/or `"monitoringDashboardUrl": "example.org"` fields in the program (one of the two is going to be removed in the future)
 
 ## User management
 - How do I add a new user?
