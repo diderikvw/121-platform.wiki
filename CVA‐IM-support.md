@@ -11,6 +11,7 @@ The 121 product can benefit from CVA-IM support in several ways:
 
 # Way of working CVA-IM team
 - The CVA-IM team works in sprints of 2 weeks
+  - Sprints of CVA-IM team and 121 team are synchronised (CVA-IM Tuesday and 121 Wednesday)
 - The board related to 121 tasks can be found here: [CVA-IM board 121](https://github.com/orgs/rodekruis/projects/1/views/29)
 
 # 121 API endpoints
