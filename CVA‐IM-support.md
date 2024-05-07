@@ -14,16 +14,16 @@ The 121 product can benefit from CVA-IM support in several ways:
   - Sprints of CVA-IM team and 121 team are synchronised (CVA-IM Tuesday and 121 Wednesday)
 - The board related to 121 tasks can be found here: [CVA-IM board 121](https://github.com/orgs/rodekruis/projects/1/views/29)
 
-# How to use 121
-
+# How to enter and configure 121
+- Some configurations of the 121 platform can be executed through the 121 Portal, for other configurations you need to use the 121 API endpoints
+- The "global" page with all 121 instances can be accessed through https://status.121.global/
+  - Also a demo instance can be found here
+- Navigate to the instance you want to enter or modify
+- In order to:
+  - Go to the Portal, click: `Portal vx`
+  - Go to the endpoints, click: `121-service | vx`, on the top right
 
 ## 121 API endpoints
-Some configurations of the 121 platform can be executed through the 121 interface, for other configurations you need to use the 121 API endpoints.
-
-The page where to find these endpoints can be accessed through:
-- https://status.121.global/
-- Navigate to instance you want to modify
-- Click on `121-service | vx`, on the top right
 
 ### How to use 121 API endpoint
 - Click on the API endpoint you want to use
