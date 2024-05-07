@@ -14,7 +14,10 @@ The 121 product can benefit from CVA-IM support in several ways:
   - Sprints of CVA-IM team and 121 team are synchronised (CVA-IM Tuesday and 121 Wednesday)
 - The board related to 121 tasks can be found here: [CVA-IM board 121](https://github.com/orgs/rodekruis/projects/1/views/29)
 
-# 121 API endpoints
+# How to use 121
+
+
+## 121 API endpoints
 Some configurations of the 121 platform can be executed through the 121 interface, for other configurations you need to use the 121 API endpoints.
 
 The page where to find these endpoints can be accessed through:
@@ -22,7 +25,7 @@ The page where to find these endpoints can be accessed through:
 - Navigate to instance you want to modify
 - Click on `121-service | vx`, on the top right
 
-## How to use 121 API endpoint
+### How to use 121 API endpoint
 - Click on the API endpoint you want to use
 - Click on `Try it out`
 - Depending on type of endpoint, give input, eg:
@@ -42,7 +45,7 @@ The page where to find these endpoints can be accessed through:
 - Important! In order to be able to use the API endpoints, you should be logged in _as an admin_. You can do this by going to `POST /api/users/login` (see below) and use the credentials from Bitwarden.
 
 
-## Different HTTP request methods
+### Different HTTP request methods
 There are different methods, the ones used by 121 API endpoints are listed here:
 - `GET` - The GET method requests a representation of the specified resource. Requests using GET should only retrieve data.
 - `POST` - The POST method submits an entity to the specified resource, often causing a change in state or side effects on the server.
@@ -52,26 +55,26 @@ There are different methods, the ones used by 121 API endpoints are listed here:
 
 Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
-## Highlight of 121 API endpoints
+### Highlight of 121 API endpoints
 This part will highlight some API endpoints that have been used as CVA-IM support
 
 Tips:
 - To get the id of the program, go to the program in the portal and check the url, eg: `https://portal.demo.121.global/program/[id]/payment` 
 
-### financial-service-providers
+#### financial-service-providers
 - `GET /api/financial-service-providers` - Get all Financial Service Providers
 
-### instance
+#### instance
 - `POST /api/scripts/reset` - Reset instance database
   - _Explanation of seed scripts and other inputs_
 
-### notifications
+#### notifications
 - `GET /api/notifications/{programId}/message-templates` - Get all message templates per program
 - `POST /api/notifications/{programId}/message-templates` - Create message template
 - `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally language
 - `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template
 
-### programs
+#### programs
 - `POST /api/programs` - Create a program
   - _Explanation of creation from Kobo_
 - `GET /api/programs/{programId}` - Get program by id
@@ -84,22 +87,22 @@ Tips:
 - `PATCH /api/programs/{programId}/program-questions/{programQuestionId}` - Update program question
 - `DELETE /api/programs/{programId}/program-questions/{programQuestionId}` - Delete program question and related answers
 
-### programs/registrations
+#### programs/registrations
 - `PATCH /api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
 
-### roles
+#### roles
 - `GET /api/roles` - Get all user roles
 - `POST /api/roles` - Create new user role
 - `PUT /api/roles/{userRoleId}` - Update existing user role
 - `DELETE /api/roles/{userRoleId}` - Delete existing user role
 
-### users
+#### users
 - `GET /api/programs/{programId}/users/search` - Search for user based on username
 - `POST /api/users` - Sign up new user
 - `DELETE /api/users/{userId}` - Delete user by userId
 - `POST /api/users/login` - Log in existing user
 
-## Tips
+### Tips
 - Note that for PATCH endpoint you do not need to fill all the fields in the body, you can only give the input on the things you want to change
 - Some FSPs _(only Excel?)_ can be configured per program, with the FSP configuration. For Excel, read more documentation how to use the API endpoint here: https://github.com/global-121/121-platform/wiki/Excel-payment-instructions-FSP
 
