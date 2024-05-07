@@ -2,7 +2,7 @@
 The 121 product can benefit from CVA-IM support in several ways:
 - Support in implementations
   - Configuration of programs, users, etc.
-    - Improvement / Feedback on Kobo forms
+    - Feedback and improvement of Kobo forms
   - Give trainings / demos
 - Build "extra" functionalities (dev light)
   - EspoCRM-121 extension
