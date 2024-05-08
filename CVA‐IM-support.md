@@ -186,6 +186,13 @@ Tips:
   - A user can also be completely deleted, by using `DELETE /api/users/{userId}`
     - Get the id of the user to remove by using `GET /api/users`
   - At the moment it is not possible to set a user to "inactive"
+- How can I make the Transfer Value Multiplier editable?
+  1. The user should have a role where the following is included:
+    - `"registration:attribute:financial.update"`
+    - See also: [Roles and Permissions - Registrations](https://github.com/global-121/121-platform/wiki/Roles-and-permissions#registrations)
+  2. The transfer value multiplier is not a calculated field
+    - Thus, in the program json the `paymentAmountMultiplierFormula` is as follows:
+    - `"paymentAmountMultiplierFormula": null`
 
 ## Other
 - How can I inspect the form definition of my Kobo form?
