@@ -196,6 +196,8 @@ Tips:
 - Random information:
   - The username is case sensitive
 
+## Messaging / Notifications
+
 ## Other
 - How can I inspect the form definition of my Kobo form?
   - Go to: kobo.ifrc.org/api/v2/assets/**[assetID]**
