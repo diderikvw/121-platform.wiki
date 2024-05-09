@@ -193,6 +193,8 @@ Tips:
   2. The transfer value multiplier is not a calculated field
       - Thus, in the program json the `paymentAmountMultiplierFormula` is as follows:
       - `"paymentAmountMultiplierFormula": null`
+- Random information:
+  - The username is case sensitive
 
 ## Other
 - How can I inspect the form definition of my Kobo form?
