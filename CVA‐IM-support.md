@@ -198,7 +198,7 @@ Tips:
   - The username is case sensitive
 
 ## Messaging / Notifications
-- Messages can be modified with the "notifications" end points
+- Messages can be modified with the "notifications" endpoints
 - There is a json object for every message, per type and language
 - Messages can be linked to actions in the 121 platform
   - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
