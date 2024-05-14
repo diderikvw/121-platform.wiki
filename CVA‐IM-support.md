@@ -213,11 +213,11 @@ Tips:
 | Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | yes | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, Red Cros |
 | | whatsappReply | Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message | yes | This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross |
 | | whatsapp-default-reply | Message send when an unknown phone number sends us a message | yes | This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross |
-| Visa related messages | visaDebitCardCreated | Message send after PAs first payment with Visa, thus the Visa card will be created | no | |
-| | visaLoad | Message send after Visa card has been loaded, thus a PA with FSP Visa received a payment and has already a card | no | |
-| | reissueVisaCard | Message send after a Visa card has been reissued for a PA | no | |
-| | blockVisaCard | Message send ater a Visa card has been blocked | no | |
-| | unblockVisaCard | Message send after a Visa card has been unblocked | no | |
+| Visa related messages | visaDebitCardCreated | Message send after PAs first payment with Visa, thus the Visa card will be created | no | Hello, we have sent your grocery card by post. You will receive it within 2 weeks. Once you receive the grocery card:\n- Activate your card\n- After activating your card there will be €[[1]] on your grocery card.\n- Every week we will put money on your grocery card. Be aware, only if your card is activated.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
+| | visaLoad | Message send after Visa card has been loaded, thus a PA with FSP Visa received a payment and has already a card | no | Hello, we have put new money on your card: €[[1]]. Spend the money on the grocery card before the end of the month.\nBefore using the grocery card, please check the balance here: XXX.\n\nQuestions? Please contact XXX\n\nKind regards,\nThe Red Cross |
+| | reissueVisaCard | Message send after a Visa card has been reissued for a PA | no | Hello, you have indicated that you need a new grocery card. We have sent a new card to you. You will receive it within three weeks. Your old card has been blocked. The amount on that card will be available on your new card. This amount will be available after you activate the new grocery card. Kind regards, Red Cross |
+| | blockVisaCard | Message send ater a Visa card has been blocked | no | Hello, your grocery card has been blocked. If you do not know why, please contact XXX. Kind regards, the Red Cross |
+| | unblockVisaCard | Message send after a Visa card has been unblocked | no | Hello, your grocery card has been unblocked. You can use the card again. Questions? Contact XXX. Kind regards, the Red Cross |
 
 
   - These status changes are not linked to an "automatic" message:
