@@ -200,13 +200,13 @@ Tips:
 ## Messaging / Notifications
 - Messages can be modified with the "notifications" endpoints
 - There is a json object for every message, per type and language
-- Messages can be linked to actions in the 121 platform
+- Messages can be send automatically in the 121 platform, or linked to certain actions
   - This is set through the `type` of the message
   - The following message types are linked to the corresponding action:
 
 | Topic         | Type     | Explanation | Should be Twilio approved | Example |
 | ------------- | -------- | ----------- | ------- | ------- |
-| Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | yes | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, Red Cros |
+| Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | yes | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, Red Cross |
 | | whatsappReply | Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message | yes | This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross |
 | | whatsapp-default-reply | Message send when an unknown phone number sends us a message | yes | This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross |
 | Status change | included | Message (optionally) send during action of inclusion of PA | no | Dear {{fullName}}, we would like to inform you that you have been included in the CVA program of the Red Cross. Within a week, you will receive more information. You will receive {{maxPayments}} payments.\n\nQuestions? Please contact XXX.\nKind regards, Red Cross |
@@ -220,23 +220,30 @@ Tips:
 | | whatsappVoucher | Message with the actual AH voucher | no | Hello, with this message you receive:\n- Your Albert Heijn Voucher (the image with the barcode)\n- Click XXX to see how to use your AH voucher\n\nThe grocery voucher is worth `€[[amount]]`. You can use the grocery voucher in all Albert Heijn supermarkets in the Netherlands and in Belgium. You can use the grocery voucher multiple times, as long as there is money left on it.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross | 
 | Jumbo messages | jumboCardSent | Message send after payment to PA with FSP Jumbo | no | Dear {{fullName}}, we have sent your Jumbo grocery voucher by post. Within 7 days, you will receive a voucher worth `€[[1]],-` at your address. The voucher is sent in a white envelope.\n\n- You can use the grocery voucher in all Jumbo supermarkets in the Netherlands.\n- You can use the grocery voucher multiple times, as long as there is money on it.\n\nQuestions? Contact XXX.\n\nKind regards,\nRed Cross |
 
+  - Example of how message sending works when updating a status:
+    - ![image](https://github.com/global-121/121-platform/assets/26870656/2d2a16fc-1f0f-45cb-b3c8-4e201675661a)
   - These status changes are not linked to an "automatic" message:
     - declined
     - validated
     - completed
   - _Define if "registered" is automatic or not_
-  - _Check if "isWhatsappTemplate" actually works_
-- There are "automatic" messages linked to actions in the 121 platform and "templated" messages that can be send manually (either linked to action or not)
-  - Example of templated messages
-- Difference between "automtic" messages and "templated" messages
-- Templated messages
-- Screenshots of when and how it looks
+- There is the possibility to add message templates with other "types", this could be handy if the program team wants to manually send a certain message multiple times (eg. over time). Then, this message can be implemented as a "templated" message in 121, that can be send manually. 
+  - The message can be send as follows:
+    - Do the action "Send message to PAs", click on "Custom Message", the list of "templated" messages that can be send manually is shown
+    - ![image](https://github.com/global-121/121-platform/assets/26870656/4cd422f8-7e5b-4441-98de-a815d9b88754)
+  - Make sure that `isSendMessageTemplate` is set to `true` (check below).
 - Placeholders of `amount` in payment messages should be done as follows:
   - visaDebitCardCreated, visaLoad and jumboCardSent: `[[1]]`
   - whatsappVoucher: `[[amount]]`
   - eg: `The grocery voucher is worth €[[amount]]`.
-- isWhatsappTemplate
-- isSendMessageTemplate
+- Besides the type, language and message itself, the json object contains the following:
+  - `label`: The label of the message template, which shows in the list of "templated messages" options when sending a message manually. 
+    - NB: If this label should be multiple languages (because the portal can be used in different languages), ALL message templates in the json with that type should have ALL languages in the label, regardless of the actual language of that message.
+    - Eg: ![image](https://github.com/global-121/121-platform/assets/26870656/1cc2eef5-3b19-490a-8b5d-05cbd2316ffe)
+  - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved with Twilio. - _Check with dev team if this actually works?_
+    - NB: Make sure that all messages with a type for which `isWhatsappTemplate` should be `true` (see table above) are actually approved by Twilio! Take this into account when updating message templates.
+  - `isSendMessageTemplate`: If this is set to `true`, the message will show as an option in the list of "templated messages" when sending a message manually. See the picture above. It is possible to set this to true for messages with a type that is linked to a certain action in 121.
+
 
 ## Other
 - How can I inspect the form definition of my Kobo form?
