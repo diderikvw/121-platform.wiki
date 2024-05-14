@@ -206,8 +206,9 @@ Tips:
 
 | Topic         | Type     | Explanation | Example |
 | ------------- | -------- | ----------- | ------- |
-| Status change | included | xxxx        | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
-|               | paused   | xxx         | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
+| Status change | included | | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
+|               | paused   | | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
+
 
 
 | Month    | Savings |
