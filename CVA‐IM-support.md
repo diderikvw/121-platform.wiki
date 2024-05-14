@@ -202,6 +202,17 @@ Tips:
 - There is a json object for every message, per type and language
 - Messages can be linked to actions in the 121 platform
   - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
+| Topic         | Type     | Explanation | Example |
+| ------------- | -------- | ----------- | ------- |
+| Status change | included | xxxx        | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
+|               | paused   | xxx         | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
+
+
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
     - Status changes
       - included
         - "This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross",
@@ -215,9 +226,9 @@ Tips:
     - Generic messages
       - whatsappGenericMessage - Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards
         - "There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, NL Red Cross"
-      - whatsappReply - Message sent when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message
+      - whatsappReply - Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message
         - "This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross"
-      - whatsapp-default-reply - Message sent when an unknown phone number sends us a message
+      - whatsapp-default-reply - Message send when an unknown phone number sends us a message
         - "This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross"
     - Visa related messages
       - visaDebitCardCreated
