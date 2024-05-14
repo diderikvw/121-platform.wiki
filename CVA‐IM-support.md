@@ -232,10 +232,11 @@ Tips:
     - Do the action "Send message to PAs", click on "Custom Message", the list of "templated" messages that can be send manually is shown
     - ![image](https://github.com/global-121/121-platform/assets/26870656/4cd422f8-7e5b-4441-98de-a815d9b88754)
   - Make sure that `isSendMessageTemplate` is set to `true` (check below).
-- Placeholders of `amount` in payment messages should be done as follows:
-  - visaDebitCardCreated, visaLoad and jumboCardSent: `[[1]]`
-  - whatsappVoucher: `[[amount]]`
-  - eg: `The grocery voucher is worth €[[amount]]`.
+- There is the possibility of adding placeholders to a message, this should be done as follows: `{{field}}`, where `field` is the internal name of the field you would like to have as placeholder.
+  - NB: Placeholders of `amount` in payment messages should be done as follows:
+    - for visaDebitCardCreated, visaLoad and jumboCardSent: `[[1]]`
+    - for whatsappVoucher: `[[amount]]`
+    - eg: `The grocery voucher is worth €[[amount]]`.
 - Besides the type, language and message itself, the json object contains the following:
   - `label`: The label of the message template, which shows in the list of "templated messages" options when sending a message manually. 
     - NB: If this label should be multiple languages (because the portal can be used in different languages), ALL message templates in the json with that type should have ALL languages in the label, regardless of the actual language of that message.
