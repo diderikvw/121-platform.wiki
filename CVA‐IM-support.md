@@ -202,6 +202,8 @@ Tips:
 - There is a json object for every message, per type and language
 - Messages can be linked to actions in the 121 platform
   - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
+
+
 | Topic         | Type     | Explanation | Example |
 | ------------- | -------- | ----------- | ------- |
 | Status change | included | xxxx        | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
