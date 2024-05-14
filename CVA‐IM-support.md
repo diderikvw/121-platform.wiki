@@ -198,6 +198,11 @@ Tips:
   - The username is case sensitive
 
 ## Messaging / Notifications
+- Difference between "automtic" messages and "templated" messages
+- "automatic" messages
+  - 
+- `amount` in visaDebitCardCreated and visaLoad -> [[1]]
+- `amount` in whatsappVoucher -> [[amount]]
 
 ## Other
 - How can I inspect the form definition of my Kobo form?
