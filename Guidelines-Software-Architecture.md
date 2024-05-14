@@ -60,6 +60,10 @@ This page contains the guidelines we have for backend development.The intended a
 
 5. Functions only accept and return DTOs and not Entities.
 
+6. Properties in entities and DTOs should
+ - not use `JSON` as their TS type
+ - include `| null` as part of their TS type when they are `nullable: true`
+
 
 ### 121 Portal Guidelines
 
