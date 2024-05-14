@@ -204,24 +204,17 @@ Tips:
   - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
 
 
-| Topic         | Type     | Explanation | Example |
-| ------------- | -------- | ----------- | ------- |
-| Status change | included | | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
-|               | paused   | | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
+| Topic         | Type     | Explanation | Should be Twilio approved | Example |
+| ------------- | -------- | ----------- | ------- | ------- |
+| Status change | included | | no | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
+|               | paused   | | no | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
 | Payment messages | whatsappPayment | Message that the AH voucher is ready to be send, PA should respond with 'yes' to receive it | Hello, we are ready to send you your digital grocery card (Albert Heijn) on Whatsapp. Answer 'yes' to this message to receive your grocery card.\nKind regards, Red Cross |
 | | whatsappVoucher | Message with the actual AH voucher | Hello, with this message you receive:\n- Your digital grocery card (the image with the barcode)\n- Click XXX to see how to use your digital grocery card\n\nThe grocery voucher is worth €[[amount]]. You can use the grocery voucher in all Albert Heijn supermarkets in the Netherlands and in Belgium. You can use the grocery voucher multiple times, as long as there is money left on it.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross | 
-| Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, NL Red Cros |
-| | whatsappReply | Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message | This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross |
-| | whatsapp-default-reply | Message send when an unknown phone number sends us a message | This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross |
+| Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | yes | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, Red Cros |
+| | whatsappReply | Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message | yes | This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross |
+| | whatsapp-default-reply | Message send when an unknown phone number sends us a message | yes | This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross |
 
 
-    - Generic messages
-      - whatsappGenericMessage - Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards
-        - "There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, NL Red Cross"
-      - whatsappReply - Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message
-        - "This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross"
-      - whatsapp-default-reply - Message send when an unknown phone number sends us a message
-        - "This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross"
     - Visa related messages
       - visaDebitCardCreated
       - visaLoad
