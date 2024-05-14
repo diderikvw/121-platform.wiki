@@ -204,7 +204,9 @@ Tips:
   - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
     - Status changes
       - included
+        - "This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross",
       - paused
+        - "This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross"
     - Payment messages
       - whatsappPayment - Message that the AH voucher is ready to be send, PA should respond with 'yes' to receive it
         - "Hello, we are ready to send you your digital grocery card (Albert Heijn) on Whatsapp. Answer 'yes' to this message to receive your grocery card.\nKind regards, Red Cross"
