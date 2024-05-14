@@ -232,7 +232,7 @@ Tips:
 - Placeholders of `amount` in payment messages should be done as follows:
   - visaDebitCardCreated and visaLoad: `[[1]]`
   - whatsappVoucher: `[[amount]]`
-  - eg: The grocery voucher is worth €[[amount]].
+  - eg: `The grocery voucher is worth €[[amount]]`.
 - isWhatsappTemplate
 - isSendMessageTemplate
 
