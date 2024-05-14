@@ -200,7 +200,8 @@ Tips:
 ## Messaging / Notifications
 - Difference between "automtic" messages and "templated" messages
 - "automatic" messages
-  - 
+  - visaDebitCardCreated
+  - visaLoad
 - `amount` in visaDebitCardCreated and visaLoad -> `[[1]]`
 - `amount` in whatsappVoucher -> `[[amount]]`
 
