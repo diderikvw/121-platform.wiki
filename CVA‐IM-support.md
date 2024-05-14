@@ -198,12 +198,41 @@ Tips:
   - The username is case sensitive
 
 ## Messaging / Notifications
+- Messages can be modified with the "notifications" end points
+- There is a json object for every message, per type and language
+- Messages can be linked to actions in the 121 platform
+  - This is set through the `type` of the message, namely there are the following message types that are linked to the corresponding action:
+    - Status changes
+      - included
+      - paused
+    - Payment messages
+      - whatsappPayment
+      - whatsappVoucher
+    - Generic messages
+      - whatsappReply
+      - whatsapp-default-reply
+      - whatsappGenericMessage
+    - Visa related messages
+      - visaDebitCardCreated
+      - visaLoad
+      - reissueVisaCard
+      - blockVisaCard
+      - unblockVisaCard
+  - These status changes are not linked to an "automatic" message:
+    - declined
+    - validated
+    - completed
+  - _Define if "registered" is automatic or not_
+- There are "automatic" messages linked to actions in the 121 platform and "templated" messages that can be send manually (either linked to action or not)
+  - Example of templated messages
 - Difference between "automtic" messages and "templated" messages
 - "automatic" messages
   - visaDebitCardCreated
   - visaLoad
-- `amount` in visaDebitCardCreated and visaLoad -> `[[1]]`
-- `amount` in whatsappVoucher -> `[[amount]]`
+- Placeholders of `amount` in payment messages should be done as follows:
+  - visaDebitCardCreated and visaLoad: `[[1]]`
+  - whatsappVoucher: `[[amount]]`
+  - eg: The grocery voucher is worth €[[amount]].
 - isWhatsappTemplate
 - isSendMessageTemplate
 
