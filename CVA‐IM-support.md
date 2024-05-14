@@ -204,6 +204,8 @@ Tips:
   - visaLoad
 - `amount` in visaDebitCardCreated and visaLoad -> `[[1]]`
 - `amount` in whatsappVoucher -> `[[amount]]`
+- isWhatsappTemplate
+- isSendMessageTemplate
 
 ## Other
 - How can I inspect the form definition of my Kobo form?
