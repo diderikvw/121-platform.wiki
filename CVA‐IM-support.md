@@ -208,19 +208,18 @@ Tips:
 | ------------- | -------- | ----------- | ------- | ------- |
 | Status change | included | | no | This is a message from the Red Cross.\n\nThanks for registering. Within a week, you will receive more information about your grocery card. You will receive the grocery card {{maxPayments}} times.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross |
 |               | paused   | | no | This is a message from the Red Cross.\n\nWe have paused the issuing of new grocery cards. Therefore, you will temporarily not receive any new cards. Please contact XXX for more information.\n\nKind regards, Red Cross |
-| Payment messages | whatsappPayment | Message that the AH voucher is ready to be send, PA should respond with 'yes' to receive it | Hello, we are ready to send you your digital grocery card (Albert Heijn) on Whatsapp. Answer 'yes' to this message to receive your grocery card.\nKind regards, Red Cross |
-| | whatsappVoucher | Message with the actual AH voucher | Hello, with this message you receive:\n- Your digital grocery card (the image with the barcode)\n- Click XXX to see how to use your digital grocery card\n\nThe grocery voucher is worth €[[amount]]. You can use the grocery voucher in all Albert Heijn supermarkets in the Netherlands and in Belgium. You can use the grocery voucher multiple times, as long as there is money left on it.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross | 
+| Payment messages | whatsappPayment | Message that the AH voucher is ready to be send, PA should respond with 'yes' to receive it | yes | Hello, we are ready to send you your digital grocery card (Albert Heijn) on Whatsapp. Answer 'yes' to this message to receive your grocery card.\nKind regards, Red Cross |
+| | whatsappVoucher | Message with the actual AH voucher | no? | Hello, with this message you receive:\n- Your digital grocery card (the image with the barcode)\n- Click XXX to see how to use your digital grocery card\n\nThe grocery voucher is worth €[[amount]]. You can use the grocery voucher in all Albert Heijn supermarkets in the Netherlands and in Belgium. You can use the grocery voucher multiple times, as long as there is money left on it.\n\nQuestions? Please contact XXX\n\nKind regards, Red Cross | 
 | Generic messages | whatsappGenericMessage | Generic message approved by Twilio, so that we can send any other not approved message to the PA afterwards | yes | There is a message waiting for you. Please reply "yes" to this message to receive it. Kind regards, Red Cros |
 | | whatsappReply | Message send when a phone number that's registered in 121 doesn't have anything waiting (so no messages or vouchers) and sends us a message | yes | This is an automated message. Be aware, you cannot reply to this message. Questions? Please call XXX. Kind regards, Red Cross |
 | | whatsapp-default-reply | Message send when an unknown phone number sends us a message | yes | This is an automated message. Questions? Please contact XXX. Kind regards, Red Cross |
+| Visa related messages | visaDebitCardCreated | Message send after PAs first payment with Visa, thus the Visa card will be created | no | |
+| | visaLoad | Message send after Visa card has been loaded, thus a PA with FSP Visa received a payment and has already a card | no | |
+| | reissueVisaCard | Message send after a Visa card has been reissued for a PA | no | |
+| | blockVisaCard | Message send ater a Visa card has been blocked | no | |
+| | unblockVisaCard | Message send after a Visa card has been unblocked | no | |
 
 
-    - Visa related messages
-      - visaDebitCardCreated
-      - visaLoad
-      - reissueVisaCard
-      - blockVisaCard
-      - unblockVisaCard
   - These status changes are not linked to an "automatic" message:
     - declined
     - validated
