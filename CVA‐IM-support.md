@@ -225,12 +225,12 @@ Tips:
     - validated
     - completed
   - _Define if "registered" is automatic or not_
+  - _Check if "isWhatsappTemplate" actually works_
 - There are "automatic" messages linked to actions in the 121 platform and "templated" messages that can be send manually (either linked to action or not)
   - Example of templated messages
 - Difference between "automtic" messages and "templated" messages
-- "automatic" messages
-  - visaDebitCardCreated
-  - visaLoad
+- Templated messages
+- Screenshots of when and how it looks
 - Placeholders of `amount` in payment messages should be done as follows:
   - visaDebitCardCreated and visaLoad: `[[1]]`
   - whatsappVoucher: `[[amount]]`
