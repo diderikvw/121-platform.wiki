@@ -50,19 +50,14 @@ This page contains the guidelines we have for backend development.The intended a
 
 ### 121 Service Guidelines
 
-1. Every NestJS Module has a single and clearly defined responsibility.
-
-2. Every Service has a single and clearly defined responsibility.
-
-3. All database interactions are in Repositories.
-
-4. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
-
-5. Functions only accept and return DTOs and not Entities.
-
-6. Properties in entities and DTOs should
- - not use `JSON` as their TS type
- - include `| null` as part of their TS type when they are `nullable: true`
+- Every NestJS Module has a single and clearly defined responsibility.
+- Every Service has a single and clearly defined responsibility.
+- All database interactions are in Repositories.
+- A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
+- Functions only accept and return DTOs and not Entities.
+- Properties in entities and DTOs should
+  - not use `JSON` as their TS type
+  - include `| null` as part of their TS type when they are `nullable: true`
 
 
 ### 121 Portal Guidelines
