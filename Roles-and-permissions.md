@@ -152,49 +152,51 @@ N.A.
 
 Below this table, you can find a description per permission
 
-| Permission                                    | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
-| --------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
-| ProgramUPDATE                                 | v            |      |          | v           |            |                |                |
-| ProgramPhaseUPDATE                            | v            |      |          | v          |            |                |                |
-| ProgramQuestionUPDATE                         | v            |      |          |            |            |                |                |
-| ProgramQuestionDELETE                         | v            |      |          |            |            |                |                |
-| ProgramCustomAttributeUPDATE                  | v            |      |          |            |            |                |                |
-| ProgramMetricsREAD                            | v            | v    |          | v          | v          | v              | v              |
-| PaymentREAD                                   | v            | v    |          | v          | v          | v              | v              |
-| PaymentCREATE                                 |              |      |          |            |            | v              |                |
-| PaymentFspInstructionREAD                     | v            |      |          |            |            |                |                |
-| PaymentTransactionREAD                        | v            | v     |           | v           | v          | v             | v
-| PaymentVoucherREAD                            | v            | v     |            | v           | v          | v             | v
-| FspDebitCardREAD                              | v            | v     |            | v           | v          | v             | v
-| FspDebitCardBLOCK                             | v            |      |            | v           | v          | v             | v
-| FspDebitCardUNBLOCK                           | v            |      |            | v           |           | v             | v
-| FspDebitCardCREATE                            | v            |      |            |            |           |              |
-| FspDebitCardEXPORT                            | v            |      |            |            |           |              |
-| RegistrationREAD                              | v            | v     |            | v           | v          | v             | v
-| RegistrationCREATE                            | v            |      | v           | v           | v          |              |
-| RegistrationDELETE                            | v            |      |            | v           |           |              |
-| RegistrationAttributeUPDATE                   | v            |     |           | v           | v          |              |
-| RegistrationAttributeFinancialUPDATE          | v            |     |           | v           |            |              |
-| RegistrationFspUPDATE                         | v            |      |            |             |           |              |
-| RegistrationNotificationREAD                  | v            | v     |            | v            | v          |              |
-| RegistrationNotificationCREATE                | v            |      |            | v           | v          |              |
-| RegistrationPersonalREAD                      | v            | v     |            | v             | v          | v             | v
-| RegistrationPersonalForValidationREAD         | v             |    |             | v            | v           |              |
-| RegistrationPersonalEXPORT                    | v             |     |             | v            | v          |              |
-| RegistrationPersonalUPDATE                    | v             |    |             | v            | v          |              |
-| RegistrationStatusMarkAsValidatedUPDATE       | v             |     |             | v           | v           |              |
-| RegistrationStatusMarkAsDeclinedUPDATE        | v             |     |             | v           | v           |              |
-| RegistrationStatusNoLongerEligibleUPDATE      | v             |     |             | v            | v          |              |
-| RegistrationStatusIncludedUPDATE              | v             |     |             | v           |           |              |
-| RegistrationStatusRejectedUPDATE              | v             |     |             | v           | v          |              |
-| RegistrationStatusInclusionEndedUPDATE        | v             |     |             | v           | v          |              |
-| RegistrationStatusInvitedUPDATE               | v             |     |             | v            | v          |              |
-| RegistrationStatusPausedUPDATE                | v             |     |             | v            | v          |              |
-| RegistrationImportTemplateREAD                | v             |     |             | v           | v          |              |
-| ActionREAD                                    | v            | v     |            | v           | v          | v             | v
-| ActionCREATE                                  | v             |     |             |            |           |              |
-| AidWorkerProgramREAD                          | v             |     |             | v           |            |              |
-| AidWorkerProgramUPDATE                        | v             |     |             | v           |            |              |
+| Permission                                    | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer | ViewWithoutPII |
+| --------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- | -------------- |
+| ProgramUPDATE                                 | v            |      |          | v           |            |                |                |				   |
+| ProgramPhaseUPDATE                            | v            |      |          | v          |            |                |                |				  |		
+| ProgramQuestionUPDATE                         | v            |      |          |            |            |                |                |				  |
+| ProgramQuestionDELETE                         | v            |      |          |            |            |                |                |				  |
+| ProgramCustomAttributeUPDATE                  | v            |      |          |            |            |                |                |				  |
+| ProgramMetricsREAD                            | v            | v    |          | v          | v          | v              | v              | v			  |
+| PaymentREAD                                   | v            | v    |          | v          | v          | v              | v              | v			  |
+| PaymentCREATE                                 |              |      |          |            |            | v              |                |				  |
+| PaymentFspInstructionREAD                     | v            |      |          |            |            |                |                |				  |
+| PaymentTransactionREAD                        | v            | v     |           | v           | v          | v             | v 			  |	v			  |
+| PaymentVoucherREAD                            | v            | v     |            | v           | v          | v             | v 			  |	v			  |
+| FspDebitCardREAD                              | v            | v     |            | v           | v          | v             | v 			  |	v			  |
+| FspDebitCardBLOCK                             | v            |      |            | v           | v          | v             | v 			  |				  |
+| FspDebitCardUNBLOCK                           | v            |      |            | v           |           | v             | v 			  |				  |
+| FspDebitCardCREATE                            | v            |      |            |            |           |              | 			  |				  |
+| FspDebitCardEXPORT                            | v            |      |            |            |           |              | 			  |				  |
+| RegistrationREAD                              | v            | v     |            | v           | v          | v             | v 			  | v			  |
+| RegistrationCREATE                            | v            |      | v           | v           | v          |              | 			  |				  |
+| RegistrationDELETE                            | v            |      |            | v           |           |              | 			  |				  |
+| RegistrationAttributeUPDATE                   | v            |     |           | v           | v          |              | 			  |				  |
+| RegistrationAttributeFinancialUPDATE          | v            |     |           | v           |            |              | 			  |				  |
+| RegistrationFspUPDATE                         | v            |      |            |             |           |              | 			  |				  |
+| RegistrationNotificationREAD                  | v            | v     |            | v            | v          |              | 			  |	v			  |
+| RegistrationNotificationCREATE                | v            |      |            | v           | v          |              | 			  |				  |
+| RegistrationPersonalREAD                      | v            | v     |            | v             | v          | v             | v 			  |				  |
+| RegistrationPersonalForValidationREAD         | v             |    |             | v            | v           |              | 			  |				  |
+| RegistrationPersonalEXPORT                    | v             |     |             | v            | v          |              | 			  |				  |
+| RegistrationPersonalUPDATE                    | v             |    |             | v            | v          |              | 			  |				  |
+| RegistrationStatusMarkAsValidatedUPDATE       | v             |     |             | v           | v           |              | 			  |				  |
+| RegistrationStatusMarkAsDeclinedUPDATE        | v             |     |             | v           | v           |              | 			  |				  |
+| RegistrationStatusNoLongerEligibleUPDATE      | v             |     |             | v            | v          |              | 			  |				  |
+| RegistrationStatusIncludedUPDATE              | v             |     |             | v           |           |              | 			  |				  |
+| RegistrationStatusRejectedUPDATE              | v             |     |             | v           | v          |              | 			  |				  |
+| RegistrationStatusInclusionEndedUPDATE        | v             |     |             | v           | v          |              | 			  |				  |
+| RegistrationStatusInvitedUPDATE               | v             |     |             | v            | v          |              | 			  |				  |
+| RegistrationStatusPausedUPDATE                | v             |     |             | v            | v          |              | 			  |				  |
+| RegistrationImportTemplateREAD                | v             |     |             | v           | v          |              | 			  |				  |
+| ActionREAD                                    | v            | v     |            | v           | v          | v             | v 			  |	v			  |
+| ActionCREATE                                  | v             |     |             |            |           |              | 			  |				  |
+| AidWorkerProgramREAD                          | v             |     |             | v           |            |              | 			  |				  |
+| AidWorkerProgramUPDATE                        | v             |     |             | v           |            |              | 			  |				  |
+
+
 
 
 ### Programs
