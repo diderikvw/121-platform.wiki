@@ -12,6 +12,7 @@ The following roles will be created by default:
 | Finance Officer  | Officer for Finance operations                                          |
 | View            | Portal Users who are allowed to view only and cannot perform any actions |
 | Kobo User        | Users who interact with Kobo |
+| ViewWithoutPII   | Portal users with view permissions, not including Personally Identifiable Information |
 
 ## Available features in 121-system
 
