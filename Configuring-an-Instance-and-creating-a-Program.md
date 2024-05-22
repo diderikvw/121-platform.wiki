@@ -17,7 +17,7 @@ Currently only supports the configuration of the following properties:
 ### Main configurations
 1. Program includes validation: can have value true or false, configuring if the Validation functionality is enabled for this Program. If enabled, then the tab in the Portal "Registration" becomes "Registration and Validation", and People Affected can get the status Validated.
 2. Inclusion criteria: a collection of questions that a Person Affected needs to answer during Registration. Some people refer to Inclusion criteria as a Vulnerability Assessment or Program Questions. A Program can have any number of criteria. See separate section below for the types and parameters that a criterium can have.
-3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'. It's possible to configure these attributes to be shown in the table in the Portal by setting the 'phases' property.
+3. Other Person Affected custom attributes: these are not attributes that are asked to the Person Affected in the PA-app, but are program-specific attributes to keep track of. This can be something that is known in advance, like 'which local partner organization the Person Affected is with', or it can be something to keep track off later, like 'has the PA completed a milestone'.
 4. Financial Service Providers: a collection of the Financial Service Providers that are available for this Program, including any configuration parameters the FSP needs. See separate section below for more details. 
 5. Enable 'scope': If enabled, than 'scope' can be set for both registrations and users of this program, whereby users with a certain scope, can and only see/edit registrations within their scope. See more on [[Registration-scope]].
 
@@ -89,7 +89,6 @@ An Inclusion Criterium (also called Program Question or Vulnerability Assessment
 - Scoring: a collection of numerical scores attached to each of the answering options, intended for calculating an Inclusion Score (also called a Vulnerability Score). In case of 'checkboxes', scores for all selected options are summed.
 - Persistence: yes or no, indicated if the answer will be saved after validation. To protect privacy the Platform deletes all non-persistent answers after Validation is completed and final Inclusion Score calculated.
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
-- Phases: a collection of phase names for which this question should be shown in the table.
 - EditableInPortal: a boolean (true/false) whether the question should be editable in the edit pop-up/page.
 - ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 - Duplicate check: yes or no, indicates if the data in the answers to this question are included in the check for duplicates.
@@ -112,6 +111,5 @@ You can specify notification message templates that the 121-Platform automatical
     2. Placeholder value:
     3. Answertype: Determines for example validation on input (e.g. "telephone" type checks if phone-number exists). Same options possible as for 'Inclusion Criteria'
     4. Options: Create options in case of multiple-choice or multi-select question (answertype="dropdown"/"multi-select")
-    5. Phases: a collection of phase names for which this question should be shown in the table.
-    6. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
+    5. ShortLabel: A shorter summary of the question. This short version of the question will be displayed in the portal.
 4. Per program per financial service provider: There are also program-specific settings for the same FSP that is used in multiple programs. For example different login credentials need to be specified per program. This can be done within the 'financialServiceProviders.configuration' attribute of the program configuration file.
