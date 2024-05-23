@@ -17,11 +17,17 @@ To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registr
 2. **Resolution:** Once the user allows pop-ups and refreshes the page, they will be able to log in successfully.
 
 SSO is configured per instance using the ENV variables of both the 121 Portal and the 121 Service:
+
+**Portal Configuration**
 - `USE_SSO_AZURE_ENTRA`: `TRUE`
 - `AZURE_ENTRA_CLIENT_ID`: `<the specific Client-ID>`
 - `AZURE_ENTRA_TENANT_ID`: `<the specific Tenant-ID>`
 - `AZURE_ENTRA_DOMAINS`: `<comma-separated list of allowed domains>`
 - `AZURE_ENTRA_URL`: `<authority Azure AD URL>`
+
+**Server Configuration**
+- `AZURE_ENTRA_CLIENT_ID`: `<the specific Client-ID>`
+- `AZURE_ENTRA_TENANT_ID`: `<the specific Tenant-ID>`
 
 For the Portal, some additional configuration is necessary to set the correct `Content-Security-Policy' values, see: [interfaces/READMEmd#content-security-policy-csp](../blob/main/interfaces/README.md#content-security-policy-csp)
 
