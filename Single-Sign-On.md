@@ -4,13 +4,13 @@ At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entr
 
 To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registration that was created for a 121 Platform instance.
 
-**### Important: Admin User Setup**
+**Important: Admin User Setup**
 
 1. **User Creation:** Administrators must first create users in the 121 platform and assign the necessary permissions.
 
 2. **Error Handling:** If a user who is not added to the 121 platform attempts to log in, they will be automatically logged out from Azure and redirected to the login page with the error message: "Unknown user account or authentication failed."
 
-**### iFrame User Handling**
+**iFrame User Handling**
 
 1. **Pop-up Blockers:** If a user is accessing the 121 platform via an iFrame and pop-ups are blocked, the login button will be disabled and an error message will be displayed: "Please allow pop-up windows to login."
 
