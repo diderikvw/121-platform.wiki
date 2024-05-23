@@ -6,12 +6,15 @@ To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registr
 
 **### Important: Admin User Setup**
 
-User Creation: Administrators must first create users in the 121 platform and assign the necessary permissions.
-Error Handling: If a user who is not added to the 121 platform attempts to log in, they will be automatically logged out from Azure and redirected to the login page with the error message: "Unknown user account or authentication failed."
-iFrame User Handling
+1. **User Creation:** Administrators must first create users in the 121 platform and assign the necessary permissions.
 
-Pop-up Blockers: If a user is accessing the 121 platform via an iFrame and pop-ups are blocked, the login button will be disabled and an error message will be displayed: "Please allow pop-up windows to login."
-Resolution: Once the user allows pop-ups and refreshes the page, they will be able to log in successfully.
+2. **Error Handling:** If a user who is not added to the 121 platform attempts to log in, they will be automatically logged out from Azure and redirected to the login page with the error message: "Unknown user account or authentication failed."
+
+**### iFrame User Handling**
+
+1. **Pop-up Blockers:** If a user is accessing the 121 platform via an iFrame and pop-ups are blocked, the login button will be disabled and an error message will be displayed: "Please allow pop-up windows to login."
+
+2. **Resolution:** Once the user allows pop-ups and refreshes the page, they will be able to log in successfully.
 
 SSO is configured per instance using the ENV variables of both the 121 Portal and the 121 Service:
 - `USE_SSO_AZURE_ENTRA`: `TRUE`
