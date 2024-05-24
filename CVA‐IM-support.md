@@ -102,6 +102,7 @@ Tips:
 - `POST /api/users` - Sign up new user
 - `DELETE /api/users/{userId}` - Delete user by userId
 - `POST /api/users/login` - Log in existing user
+- `PATCH /api/users/password` - Reset user password without current password
 
 ### Tips
 - Note that for PATCH endpoint you do not need to fill all the fields in the body, you can only give the input on the things you want to change
