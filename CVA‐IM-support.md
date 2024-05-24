@@ -65,6 +65,10 @@ Tips:
 #### financial-service-providers
 - `GET /api/financial-service-providers` - Get all Financial Service Providers
 
+#### financial-service-providers/intersolve-voucher
+- `GET /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Get Intersolve voucher instructions image - used by Twilio to include in Whatsapp message
+- `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Post Intersolve voucher instructions image
+
 #### instance
 - `POST /api/scripts/reset` - Reset instance database
   - _Explanation of seed scripts and other inputs_
