@@ -222,11 +222,13 @@ Tips:
 
   - Example of how message sending works when updating a status:
     - ![image](https://github.com/global-121/121-platform/assets/26870656/2d2a16fc-1f0f-45cb-b3c8-4e201675661a)
-  - These status changes are not linked to an "automatic" message:
-    - declined
+  - Changing a PA to these statuses does not have the option to send a message or send an automated message:
+    - registered
+      - Note: There is an issue on the backlog to implement this: [Automatically send message upon registration](https://dev.azure.com/redcrossnl/121%20Platform/_backlogs/backlog/121%20Development%20Team/Backlog%20items/?workitem=25522)
     - validated
+    - declined
     - completed
-    - _Define if "registered" is automatic or not - Dev team knows?_
+    - deleted
 - There is the possibility to add message templates with other "types", this could be handy if the program team wants to manually send a certain message multiple times (eg. over time). Then, this message can be implemented as a "templated" message in 121, that can be send manually. 
   - The message can be send as follows:
     - Do the action "Send message to PAs", click on "Custom Message", the list of "templated" messages that can be send manually is shown
@@ -241,7 +243,7 @@ Tips:
   - `label`: The label of the message template, which shows in the list of "templated messages" options when sending a message manually. 
     - NB: If this label should be multiple languages (because the portal can be used in different languages), ALL message templates in the json with that type should have ALL languages in the label, regardless of the actual language of that message.
     - Eg: ![image](https://github.com/global-121/121-platform/assets/26870656/1cc2eef5-3b19-490a-8b5d-05cbd2316ffe)
-  - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved by Twilio. - _Check with dev team if this actually works?_
+  - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved by Twilio.
     - NB: Make sure that all messages with a type for which `isWhatsappTemplate` should be `true` (see table above) are actually approved by Twilio! Take this into account when updating message templates.
   - `isSendMessageTemplate`: If this is set to `true`, the message will show as an option in the list of "templated messages" when sending a message manually. See the picture above. It is possible to set this to true for messages with a type that is linked to a certain action in 121.
 
