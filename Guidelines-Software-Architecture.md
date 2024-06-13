@@ -43,7 +43,7 @@ This page contains the guidelines we have for backend development.The intended a
 
 - Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
 - Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
-- Class names are singular for Entities. For example: ProgramEntity. With file name: program.entity.ts.
+- Class names are singular for Entities and Repositories. For example: ProgramEntity, with file name: program.entity.ts. And: FinancialServiceProviderRepository, with file name: financial-service-provider.repository.ts.
 - Base folder names of a Module are plural. For example: src/programs/
 
 
