@@ -34,7 +34,7 @@ Custom made repositories and [NestJs request scope](https://docs.nestjs.com/fund
 
 To use scope when dealing with the `RegistrationEntity` you can use the `RegistrationScopedRepository`
 
-To use scope when accessing data that is related to the `RegistrationEntity` You can use the base class ScopedRepository to either:
+To use scope when accessing data that is related to the `RegistrationEntity` You can use the base class `ScopedRepository` to either:
 - Create a custom repository which is an extension of `ScopedRepository` class. To this class you can add additional custom functionality.
 - Or you can choose to just use the 'basic' typeorm Repository functionality. Than you can use the method `createScopedRepositoryProvider`
 - Directly related Entities to RegistrationEntities work out of the box. For indirectly related entities you need to edit the `indirectRelationConfig` in the `ScopedRepository` class
