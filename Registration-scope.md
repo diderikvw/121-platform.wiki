@@ -30,7 +30,7 @@ When an entity is created, the same scope field is applied to it. This means tha
 In summary, the scope feature is a powerful tool for managing access control within the system. It allows for granular control over who can access what resources, based on geographical or organizational units (or anything else that can be (hierarchically) named/defined).
 
 ### Implementation of Scope through repositories
-Custommade repositories and [NestJs request scope](https://docs.nestjs.com/fundamentals/injection-scopes) are used to ensure that users cannot access data out of their scope. On any request by the user their scope is attached to the request and accessible in the custom made repositories. This scope is than used to join data to the `RegistrationEntity` and filter on scope
+Custom made repositories and [NestJs request scope](https://docs.nestjs.com/fundamentals/injection-scopes) are used to ensure that users cannot access data out of their scope. On any request by the user their scope is attached to the request and accessible in the custom made repositories. This scope is than used to join data to the `RegistrationEntity` and filter on scope
 
 To use scope when dealing with the `RegistrationEntity` you can use the `RegistrationScopedRepository`
 
