@@ -33,10 +33,6 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-intersolve-visa-issue-new-card.drawio.png]]
 
-## Use case: Pause Intersolve Visa Card
-
-[[/images/use-case-pause-intersolve-visa-card.drawio.png]]
-
 
 ## Use case: Do a Payment Commercial Bank of Ethiopia
 
