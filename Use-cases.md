@@ -29,9 +29,9 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-process-intersolve-visa-transfer-job.drawio.png]]
 
-## Use case: Issue New Card Intersolve Visa
+## Use case: Re-issue Card Intersolve Visa
 
-[[/images/use-case-intersolve-visa-issue-new-card.drawio.png]]
+[[/images/use-case-intersolve-visa-reissue-card.drawio.png]]
 
 
 ## Use case: Do a Payment Commercial Bank of Ethiopia
