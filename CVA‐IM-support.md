@@ -246,6 +246,7 @@ Tips:
     - for visaDebitCardCreated, visaLoad and jumboCardSent: `[[1]]`
     - for whatsappVoucher: `[[amount]]`
     - eg: `The grocery voucher is worth €[[amount]]`.
+  - NB: Other placeholders are NOT possible in payment messages
 - Besides the type, language and message itself, the json object contains the following:
   - `label`: The label of the message template, which shows in the list of "templated messages" options when sending a message manually. 
     - NB: If this label should be multiple languages (because the portal can be used in different languages), ALL message templates in the json with that type should have ALL languages in the label, regardless of the actual language of that message.
