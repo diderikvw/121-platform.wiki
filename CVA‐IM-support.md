@@ -136,6 +136,7 @@ Tips:
       - NB: One field can only contain one of the two tags. If a field is a FSP question AND it should be a field used for deduplication, this can be done currently by updating the FSP question via the API endpoints, which means it's done on an instance level.
     - FSP questions should have the exact same internal name as in 121, OR the Kobo Connect headers should be changed later to the correct internal name used in 121
     - Phone number should be called `phoneNumber`
+    - Dropdown type of questions cannot be empty in 121, so make sure that something is being send, also if by skip logic this question would be empty (and make sure that the default answer option is also in 121, eg. "No response") 
   - Go to "Create program" in the menu
   - Set the Kobo Token and Kobo Asset ID
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
@@ -149,7 +150,7 @@ Tips:
     - Could happen when using xlsTo121 (option None -> NaN) - _Interesting to check how this works with the "Create program" functionality_
   - Admin role should be set up in the instance, although the admin user does not even has to have this role assigned
 - Kobo Connect does not work, what can I check?
-  - select_one / dropdown questions should have a default answer _(once this was a problem, but it doesn't seem to be anymore?)_
+  - select_one / dropdown questions in 121 cannot be empty, make sure they are posted (if necessary with a default answer, eg. No response)
   - phoneNumber should always be part of the payload
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
 - _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
