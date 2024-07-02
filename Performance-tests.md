@@ -31,6 +31,9 @@ node generator.js \
     5000 121-registered-pa_5000.csv
 ```
 
+## K6 load testing tool
+You can execute or add new automated performance/load tests using k6 tool. Documentation and repository you can find here: https://github.com/global-121/121-platform/tree/main/k6
+
 ## Performing the tests
 You should use a **_production_** build to test the performance.
 When testing, throttle the internet connection to 'Fast 3G'. This way we can simulate a slow(er) connection.
