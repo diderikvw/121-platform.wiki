@@ -143,7 +143,7 @@ Tips:
     - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary)
   - If not there already, create a Kobo user for the instance
   - Add the Kobo user to the newly created program with the role to only create registrations
-  - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
+  - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121` and if necessary `programid`
   - Test if it works :)
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
