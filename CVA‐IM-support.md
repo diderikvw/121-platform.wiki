@@ -141,8 +141,8 @@ Tips:
   - Set the Kobo Token and Kobo Asset ID
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
     - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary)
-  - If not there already, create a Kobo user for the instance with the role to only create registrations
-  - Add the Kobo user to the newly created program
+  - If not there already, create a Kobo user for the instance
+  - Add the Kobo user to the newly created program with the role to only create registrations
   - Add the following headers to the REST Service that has been created with the Kobo form: `url121`, `username121`, `password121 `and if necessary `programid`
   - Test if it works :)
 - Creation of program fails, what can I check?
