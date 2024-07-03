@@ -22,7 +22,6 @@ SSO is configured per instance using the ENV variables of both the 121 Portal an
 - `USE_SSO_AZURE_ENTRA`: `TRUE`
 - `AZURE_ENTRA_CLIENT_ID`: `<the specific Client-ID>`
 - `AZURE_ENTRA_TENANT_ID`: `<the specific Tenant-ID>`
-- `AZURE_ENTRA_DOMAINS`: `<comma-separated list of allowed domains>`
 - `AZURE_ENTRA_URL`: `<authority Azure AD URL>`
 
 **Server Configuration**
