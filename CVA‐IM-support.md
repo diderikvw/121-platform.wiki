@@ -124,7 +124,7 @@ Tips:
   - Prepare Kobo form so that it is correctly set up
     - Make sure all "default" questions are in the form, either calculated based on questions or 'static' / default for all registrations, eg: `fspName`, `maxPayments` and `preferredLanguage`. Also make sure the answers to these questions coincide with the options of these fields in 121.
     - Add "Program configuration" questions, like the "design phase" attributes, and other meta data
-      - Review the following template to see which program configurations are necessary: [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM/Template%20Create%20Program.xlsx?d=wf236dc712fa04c5b8cf95d5ae6755f57&csf=1&web=1&e=FOVANC)
+      - Review the following template to see which program configurations are necessary: [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM/Template%20Create%20Program.xlsx?d=w23114ce186614da59c828753bbf94f7a&csf=1&web=1&e=I1e4my)
         - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created_
       - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders` - _This is not working correctly yet, to review!_
     - Add tags for questions
