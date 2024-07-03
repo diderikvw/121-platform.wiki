@@ -126,7 +126,7 @@ Tips:
     - Add "Program configuration" questions, like the "design phase" attributes, and other meta data
       - Review the following template to see which program configurations are necessary: [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM/Template%20Create%20Program.xlsx?d=wf236dc712fa04c5b8cf95d5ae6755f57&csf=1&web=1&e=FOVANC)
         - _Template to be updated so that it's cleaner, eg. based on the standard demo program that was created_
-      - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders`
+      - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders` - _This is not working correctly yet, to review!_
     - Add tags for questions
       1. that are FSP questions, so that these questions are not created again
       2. that the program team would like to deduplicate on
