@@ -26,7 +26,6 @@ SSO is configured per instance using the ENV variables of both the 121 Portal an
 
 **Server Configuration**
 - `AZURE_ENTRA_CLIENT_ID`: `<the specific Client-ID>`
-- `AZURE_ENTRA_TENANT_ID`: `<the specific Tenant-ID>`
 
 For the Portal, some additional configuration is necessary to set the correct `Content-Security-Policy' values, see: [interfaces/READMEmd#content-security-policy-csp](../blob/main/interfaces/README.md#content-security-policy-csp)
 
