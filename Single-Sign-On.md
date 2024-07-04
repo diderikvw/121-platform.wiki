@@ -29,6 +29,14 @@ SSO is configured per instance using the ENV variables of both the 121 Portal an
 
 For the Portal, some additional configuration is necessary to set the correct `Content-Security-Policy' values, see: [interfaces/READMEmd#content-security-policy-csp](../blob/main/interfaces/README.md#content-security-policy-csp)
 
+**Types of Authentication Supported**
+
+1. User Account is Part of the Tenant: The user account is directly added to the tenant and can access the application through SSO.
+
+2. Non-Microsoft Account (e.g., GMail Account): For users who want to use a non-Microsoft account, create an Entra guest user.
+
+3. Microsoft Personal Account: Users can log in using their Microsoft personal accounts by following the appropriate configuration in the Microsoft group.
+
 ---
 
 For more information of the software architecture, see:
