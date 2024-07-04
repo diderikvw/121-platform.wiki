@@ -6,7 +6,7 @@ To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registr
 
 **Important: Admin User Setup**
 
-1. **User Creation:** Administrators must first add the user to the Microsoft group. After that, they should create the user in the 121 platform and assign the necessary permissions.
+1. **User Creation:** Administrators must first add the user to the Microsoft group. After that, they should create the user in the 121 platform and assign the necessary roles.
 
 2. **Error Handling:** If a user is not added to the Microsoft group, they will receive the error message: "User account does not exist in tenant and cannot access the application." The account must be added to the Microsoft group first. If a user who is not added to the 121 platform attempts to log in, they will be automatically logged out from Azure and redirected to the login page with the error message: "Unknown user account or authentication failed."
 
