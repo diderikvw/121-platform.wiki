@@ -1,6 +1,6 @@
 This page contains information about letting users log in via Single Sign-On (SSO).
 
-At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entra ID.
+At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entra ID. (Note: Has Multi-Tenancy been fully implemented, in the sense that a client can use multiple tenants with users that can then log into 121?)
 
 To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registration that was created for a 121 Platform instance.
 
@@ -12,7 +12,7 @@ To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registr
 
 **iFrame User Handling**
 
-1. **Pop-up Blockers:** If a user is accessing the 121 platform via an iFrame and pop-ups are blocked, the login button will be disabled and an error message will be displayed: "Please allow pop-up windows to login."
+1. **Pop-up Blockers:** If a user is accessing the 121 platform via an iFrame and pop-ups are blocked, the login button will be disabled and an error message will be displayed: "Please allow pop-up windows to login." This is particularly important for integration with Twilio Flex. See the [Twilio Flex Integration Wiki page](https://github.com/global-121/121-platform/wiki/Integrating-with-Twilio-Flex) for more details.
 
 2. **Resolution:** Once the user allows pop-ups and refreshes the page, they will be able to log in successfully.
 
