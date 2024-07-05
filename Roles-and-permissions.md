@@ -85,18 +85,18 @@ The following roles will be created by default:
 | Features                        | Permission(s)                                      | ProgramAdmin | View | KoboUser | CvaManager | CvaOfficer | FinanceManager | FinanceOfficer |
 | ------------------------------- | -------------------------------------------------- | ------------ | ---- | -------- | ---------- | ---------- | -------------- | -------------- |
 | See payment data                | PaymentTransactionREAD                             | v             | v    |          | v           | v        | v              | v              |
-| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE             | v             |      |          | v           |           |                |               |
-| Reject from program             | RegistrationStatusRejectedUPDATE                   | v             |      |          | v           |           |                |                |
-| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           |           |                |                |
-| Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           |           |                |                |
-| Payment READ                    | PaymentREAD                                        | v             | v     |          | v           | v        | v              |                |
-| Do payment                      | PaymentCREATE                                      |               |      |          |            |            |                |                |
-| See PA table                    | RegistrationREAD                                   | v             | v     |          | v           | v         | v             |                |
-| See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v     |          | v           | v           | v           |                |
-| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |     |          | v           |            |                |                |
-| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |     |          | v           |            |                |                |
-| Move to evaluation              | ProgramPhaseUPDATE                                 | v             |      |          |            |            |                |                |
-
+| End inclusion in program        | RegistrationStatusInclusionEndedUPDATE             | v             |      |          | v           |          |                |                |
+| Reject from program             | RegistrationStatusRejectedUPDATE                   | v             |      |          | v           |          |                |                |
+| Send message to PAs             | RegistrationNotificationCREATE                     | v             |      |          | v           |          |                |                |
+| Export Report                   | RegistrationPersonalEXPORT                         | v             |      |          | v           |          |                |                |
+| Payment READ                    | PaymentREAD                                        | v             | v    |          | v           | v        | v              |                |
+| Do payment                      | PaymentCREATE                                      |               |      |          |             |          |                |                |
+| See PA table                    | RegistrationREAD                                   | v             | v    |          | v           | v        | v              |                |
+| See PA table incl. PII          | RegistrationPersonalREAD                           | v             | v    |          | v           | v        | v              |                |
+| Change PA custom attributes     | RegistrationAttributeUPDATE                        | v             |      |          | v           |          |                |                |
+| Change PA details from popup    | RegistrationPersonalUPDATE                         | v             |      |          | v           |          |                |                |
+| Move to evaluation              | ProgramPhaseUPDATE                                 | v             |      |          |             |          |                |                |
+| Export Payment Data             | RegistrationPaymentExport                          | v             | v    | v        | v           | v        | v              | v              |
 
 ##### Evaluation
 
@@ -195,8 +195,8 @@ Below this table, you can find a description per permission
 | ActionCREATE                                  | v             |     |             |            |           |              | 			  |				  |
 | AidWorkerProgramREAD                          | v             |     |             | v           |            |              | 			  |				  |
 | AidWorkerProgramUPDATE                        | v             |     |             | v           |            |              | 			  |				  |
-
-
+| RegistrationPaymentExport                     | v             | v   | v           | v           | v          | v            | v			  |	v			  |
+| PaymentVoucherExport                          | v             | v   | v           | v           | v          | v            | v			  |	v			  |
 
 
 ### Programs
@@ -214,10 +214,12 @@ Below this table, you can find a description per permission
 - PaymentCREATE: Create payment instruction for FSP
 - PaymentFspInstructionREAD: Read payments instructions for past payment to post in Financial Service Provider Portal
 - PaymentTransactionREAD: Read single or all transaction(s)
+- RegistrationPaymentExport: Export payment data
 
 ### Payment(s) - Voucher(s) - (only applicable for programs with voucher-support)
 
 - PaymentVoucherREAD: Read balance of voucher & export voucher
+- PaymentVoucherExport: Export list of unused voucher
 
 ### FSP integration - Debit card(s) - (only applicable for programs with debit card management support)
 
