@@ -145,8 +145,8 @@ Tips:
 ![image](https://github.com/global-121/121-platform/assets/1260402/1bb45126-b71e-45fc-ad8b-cfb709a46c47)
 
     - Add the following headers to the REST Service in KOBO - https://kobo.ifrc.org/#/forms/**[assetID]**/settings/rest
-      - `url121`
-      - `username121`
+      - `url121` - eg. `https://training.121.global`
+      - `username121` - the email address of the kobo user added above, eg. `kobo-user@training.121.global`
       - `password121`
       - and if necessary `programid`
   - Test if it works :)
