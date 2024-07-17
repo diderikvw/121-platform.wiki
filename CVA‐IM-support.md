@@ -180,6 +180,31 @@ Tips:
   - Use the `"evaluationDashboardUrl": "example.org"` and/or `"monitoringDashboardUrl": "example.org"` fields in the program (one of the two is going to be removed in the future)
 - How do I set up inclusion scoring?
   - Inclusion scoring with dropdown questions is done as follows:
+    - `{
+      "name": "illness",
+      "label": {
+        "en": "People with chronic illness"
+      },
+      "answerType": "dropdown",
+      "options": [
+        {
+          "option": "yes",
+          "label": {
+            "en": "Yes"
+          }
+        },
+        {
+          "option": "no",
+          "label": {
+            "en": "No"
+          }
+        }
+      ],
+      "scoring": {
+        "no": 0,
+        "yes": 1
+      }
+    }`
   - Inclusion scoring with numeric questions is done as follows:
     - This is how you could do it if you want to give PAs 2 points for every dragon they have to take care of
     `{
