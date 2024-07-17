@@ -159,6 +159,8 @@ Tips:
   - select_one / dropdown questions in 121 cannot be empty, make sure they are posted (if necessary with a default answer, eg. No response)
   - phoneNumber should always be part of the payload
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
+
+## Configuration of program
 - _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
 - How do I add a field after set up of the program?
   - Use `POST /api/programs/{programId}/program-questions`
@@ -176,6 +178,20 @@ Tips:
   - In short, there is no easy way yet to deduplicate on both first and last name if those are separate questions in the program set up
 - How do I embed a monitoring / PDM dashboard in 121?
   - Use the `"evaluationDashboardUrl": "example.org"` and/or `"monitoringDashboardUrl": "example.org"` fields in the program (one of the two is going to be removed in the future)
+- How do I set up inclusion scoring?
+  - Inclusion scoring with dropdown questions is done as follows:
+  - Inclusion scoring with numeric questions is done as follows:
+    - This is how you could do it if you want to give PAs 2 points for every dragon they have to take care of
+    `{
+      "name": "dragon",
+      "label": {
+        "en": "Dragon count",
+      },
+      "answerType": "numeric",
+      "scoring": {
+        "multiplier": 2
+      }
+    }`
 
 ## User management
 - How do I add a new user?
