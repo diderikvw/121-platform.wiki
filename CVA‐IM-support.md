@@ -302,6 +302,7 @@ Tips:
   - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved by Twilio.
     - NB: Make sure that all messages with a type for which `isWhatsappTemplate` should be `true` (see table above) are actually approved by Twilio! Take this into account when updating message templates.
   - `isSendMessageTemplate`: If this is set to `true`, the message will show as an option in the list of "templated messages" when sending a message manually. See the picture above. It is possible to set this to true for messages with a type that is linked to a certain action in 121.
+- If a templated message is send to a person with a preferred language for which the template does not exist, the message will be send in English. If English does not exist, an empty message will be send.
 
 
 ## Other
