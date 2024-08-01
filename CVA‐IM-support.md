@@ -160,6 +160,8 @@ Tips:
   - select_one / dropdown questions in 121 cannot be empty, make sure they are posted (if necessary with a default answer, eg. No response)
   - phoneNumber should always be part of the payload
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
+- What are the distribution frequencies I can use?
+  - _Add answer_
 
 ## Configuration of program
 - _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
