@@ -131,8 +131,8 @@ Tips:
       1. that are FSP questions, so that these questions are not created again
       2. that the program team would like to deduplicate on
       - How:
-        - In XLS Form: Add column `hxl` and add tags in this format: `#121+dedupe` or `#121+fsp`
-        - In Kobo Builder: ![image](https://github.com/global-121/121-platform/assets/26870656/503393a0-fde7-4653-842b-2023b58d816a)
+        - If you work with XLS Form you should add a new column called `hxl` and in the rows of the specific questions put the following: `#121+dedupe` (for deduplication) or `#121+fsp` (for FSP question)
+        - If you work with Kobo Builder you should go to the question, click on the `Settings` button and add the HXL tags as follows: ![image](https://github.com/global-121/121-platform/assets/26870656/503393a0-fde7-4653-842b-2023b58d816a)
       - NB: One field can only contain one of the two tags. If a field is a FSP question AND it should be a field used for deduplication, this can be done currently by updating the FSP question via the API endpoints, which means it's done on an instance level.
     - FSP questions should have the exact same internal name as in 121, OR the Kobo Connect headers should be changed later to the correct internal name used in 121
       - Each FSP has a standard set of questions (eg. for Visa we need street, postal code, etc. - for AH voucher we need phone number)
