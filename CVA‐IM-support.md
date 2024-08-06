@@ -27,8 +27,7 @@ The 121 product can benefit from CVA-IM support in several ways:
 ## 121 API endpoints
 
 ### How to use 121 API endpoint
-- Before you start: In order to be able to use the API endpoints, you should be logged in _as an admin_. You can do this by going to `POST /api/users/login` (see below) and use the credentials from Bitwarden.
-
+- NB: In order to be able to use the API endpoints, you should be logged in _as an admin_. You can do this by going to `POST /api/users/login` (see below) and use the credentials from Bitwarden.
 - Click on the API endpoint you want to use
 - Click on `Try it out`
 - Depending on type of endpoint, give input, eg:
