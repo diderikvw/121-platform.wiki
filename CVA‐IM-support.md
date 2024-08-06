@@ -318,7 +318,7 @@ Tips:
 - How can I inspect the form definition of my Kobo form?
   - Go to: kobo.ifrc.org/api/v2/assets/**[assetID]**
 - What is the Transfer Value Multiplier in 121?
-  - For each program in 121 you set a "base" transfer value. A PA can have a transfer value multiplier, with which this "base" transfer value is multiplied with to get the transfer value for that PA.
+  - For each program in 121 you set a "base" transfer value. A PA can have a transfer value multiplier, with which this "base" transfer value is multiplied to get the transfer value for that PA.
   - Example: The "base" transfer value is €100,- and a PA has a transfer value multiplier of 3 (eg. because the household size is 3), this means that the transfer value for this specific PA is €300,-.
 
 # Training exercises
