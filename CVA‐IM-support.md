@@ -317,8 +317,13 @@ Tips:
 ## Other
 - How can I inspect the form definition of my Kobo form?
   - Go to: kobo.ifrc.org/api/v2/assets/**[assetID]**
-- What is the Transfer Value Multiplier in 121?
+- What is the Transfer Value Multiplier or Payment Amount Multiplier in 121?
   - For each program in 121 you set a "base" transfer value. A PA can have a transfer value multiplier, with which this "base" transfer value is multiplied to get the transfer value for that PA.
   - Example: The "base" transfer value is €100,- and a PA has a transfer value multiplier of 3 (eg. because the household size is 3), this means that the transfer value for this specific PA is €300,-.
+- How to set the calculation of the Payment Amount Multiplier?
+  - A formula can be entered, such that the 'payment amount multiplier' is automatically calculated based on the answers to some questions.
+  - The format should be `A + B * question1 + C * question2 (etc.)`, e.g. `0 + 1 * householdSize`.
+  - If this formula is filled in, then any manual updating of this multiplier is disabled.
+  - If the formula-attribute is not used, then manual entry/updating of the multiplier is enabled and expected.
 
 # Training exercises
