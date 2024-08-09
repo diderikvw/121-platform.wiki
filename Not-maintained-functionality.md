@@ -4,10 +4,3 @@ Not maintained functionality until further notice:
 
 - **Multi select program questions**  
   No programs use this question type.
-- **Specific FSPs**
-   - Africa's Talking
-   - BelCash/HelloCash
-   - BOB Finance
-   - Ukrposhta
-   - Jumbo
-
