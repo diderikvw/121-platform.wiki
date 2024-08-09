@@ -17,10 +17,6 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-claim-digital-voucher-intersolve.drawio.png]]
 
-## Use case: Do a Payment Intersolve Jumbo
-
-[[/images/use-case-send-payment-instructions-intersolve-jumbo.drawio.png]]
-
 ## Use case: Do a Payment Intersolve Visa
 
 [[/images/use-case-do-payment-intersolve-visa.drawio.png]]
@@ -33,6 +29,9 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-intersolve-visa-reissue-card.drawio.png]]
 
+## Use case: Process Safaricom Transaction Job
+
+[[/images/use-case-process-safaricom-transaction-job.drawio.png]]
 
 ## Use case: Do a Payment Commercial Bank of Ethiopia
 
