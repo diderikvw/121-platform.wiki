@@ -33,6 +33,10 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-process-safaricom-transaction-job.drawio.png]]
 
+## Use case: Process Safaricom Transfer callback Job
+
+[[/images/use-case-process-safaricom-transfer-callback-job.drawio.png]]
+
 ## Use case: Do a Payment Commercial Bank of Ethiopia
 
 [[/images/use-case-send-payment-instructions-commercial-bank-of-ethiopia.drawio.png]]
