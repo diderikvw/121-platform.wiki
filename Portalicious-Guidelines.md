@@ -17,3 +17,6 @@ Guidelines with the 🤖 emoji are enforced through CI checks.
 - Do not abstract by default
   - ie. only pull out a component into a separate file when you are certain it will be re-used, or when you are trying to re-use it in a different component
 - Nest page-specific components & services within the page folder
+- Make sure to use "start/end" instead of "left/right" in positioning/margin properties/classes
+  - This increases support for RTL in the future
+  - eg. `ms-0 ps-0` instead of `ml-0 pl-0`
