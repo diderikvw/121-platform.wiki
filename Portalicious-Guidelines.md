@@ -2,7 +2,45 @@ All of the below are merely guidelines. If you are in doubt about something, ask
 
 ## File & folder structure
 
-- Nest page-specific components & services within the page folder
+This is our desired file & folder structure:
+
+```md
+app
+├── components
+│   └── component-name
+│       ├── component-name.component.html
+│       ├── component-name.component.spec.ts
+│       └── component-name.component.ts
+├── directives
+│   ├── directive-name.directive.spec.ts
+│   └── directive-name.directive.ts
+├── models
+│   ├── model-name.api.model.ts
+│   └── model-name.model.ts
+├── pages/
+│   └── page-name/
+│       ├── components/
+|       |   └── page-specific-component/
+|       |       ├── ...
+│       ├── page-name.component.html
+│       └── page-name.component.ts
+└── services
+    ├── service-name.service.spec.ts
+    └── service-name.service.ts
+```
+
+- No new top-level (ie. direct descendants of `app`) folders should be added.
+- Domain-specific folders should be inside `app/pages`
+- The `models` folder should only contain the representation of entities that come from the backend
+- A domain-specific folder (such as `app/pages/payment`) or a top-level component folder (such as `app/components/data-table`) can replicate app's top-level folder structure. For example, we could have a `components` and `directives` folder within `app/pages/payments`.
+
+#### When creating a new component/enum/directive, where do I put it?
+
+By default, create it close to where it would be used. (ie. create a component that is specific to `payments` within the `payments` domain). 
+
+Only move it to the equivalent top-level folder when
+- It will inevitably be used by more than one domain (eg. a design atom like `Button`)
+- It becomes used by more than one domain
 
 ## Components
 
