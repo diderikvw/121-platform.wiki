@@ -3,6 +3,7 @@ This Wiki gives more background information on a range of topics that cannot be 
 Software Architecture:
 - [[Software Architecture]]
 - [[Integrations with external systems]]
+- [[Portalicious Guidelines]]
 
 Testing:
 - [[Unit tests]]
