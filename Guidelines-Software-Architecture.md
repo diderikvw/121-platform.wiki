@@ -1,6 +1,6 @@
 This page contains the guidelines we have for 121 Service and 121 Portal development.The intended audience is anyone who wants to develop for the 121-platform. The current code base does not follow all these guidelines, but the intent is that any new code or refactoring follows these guidelines.
 
-## Guidelines Software Architecture
+## 121 Service
 
 ### Encapsulation guidelines
 
@@ -117,7 +117,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
   - Example: In the "old" IntersolveVisa Module (partial) DTOs for formatting responses from Intersolve are used also to shape the response sent by the 121 Service. If then Intersolve's API changes, this forces us to change our API as well. Or to then split it up. IMO this sharing makes the code more complex and is a less clean separation of concerns.
 
 
-### 121 Portal Guidelines
+## 121 Portal
 
 #### File / Folder structure
 
