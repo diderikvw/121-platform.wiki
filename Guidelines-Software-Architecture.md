@@ -48,7 +48,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     2. The above also applies for repositories
     3. This way there is no need to import entities in other modules 
 
-### D. Service Implementation
+### D. Function signatures in Services
 
 1. Use interfaces for complex input of public functions in exported services (=shared between modules).
     1. Use a "Params" suffix.
@@ -65,53 +65,52 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     1. For 1 or 2 input params, define them in-line
     2. For 3+ params, define them in-line as destructered object.
     3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
-4. Format of request bodies received by the 121 Service API and response bodies sent by the 121 Service API:
-    1. Use classes as required. Suffix class name with "Dto".
-    2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
-    3. Use /dtos folder.
-    4. Every DTO and Partial DTO goes into its own file. Name the file according to the name of the DTO.
-    5. If there are many DTOs, consider dividing them logically into sub-folders.
-    6. Input DTOs: start with verb to indicate the related action it is used in, unless the DTO is used in multiple actions, then omit the verb. Example: CreateAddressDto would be used to create an address, UpdateAddressDto to update it. If the DTOs are identical, it will be 1 DTO called AddressDto.
-    7. Output DTOs:
-        1. For sending data in an API response: suffix with "Response".
-        2. Leave the prefix verb in Response DTO: only when used for that single action. If used in multiple actions, then omit the verb. E.g. if we have CreateUserDto and UpdateUserDto and they both return the same User data, then it will be UserResponseDto. If they have different return data, then they would be CreateUserResponseDto and UpdateUserResponseDto.
-    8. All attributes of a DTO are defined as "readonly" => see AI for pros and cons.
-    9. Both for request DTOs and response DTOs: use appropriate decorators.
-5. Format of request and response bodies of externally used APIs, like the Intersolve API:
-    1. Use interfaces.
-    2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
-    3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
-6. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
-    1. Example: In the "old" IntersolveVisa Module (partial) DTOs for formatting responses from Intersolve are used also to shape the response sent by the 121 Service. If then Intersolve's API changes, this forces us to change our API as well. Or to then split it up. IMO this sharing makes the code more complex and is a less clean separation of concerns.
 
+### 121 Service API Request and Response Bodies
 
+1. Use classes as required by NestJS. Suffix class name with "Dto".
+2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
+3. Use /dtos folder.
+4. Every DTO and Partial DTO goes into its own file. Name the file according to the name of the DTO.
+5. If there are many DTOs, consider dividing them logically into sub-folders.
+6. Input DTOs: start with verb to indicate the related action it is used in, unless the DTO is used in multiple actions, then omit the verb. Example: CreateAddressDto would be used to create an address, UpdateAddressDto to update it. If the DTOs are identical, it will be 1 DTO called AddressDto.
+7. Output DTOs:
+    1. For sending data in an API response: suffix with "Response".
+    2. Leave the prefix verb in Response DTO: only when used for that single action. If used in multiple actions, then omit the verb. E.g. if we have CreateUserDto and UpdateUserDto and they both return the same User data, then it will be UserResponseDto. If they have different return data, then they would be CreateUserResponseDto and UpdateUserResponseDto.
+8. All attributes of a DTO are defined as "readonly" => see AI for pros and cons.
+9. Both for request DTOs and response DTOs: use appropriate decorators.
 
+### Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
+1. Use interfaces.
+2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
+3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
+4. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
 
 
 ### B. API Design
 
-- Organize API around entities and not use cases
-- Apply proper HTTP methods:
-  - GET/POST/DELETE/PUT/PATCH
-  - Don't use POST for GET to be able to pass payload/body
-- Apply proper status codes in response:
-  - Document all specifically relevant status codes per endpoint
-- Naming:
-  - Don't use verbs, only nouns; there can be exceptions, for example for tasks that go beyond simple manipulation of a resource, like retrying or approving a payment. In that case use /retry or /approve at the end.
-  - Use plural/singular per best practice
-  - Use IDs in names as per this table
-  - Limit to 2 levels in naming ("/noun/id/noun/id") > figure out how this works in practice
-- Limit response to 2 levels deep (so relation of a relation is still OK)
-- Use same endpoint with query-parameter for response format options (e.g. export vs json for PA-table)
-- Improve documentation in separate PBI: #18132
+1. Organize API around entities and not use cases
+2. Apply proper HTTP methods:
+    1. GET/POST/DELETE/PUT/PATCH
+    2. Don't use POST for GET to be able to pass payload/body
+3. Apply proper status codes in response:
+    1. Document all specifically relevant status codes per endpoint
+4. Naming:
+    1. Don't use verbs, only nouns; there can be exceptions, for example for tasks that go beyond simple manipulation of a resource, like retrying or approving a payment. In that case use /retry or /approve at the end.
+    2. Use plural/singular per best practice
+    3. Use IDs in names as per this table
+    4. Limit to 2 levels in naming ("/noun/id/noun/id") > figure out how this works in practice
+5. Limit response to 2 levels deep (so relation of a relation is still OK)
+6. Use same endpoint with query-parameter for response format options (e.g. export vs json for PA-table)
+7. Improve documentation in separate PBI: #18132
 
 
 ### C. Naming
 
-- Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
-- Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
-- Class names are singular for Entities and Repositories. For example: ProgramEntity, with file name: program.entity.ts. And: FinancialServiceProviderRepository, with file name: financial-service-provider.repository.ts.
-- Base folder names of a Module are plural. For example: src/programs/
+1. Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
+2. Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
+3. Class names are singular for Entities and Repositories. For example: ProgramEntity, with file name: program.entity.ts. And: FinancialServiceProviderRepository, with file name: financial-service-provider.repository.ts.
+4. Base folder names of a Module are plural. For example: src/programs/
 
 
 
