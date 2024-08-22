@@ -34,18 +34,59 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 
 ### C. NestJS Module Implementation
+
 1. Every Module has a single and clearly defined responsibility.
 2. All database interactions are in Repositories.
 3. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
 4. Functions do not accept or return Entities.
 5. Enums: each enum in own file. 1 file = 1 enum.
-6. Use interfaces to define data structures for function signatures instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities).
+6. Use interfaces to define data structures for function signatures instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities). Each Interface in its own file.
 7. Add suffix "orThrow" to each method where you deliberately throw an error.
 8. Put static function that are used in multiple places in the code in separate 'utils' module. Reference: https://stackoverflow.com/a/40547841
 9. When a service is needed from another module:
     1. Import the full module under 'modules', not just the service under 'providers'
     2. The above also applies for repositories
     3. This way there is no need to import entities in other modules 
+
+### D. Service Implementation
+
+1. Use interfaces for complex input of public functions in exported services (=shared between modules).
+    1. Use a "Params" suffix.
+    2. In case the interface contains complex type properties of itself, then define these in-line, unless they are re-used across multiple interfaces. e.g. ContactInformation. If the partial is also used on its own, then add the "Params" suffix.
+    3. Name the file according to the name of the interface: contact-information-params.interface.ts
+    4. Use /interfaces folder.
+    5. If there are many interfaces, consider dividing them logically into sub-folders.
+2. Use interfaces for complex return types of public functions in exported services (=shared between modules).
+    1. Use "ReturnType" suffix.
+    2. Name the file according to the name of the interface: contact-information-return-type.interface.ts
+    3. Use /interfaces folder.
+    4. If there are many interfaces, consider dividing them logically into sub-folders.
+3. For "module internal" methods and private methods:
+    1. For 1 or 2 input params, define them in-line
+    2. For 3+ params, define them in-line as destructered object.
+    3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
+4. Format of request bodies received by the 121 Service API and response bodies sent by the 121 Service API:
+    1. Use classes as required. Suffix class name with "Dto".
+    2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
+    3. Use /dtos folder.
+    4. Every DTO and Partial DTO goes into its own file. Name the file according to the name of the DTO.
+    5. If there are many DTOs, consider dividing them logically into sub-folders.
+    6. Input DTOs: start with verb to indicate the related action it is used in, unless the DTO is used in multiple actions, then omit the verb. Example: CreateAddressDto would be used to create an address, UpdateAddressDto to update it. If the DTOs are identical, it will be 1 DTO called AddressDto.
+    7. Output DTOs:
+        1. For sending data in an API response: suffix with "Response".
+        2. Leave the prefix verb in Response DTO: only when used for that single action. If used in multiple actions, then omit the verb. E.g. if we have CreateUserDto and UpdateUserDto and they both return the same User data, then it will be UserResponseDto. If they have different return data, then they would be CreateUserResponseDto and UpdateUserResponseDto.
+    8. All attributes of a DTO are defined as "readonly" => see AI for pros and cons.
+    9. Both for request DTOs and response DTOs: use appropriate decorators.
+5. Format of request and response bodies of externally used APIs, like the Intersolve API:
+    1. Use interfaces.
+    2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
+    3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
+6. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
+    1. Example: In the "old" IntersolveVisa Module (partial) DTOs for formatting responses from Intersolve are used also to shape the response sent by the 121 Service. If then Intersolve's API changes, this forces us to change our API as well. Or to then split it up. IMO this sharing makes the code more complex and is a less clean separation of concerns.
+
+
+
+
 
 ### B. API Design
 
@@ -73,44 +114,6 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 - Base folder names of a Module are plural. For example: src/programs/
 
 
-
-### D. Services
-
-#### Practical module guidelines
-- Use interfaces for complex input of public functions in exported services (=shared between modules).
-  - Use a "Params" suffix.
-  - In case the interface contains complex type properties of itself, then define these in-line, unless they are re-used across multiple interfaces. e.g. ContactInformation. If the partial is also used on its own, then add the "Params" suffix.
-  - Name the file according to the name of the interface: contact-information-params.interface.ts
-  - Use /interfaces folder.
-  - If there are many interfaces, consider dividing them logically into sub-folders.
-- Use interfaces for complex return types of public functions in exported services (=shared between modules).
-  - Use "ReturnType" suffix.
-  - Name the file according to the name of the interface: contact-information-return-type.interface.ts
-  - Use /interfaces folder.
-  - If there are many interfaces, consider dividing them logically into sub-folders.
-- For "module internal" methods and private methods:
-  - For 1 or 2 input params, define them in-line
-  - For 3+ params, define them in-line as destructered object.
-  - Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
-- Format of request bodies received by the 121 Service API and response bodies sent by the 121 Service API:
-  - Use classes as required. Suffix class name with "Dto".
-  - In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
-  - Use /dtos folder.
-  - Every DTO and Partial DTO goes into its own file. Name the file according to the name of the DTO.
-  - If there are many DTOs, consider dividing them logically into sub-folders.
-  - Input DTOs: start with verb to indicate the related action it is used in, unless the DTO is used in multiple actions, then omit the verb. 
-  Example: CreateAddressDto would be used to create an address, UpdateAddressDto to update it. If the DTOs are identical, it will be 1 DTO called AddressDto.
-  - Output DTOs:
-    - For sending data in an API response: suffix with "Response".
-    - Leave the prefix verb in Response DTO: only when used for that single action. If used in multiple actions, then omit the verb. E.g. if we have CreateUserDto and UpdateUserDto and they both return the same User data, then it will be UserResponseDto. If they have different return data, then they would be CreateUserResponseDto and UpdateUserResponseDto.
-    - All attributes of a DTO are defined as "readonly" => see AI for pros and cons.
-    - Both for request DTOs and response DTOs: use appropriate decorators.
-- Format of request and response bodies of externally used APIs, like the Intersolve API:
-  - Use interfaces.
-  - Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
-  - Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
-- Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
-  - Example: In the "old" IntersolveVisa Module (partial) DTOs for formatting responses from Intersolve are used also to shape the response sent by the 121 Service. If then Intersolve's API changes, this forces us to change our API as well. Or to then split it up. IMO this sharing makes the code more complex and is a less clean separation of concerns.
 
 
 ## 121 Portal
