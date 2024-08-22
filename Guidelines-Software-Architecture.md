@@ -2,7 +2,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 ## 121 Service
 
-### Encapsulation guidelines
+### A. Encapsulation
 
 - We keep datamodel loosely coupled (3e normalform)
   - We don't want to move to microservices for now
@@ -20,7 +20,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
   - ~~no general guidelines, but should be used sparsely. check case-by-case if it's really needed~~
 
 
-### API-design guidelines:
+### B. API Design
 
 - Organize API around entities and not use cases
 - Apply proper HTTP methods:
@@ -38,7 +38,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 - Improve documentation in separate PBI: #18132
 
 
-### Naming guidelines
+### C. Naming
 
 - Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
 - Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
@@ -47,7 +47,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 
 
-### 121 Service Guidelines
+### D. Services
 
 - Every Service has a single and clearly defined responsibility.
 - All database interactions are in Repositories.
@@ -64,7 +64,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 - Use interfaces to define data structures in the 121 Service instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities).
 - Add suffix "orThrow" to each method where you deliberately throw an error.
 
-### NestJS module guidelines
+### E. NestJS Module Dependency Structure and Hierarchy
 
 - **Single Responsibility Principle (SRP)**: Each module should have a single responsibility or purpose. This makes your code base more modular and easier to maintain.
 - **Minimal Coupling**: Modules should be loosely coupled to promote re-usability and easier testing. Avoid tight coupling between modules, as it can lead to dependencies that are difficult to manage.
@@ -119,7 +119,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 ## 121 Portal
 
-#### File / Folder structure
+### A. File / Folder structure
 
 This is our desired file & folder structure:
 
