@@ -18,8 +18,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 6. **Avoid Circular Dependencies**: Circular dependencies can lead to runtime errors and make the codebase difficult to understand. Keep an eye on module dependencies to avoid circular references.
 
 
-
-### C. NestJS Module Implementation
+### B. NestJS Module Implementation
 
 1. Every Module has a single and clearly defined responsibility.
 2. All database interactions are in Repositories.
@@ -34,7 +33,8 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     2. The above also applies for repositories
     3. This way there is no need to import entities in other modules 
 
-### D. Function signatures in Services
+
+### C. Function signatures in Services
 
 1. Use interfaces for complex input of public functions in exported services (=shared between modules).
     1. Use a "Params" suffix.
@@ -52,7 +52,8 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     2. For 3+ params, define them in-line as destructered object.
     3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
 
-### 121 Service API Request and Response Bodies
+
+### D. 121 Service API Request and Response Bodies
 
 1. Use classes as required by NestJS. Suffix class name with "Dto".
 2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
@@ -66,14 +67,15 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 8. All attributes of a DTO are defined as "readonly" => see AI for pros and cons.
 9. Both for request DTOs and response DTOs: use appropriate decorators.
 
-### Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
+
+### E. Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
 1. Use interfaces.
 2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
 3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
 4. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
 
 
-### B. API Design
+### F. API Design
 
 1. Organize API around entities and not use cases
 2. Apply proper HTTP methods:
@@ -91,7 +93,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 7. Improve documentation in separate PBI: #18132
 
 
-### C. Naming
+### G. Naming
 
 1. Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
 2. Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
@@ -99,7 +101,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 4. Base folder names of a Module are plural. For example: src/programs/
 
 
-### B. Data Model and Entities
+### H. Data Model and Entities
 
 1. Use 3NF: 3rd Normal Form. Reference: https://en.wikipedia.org/wiki/Third_normal_form
 2. An Entity is defined in and "belongs to" a NestJS Module.
@@ -117,7 +119,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 ## 121 Portal
 
-### A. File / Folder structure
+### File / Folder structure
 
 This is our desired file & folder structure:
 
