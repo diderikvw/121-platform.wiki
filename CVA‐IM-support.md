@@ -168,6 +168,9 @@ Tips:
     - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
 - What are the distribution frequencies I can use?
   - _Add answer_
+- Program Questions
+  - answerType must be one of the following values: numeric, dropdown, tel, text, date
+  - questionType must be one of the following values: standard, custom
 
 ## Configuration of program
 - _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
