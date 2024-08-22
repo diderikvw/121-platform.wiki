@@ -37,3 +37,17 @@ To configure brand code use the API call `POST /api/programs/{programId}/fsp-con
 }
 ```
 
+# Configure Funding Token Code
+To configure and transmit the funding token code from the 121 application to Intersolve Visa, you can configure it through the FSP configuration. We retrieve this code based on the specific program requirements and send it to Intersolve accordingly.
+
+### How to configure funding token code by program
+To configure the funding token code use the API call `POST /api/programs/{programId}/fsp-configuration` with following payload as body to configure it for specific program:
+
+```
+{
+  "fspId": 4,
+  "name": "fundingTokenCode",
+  "value": "6000000000000000001"
+}
+```
+
