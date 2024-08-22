@@ -89,7 +89,6 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     4. Limit to 2 levels in naming ("/noun/id/noun/id") > figure out how this works in practice
 5. Limit response to 2 levels deep (so relation of a relation is still OK)
 6. Use same endpoint with query-parameter for response format options (e.g. export vs json for PA-table)
-7. Improve documentation in separate PBI: #18132
 
 
 ### G. Naming
