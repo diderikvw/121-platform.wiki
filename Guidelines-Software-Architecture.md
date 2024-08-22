@@ -18,14 +18,14 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 - **Avoid Circular Dependencies**: Circular dependencies can lead to runtime errors and make the codebase difficult to understand. Keep an eye on module dependencies to avoid circular references.
 
 
+### B. Data Model and Entities
 
-### A. Encapsulation
-
-- We keep datamodel loosely coupled (3e normalform)
-  - We don't want to move to microservices for now
-- Each entity can only be created/updated/deleted within 1 module
-  - Reading entities from other modules is allowed
-  - But keep this limited with clear reasoning per entity (evaluate current list of imported entities)
+1. Use 3NF: 3rd Normal Form. Reference: https://en.wikipedia.org/wiki/Third_normal_form
+2. An Entity is defined in and "belongs to" a NestJS Module.
+3. Only this NestJS Module and NestJS Modules that depend on this NestJS Module use (import) the Entity class. In other words: Entity dependency follows (/is same as) NestJS Module dependency.
+4. All data access is done via Repositories, which also is defined in and belongs to this NestJS Module.
+5. An Entity can only be created, updated and deleted within this NestJS Module.
+6. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
 - Put static function that are used in multiple places in the code in separate 'utils' module:
   - https://stackoverflow.com/a/40547841
 - When a service is needed from another module:
