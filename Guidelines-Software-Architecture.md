@@ -25,10 +25,9 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 3. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
 4. Functions do not accept or return Entities.
 5. Enums: each enum in own file. 1 file = 1 enum.
-6. Use interfaces to define data structures for function signatures instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities). Each Interface in its own file.
-7. Add suffix "orThrow" to each method where you deliberately throw an error.
-8. Put static function that are used in multiple places in the code in separate 'utils' module. Reference: https://stackoverflow.com/a/40547841
-9. When a service is needed from another module:
+6. Add suffix "orThrow" to each method where you deliberately throw an error.
+7. Put static function that are used in multiple places in the code in separate 'utils' module. Reference: https://stackoverflow.com/a/40547841
+8. When a service is needed from another module:
     1. Import the full module under 'modules', not just the service under 'providers'
     2. The above also applies for repositories
     3. This way there is no need to import entities in other modules 
