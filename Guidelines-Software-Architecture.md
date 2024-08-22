@@ -26,16 +26,26 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 4. All data access is done via Repositories, which also is defined in and belongs to this NestJS Module.
 5. An Entity can only be created, updated and deleted within this NestJS Module.
 6. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
-- Put static function that are used in multiple places in the code in separate 'utils' module:
-  - https://stackoverflow.com/a/40547841
-- When a service is needed from another module:
-  - Import the full module under 'modules', not just the service under 'providers'
-  - The above also applies for repositories
-    - This way there is no need to import entities in other modules 
-- ~~When to import entities from other modules:~~
-  - ~~do not import entities from another module if you are gonna use it to create/update/delete the entity~~
-  - ~~no general guidelines, but should be used sparsely. check case-by-case if it's really needed~~
+7. Properties in entities and DTOs should
+    1. not use `JSON` as their TS type
+    2. include `| null` as part of their TS type when they are `nullable: true`
+8. In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
+9. Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
 
+
+### C. NestJS Module Implementation
+1. Every Module has a single and clearly defined responsibility.
+2. All database interactions are in Repositories.
+3. A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
+4. Functions do not accept or return Entities.
+5. Enums: each enum in own file. 1 file = 1 enum.
+6. Use interfaces to define data structures for function signatures instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities).
+7. Add suffix "orThrow" to each method where you deliberately throw an error.
+8. Put static function that are used in multiple places in the code in separate 'utils' module. Reference: https://stackoverflow.com/a/40547841
+9. When a service is needed from another module:
+    1. Import the full module under 'modules', not just the service under 'providers'
+    2. The above also applies for repositories
+    3. This way there is no need to import entities in other modules 
 
 ### B. API Design
 
@@ -65,21 +75,6 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 
 
 ### D. Services
-
-- Every Service has a single and clearly defined responsibility.
-- All database interactions are in Repositories.
-- A NestJS Module only uses Repositories that belong to their own and Modules lower in the NestJS Module Hierarchy.
-- Functions only accept and return DTOs and not Entities.
-- Properties in entities and DTOs should
-  - not use `JSON` as their TS type
-  - include `| null` as part of their TS type when they are `nullable: true`
-- In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
-- An instance of a DTO, an Entity, a Service, ... has the name of the class, starting with a small letter. For example: const createCustomer : CreateCustomer {...}
-  - Use the full name, not an abbreviation. So intersolveCustomerRepository and not customerRepo, and financialServiceProviderService and not fspService.
-- Enums: each enum in own file. 1 file = 1 enum.
-- Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
-- Use interfaces to define data structures in the 121 Service instead of classes. Except when classes are required for NestJS (DTOs that relate to the Swagger API) and TypeORM (Entities).
-- Add suffix "orThrow" to each method where you deliberately throw an error.
 
 #### Practical module guidelines
 - Use interfaces for complex input of public functions in exported services (=shared between modules).
