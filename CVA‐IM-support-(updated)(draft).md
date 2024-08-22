@@ -30,8 +30,8 @@ The 121 product can benefit from support from the CVA-IM team in several key are
   - Access all 121 instances through the [121 Status Page](https://status.121.global/), where you can also find a demo instance.
 
 - **Navigation:**
-  - **Portal Access:** Use the "Portal | vx" link at the bottom right of the page.
-  - **API Endpoint Access:** Use the "121-service | vx" link at the top right of the page.
+  - **Portal Access:** Use the `Portal | vx` link at the bottom right of the page.
+  - **API Endpoint Access:** Use the `121-service | vx` link at the top right of the page.
 
 ## 121 API Endpoints
 
