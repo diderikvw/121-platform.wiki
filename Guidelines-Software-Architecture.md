@@ -18,20 +18,6 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 6. **Avoid Circular Dependencies**: Circular dependencies can lead to runtime errors and make the codebase difficult to understand. Keep an eye on module dependencies to avoid circular references.
 
 
-### B. Data Model and Entities
-
-1. Use 3NF: 3rd Normal Form. Reference: https://en.wikipedia.org/wiki/Third_normal_form
-2. An Entity is defined in and "belongs to" a NestJS Module.
-3. Only this NestJS Module and NestJS Modules that depend on this NestJS Module use (import) the Entity class. In other words: Entity dependency follows (/is same as) NestJS Module dependency.
-4. All data access is done via Repositories, which also is defined in and belongs to this NestJS Module.
-5. An Entity can only be created, updated and deleted within this NestJS Module.
-6. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
-7. Properties in entities and DTOs should
-    1. not use `JSON` as their TS type
-    2. include `| null` as part of their TS type when they are `nullable: true`
-8. In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
-9. Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
-
 
 ### C. NestJS Module Implementation
 
@@ -112,6 +98,20 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 3. Class names are singular for Entities and Repositories. For example: ProgramEntity, with file name: program.entity.ts. And: FinancialServiceProviderRepository, with file name: financial-service-provider.repository.ts.
 4. Base folder names of a Module are plural. For example: src/programs/
 
+
+### B. Data Model and Entities
+
+1. Use 3NF: 3rd Normal Form. Reference: https://en.wikipedia.org/wiki/Third_normal_form
+2. An Entity is defined in and "belongs to" a NestJS Module.
+3. Only this NestJS Module and NestJS Modules that depend on this NestJS Module use (import) the Entity class. In other words: Entity dependency follows (/is same as) NestJS Module dependency.
+4. All data access is done via Repositories, which also is defined in and belongs to this NestJS Module.
+5. An Entity can only be created, updated and deleted within this NestJS Module.
+6. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
+7. Properties in entities and DTOs should
+    1. not use `JSON` as their TS type
+    2. include `| null` as part of their TS type when they are `nullable: true`
+8. In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
+9. Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
 
 
 
