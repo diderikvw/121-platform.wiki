@@ -46,11 +46,12 @@ The 121 product can benefit from support from the CVA-IM team in several key are
   - Input required data fields or request body, as indicated.
   - Click "Execute" and review the response:
     - **Response Codes:** 
-      - Informational (100 – 199)
-      - Successful (200 – 299)
-      - Redirection (300 – 399)
-      - Client Error (400 – 499)
-      - Server Error (500 – 599)
+    - [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
+    - [Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (200 – 299)
+    - [Redirection messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#redirection_messages) (300 – 399)
+    - [Client error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses) (400 – 499)
+    - [Server error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#server_error_responses) (500 – 599)
+    - Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
     - **Response Body:** Contains detailed information depending on the endpoint used.
 
 ### HTTP Request Methods Used by 121 API Endpoints
