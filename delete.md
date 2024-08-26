@@ -1,17 +1,29 @@
 <details>
   <summary>Objective</summary>
   
-  ### Implementation Support
-  - **Configuration:** Assistance with configuring programs, users, Kobo-Connect, etc.
-    - Provide feedback and suggest improvements for Kobo forms.
-  - **Training and Demos:** Conduct training sessions and product demonstrations.
+  <details>
+    <summary>Implementation Support</summary>
+    
+    - **Configuration:** Assistance with configuring programs, users, Kobo-Connect, etc.
+      - Provide feedback and suggest improvements for Kobo forms.
+    - **Training and Demos:** Conduct training sessions and product demonstrations.
+    
+  </details>
 
-  ### Development of Additional Features
-  - **Light Development:** Contribute to developing additional features such as the EspoCRM-121 extension.
+  <details>
+    <summary>Development of Additional Features</summary>
+    
+    - **Light Development:** Contribute to developing additional features such as the EspoCRM-121 extension.
+    
+  </details>
 
-  ### Product Improvement
-  - Leverage knowledge from CVA implementations to enhance the 121 product.
-
+  <details>
+    <summary>Product Improvement</summary>
+    
+    - Leverage knowledge from CVA implementations to enhance the 121 product.
+    
+  </details>
+  
 </details>
 
 <details>
