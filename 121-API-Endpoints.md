@@ -29,7 +29,7 @@
 ### Highlighted 121 API Endpoints
 
 <details>
-  <summary># Objective</summary>
+  <summary style="font-size: 1.5em; font-weight: bold;">Objective</summary>
   
   ### Implementation Support
   - **Configuration:** Assistance with configuring programs, users, Kobo-Connect, etc.
