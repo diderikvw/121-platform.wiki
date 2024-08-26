@@ -1,4 +1,4 @@
-### Using 121 API Endpoints
+## Using 121 API Endpoints
 
 - **Authentication:**
   - Log in as an admin before using API endpoints. This can be done via the `POST/api/users/login` endpoint with credentials from Bitwarden.
@@ -26,7 +26,7 @@
 - `DELETE` Remove the specified resource.
 
 
-### Highlighted 121 API Endpoints used by Cash-IM
+# Highlighted 121 API Endpoints used by Cash-IM
 
 Important!:- To get the id of the program, go to the program in the portal and check the url, e.g., `https://portal.demo.121.global/program/[id]/payment`
 
