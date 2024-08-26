@@ -66,9 +66,9 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 
 #### Financial Service Providers
 
-- **GET /api/financial-service-providers:** Retrieve all Financial Service Providers.
-- **GET /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions:** Get Intersolve voucher instructions image for use in WhatsApp messages via Twilio.
-- **POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions:** Upload Intersolve voucher instructions image.
+- `GET/api/financial-service-providers:` Retrieve all Financial Service Providers.
+- `GET/api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions:` Get Intersolve voucher instructions image for use in WhatsApp messages via Twilio.
+- `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions:` Upload Intersolve voucher instructions image.
 
 #### Instance Management
 
