@@ -38,7 +38,7 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 ### Using 121 API Endpoints
 
 - **Authentication:**
-  - Log in as an admin before using API endpoints. This can be done via the 'POST/api/users/login' endpoint with credentials from Bitwarden.
+  - Log in as an admin before using API endpoints. This can be done via the `POST/api/users/login` endpoint with credentials from Bitwarden.
 
 - **Execution Process:**
   - Click on the desired API endpoint.
