@@ -43,7 +43,7 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 - **Execution Process:**
 1. Click on the desired API endpoint.
 2. Select `Try it out`
-3. Input required data fields or request body, as indicated.
+3. Input required data fields as indicated, you may use the default input in the request body as an example.
 4. Click `Execute` and review the response:
     - **Response Codes:** 
     - [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
@@ -56,11 +56,11 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 
 ### HTTP Request Methods Used by 121 API Endpoints
 
-- **GET:** Retrieve data from a specified resource.
-- **POST:** Submit an entity to a specified resource, potentially altering the server's state.
-- **PATCH:** Apply partial modifications to a resource.
-- **PUT:** Replace all current representations of the target resource with the request payload.
-- **DELETE:** Remove the specified resource.
+- `GET` Retrieve data from a specified resource.
+- `POST` Submit an entity to a specified resource, potentially altering the server's state.
+- `PATCH` Apply partial modifications to a resource.
+- `PUT` Replace all current representations of the target resource with the request payload.
+- `DELETE` Remove the specified resource.
 
 ### Highlight of Frequently Used 121 API Endpoints
 
