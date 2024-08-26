@@ -28,27 +28,93 @@
 
 ### Highlighted 121 API Endpoints
 
-<style>
-  .objective-title {
-    font-size: 1.5em;
-    font-weight: bold;
-  }
-</style>
+
+### This part will highlight some API endpoints that have been used as CVA-IM support
+
+Tips:
+- To get the id of the program, go to the program in the portal and check the url, e.g., `https://portal.demo.121.global/program/[id]/payment`
 
 <details>
-  <summary class="objective-title">Objective</summary>
+  <summary>financial-service-providers</summary>
   
-  ### Implementation Support
-  - **Configuration:** Assistance with configuring programs, users, Kobo-Connect, etc.
-    - Provide feedback and suggest improvements for Kobo forms.
-  - **Training and Demos:** Conduct training sessions and product demonstrations.
-
-  ### Development of Additional Features
-  - **Light Development:** Contribute to developing additional features such as the EspoCRM-121 extension.
-
-  ### Product Improvement
-  - Leverage knowledge from CVA implementations to enhance the 121 product.
+  - `GET /api/financial-service-providers` - Get all Financial Service Providers
 
 </details>
+
+<details>
+  <summary>financial-service-providers/intersolve-voucher</summary>
+  
+  - `GET /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Get Intersolve voucher instructions image - used by Twilio to include in Whatsapp message
+  - `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Post Intersolve voucher instructions image
+
+</details>
+
+<details>
+  <summary>instance</summary>
+  
+  - `POST /api/scripts/reset` - Reset instance database
+    - _Explanation of seed scripts and other inputs_
+
+</details>
+
+<details>
+  <summary>notifications</summary>
+  
+  - `GET /api/notifications/{programId}/message-templates` - Get all message templates per program
+  - `POST /api/notifications/{programId}/message-templates` - Create message template
+  - `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally language
+  - `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template
+
+</details>
+
+<details>
+  <summary>programs</summary>
+  
+  - `POST /api/programs` - Create a program
+    - _Explanation of creation from Kobo_
+  - `GET /api/programs/{programId}` - Get program by id
+  - `DELETE /api/programs/{programId}` - Delete program and all related data
+  - `PATCH /api/programs/{programId}` - Update program
+  - `GET /api/programs/{programId}/fsp-configuration` - Get all ProgramFspConfigurationEntity for a specific program
+  - `POST /api/programs/{programId}/fsp-configuration` - Create ProgramFspConfigurationEntity for a program
+  - `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` - Update ProgramFsPConfigurationEntity
+  - `POST /api/programs/{programId}/program-questions` - Create program question
+  - `PATCH /api/programs/{programId}/program-questions/{programQuestionId}` - Update program question
+  - `DELETE /api/programs/{programId}/program-questions/{programQuestionId}` - Delete program question and related answers
+
+</details>
+
+<details>
+  <summary>programs/registrations</summary>
+  
+  - `PATCH /api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
+
+</details>
+
+<details>
+  <summary>roles</summary>
+  
+  - `GET /api/roles` - Get all user roles
+  - `POST /api/roles` - Create new user role
+  - `PUT /api/roles/{userRoleId}` - Update existing user role
+  - `DELETE /api/roles/{userRoleId}` - Delete existing user role
+
+</details>
+
+<details>
+  <summary>users</summary>
+  
+  - `GET /api/programs/{programId}/users/search` - Search for user based on username
+  - `POST /api/users` - Sign up new user
+  - `DELETE /api/users/{userId}` - Delete user by userId
+  - `POST /api/users/login` - Log in existing user
+  - `PATCH /api/users/password` - Reset user password without current password
+
+</details>
+
+### Tips
+- Note that for PATCH endpoints you do not need to fill all the fields in the body; you can only give the input on the things you want to change.
+- Some FSPs can be configured per program using the FSP configuration _(only Excel?)_. For more information on how to use the API endpoint with Excel, read the documentation here: https://github.com/global-121/121-platform/wiki/Excel-payment-instructions-FSP
+
 
 [Home Page](./Home) 
