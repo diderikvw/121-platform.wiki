@@ -2,7 +2,7 @@
 
 ## Objective
 
-- [Implementation Support](./Implementation-Support)
+- [Implementation Support](./delete/Implementation-Support)
 - [Development of Additional Features](./Development-of-Additional-Features)
 - [Product Improvement](./Product-Improvement)
 
