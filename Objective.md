@@ -1,4 +1,3 @@
-# Objective
 
 The 121 product can benefit from support from the CVA-IM team in several key areas:
 
