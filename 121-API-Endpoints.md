@@ -25,4 +25,8 @@
 - `PUT` Replace all current representations of the target resource with the request payload.
 - `DELETE` Remove the specified resource.
 
+
+### Highlighted 121 API Endpoints
+
+
 [Home Page](./Home) 
