@@ -1,15 +1,8 @@
-# 121 Product Documentation
+
 
 ## Objective
 
-- [Implementation Support](./delete#objective)
-- [Development of Additional Features](./Development-of-Additional-Features)
-- [Product Improvement](./Product-Improvement)
+- [Objective](./Objective)
+- [Way of Working - CVA-IM Team](./Way-of-Working-CVA-IM-Team)
+- [ Entering and Configuring 121](./Entering and-Configuring 121)
 
-## Way of Working - CVA-IM Team
-
-- [Sprint Structure and Task Management](./Way-of-Working-CVA-IM-Team)
-
-## Entering and Configuring 121
-
-- [Platform Access and Configuration](./Entering-and-Configuring-121)
