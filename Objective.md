@@ -12,4 +12,4 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 - **Product Improvement:**
   - Leverage knowledge from CVA implementations to enhance the 121 product.
 
-[<< Previous: Objective](./Objective) | [Delete](./Delete) | [Next: Development of Additional Features >>](./Development-of-Additional-Features)
+[Back](./Delete) | [Next: way we work >>](./Development-of-Additional-Features)
