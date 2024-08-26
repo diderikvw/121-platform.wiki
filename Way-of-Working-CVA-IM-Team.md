@@ -6,4 +6,4 @@
   - Tasks related to 121 can be tracked on the [CVA-IM board 121](https://github.com/orgs/rodekruis/projects/1/views/29).
   - The 121 Product Owner is responsible for managing the backlog.
 
-[Back](./Delete) |[<< Previous: Objective](./Objective) |[Next: Entering and Configuring 121 >>](./Entering-and-Configuring-121)
+[Main Page: Delete](./Delete) | |[<< Previous: Objective](./Objective) |[Next: Entering and Configuring 121 >>](./Entering-and-Configuring-121)
