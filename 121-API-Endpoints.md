@@ -28,8 +28,15 @@
 
 ### Highlighted 121 API Endpoints
 
+<style>
+  .objective-title {
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+</style>
+
 <details>
-  <summary style="font-size: 1.5em; font-weight: bold;">Objective</summary>
+  <summary class="objective-title">Objective</summary>
   
   ### Implementation Support
   - **Configuration:** Assistance with configuring programs, users, Kobo-Connect, etc.
@@ -43,6 +50,5 @@
   - Leverage knowledge from CVA implementations to enhance the 121 product.
 
 </details>
-
 
 [Home Page](./Home) 
