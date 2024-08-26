@@ -1,0 +1,26 @@
+### Using 121 API Endpoints
+
+- **Authentication:**
+  - Log in as an admin before using API endpoints. This can be done via the `POST/api/users/login` endpoint with credentials from Bitwarden.
+
+- **Execution Process:**
+1. Click on the desired API endpoint.
+2. Select `Try it out`
+3. Input required data fields as indicated, you may use the default input in the request body as an example.
+4. Click `Execute` and review the response:
+    - **Response Codes:** 
+    - [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
+    - [Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (200 – 299)
+    - [Redirection messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#redirection_messages) (300 – 399)
+    - [Client error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses) (400 – 499)
+    - [Server error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#server_error_responses) (500 – 599)
+    - Information from [first Google hit](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+    - **Response Body:** Contains detailed information depending on the endpoint used.
+
+### HTTP Request Methods Used by 121 API Endpoints
+
+- `GET` Retrieve data from a specified resource.
+- `POST` Submit an entity to a specified resource, potentially altering the server's state.
+- `PATCH` Apply partial modifications to a resource.
+- `PUT` Replace all current representations of the target resource with the request payload.
+- `DELETE` Remove the specified resource.
