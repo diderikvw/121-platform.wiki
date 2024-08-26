@@ -76,42 +76,42 @@ The 121 product can benefit from support from the CVA-IM team in several key are
 
 #### Notifications
 
-- `GET /api/notifications/{programId}/message-templates:` Retrieve all message templates for a program.
-- `POST /api/notifications/{programId}/message-templates:` Create a message template.
-- `DELETE /api/notifications/{programId}/message-templates/{type}:` Delete message template(s) by type and optionally by language.
-- `PATCH /api/notifications/{programId}/message-templates/{type}/{language}:` Update message template.
+- `GET/api/notifications/{programId}/message-templates:` Retrieve all message templates for a program.
+- `POST/api/notifications/{programId}/message-templates:` Create a message template.
+- `DELETE/api/notifications/{programId}/message-templates/{type}:` Delete message template(s) by type and optionally by language.
+- `PATCH/api/notifications/{programId}/message-templates/{type}/{language}:` Update message template.
 
 #### Programs
 
-- `POST /api/programs` Create a new program. _Details on Kobo creation to follow._
-- `GET /api/programs/{programId}` Retrieve program details by ID.
-- `DELETE /api/programs/{programId}` Delete a program and all related data.
-- `PATCH /api/programs/{programId}` Update program details.
-- `GET /api/programs/{programId}/fsp-configuration` Retrieve all ProgramFspConfigurationEntity for a specific program.
-- `POST /api/programs/{programId}/fsp-configuration` Create a ProgramFspConfigurationEntity for a program.
-- `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` Update ProgramFspConfigurationEntity.
-- `POST /api/programs/{programId}/program-questions` Create program questions.
-- `PATCH /api/programs/{programId}/program-questions/{programQuestionId}` Update a program question.
-- `DELETE /api/programs/{programId}/program-questions/{programQuestionId}` Delete a program question and associated answers.
+- `POST/api/programs` Create a new program. _Details on Kobo creation to follow._
+- `GET/api/programs/{programId}` Retrieve program details by ID.
+- `DELETE/api/programs/{programId}` Delete a program and all related data.
+- `PATCH/api/programs/{programId}` Update program details.
+- `GET/api/programs/{programId}/fsp-configuration` Retrieve all ProgramFspConfigurationEntity for a specific program.
+- `POST/api/programs/{programId}/fsp-configuration` Create a ProgramFspConfigurationEntity for a program.
+- `PUT/api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` Update ProgramFspConfigurationEntity.
+- `POST/api/programs/{programId}/program-questions` Create program questions.
+- `PATCH/api/programs/{programId}/program-questions/{programQuestionId}` Update a program question.
+- `DELETE/api/programs/{programId}/program-questions/{programQuestionId}` Delete a program question and associated answers.
 
 #### Program Registrations
 
-- `PATCH /api/programs/{programId}/registrations` Bulk update registrations via a CSV file.
+- `PATCH/api/programs/{programId}/registrations` Bulk update registrations via a CSV file.
 
 #### Roles Management
 
-- `GET /api/roles` Retrieve all user roles.
-- `POST /api/roles` Create a new user role.
-- `PUT /api/roles/{userRoleId}` Update an existing user role.
-- `DELETE /api/roles/{userRoleId}` Delete a user role.
+- `GET/api/roles` Retrieve all user roles.
+- `POST/api/roles` Create a new user role.
+- `PUT/api/roles/{userRoleId}` Update an existing user role.
+- `DELETE/api/roles/{userRoleId}` Delete a user role.
 
 #### Users
 
-- `GET /api/programs/{programId}/users/search` Search for a user based on their username.
-- `POST /api/users` Register a new user.
-- `DELETE /api/users/{userId}` Delete a user by their user ID.
-- `POST /api/users/login` Log in an existing user.
-- `PATCH /api/users/password` Reset a user password without needing the current password.
+- `GET/api/programs/{programId}/users/search` Search for a user based on their username.
+- `POST/api/users` Register a new user.
+- `DELETE/api/users/{userId}` Delete a user by their user ID.
+- `POST/api/users/login` Log in an existing user.
+- `PATCH/api/users/password` Reset a user password without needing the current password.
 
 ### Additional Tips
 
