@@ -24,3 +24,5 @@
 - `PATCH` Apply partial modifications to a resource.
 - `PUT` Replace all current representations of the target resource with the request payload.
 - `DELETE` Remove the specified resource.
+
+[Home Page](./Home) 
