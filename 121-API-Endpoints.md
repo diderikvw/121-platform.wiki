@@ -1,4 +1,4 @@
-## Using 121 API Endpoints
+# Using 121 API Endpoints
 
 - **Authentication:**
   - Log in as an admin before using API endpoints. This can be done via the `POST/api/users/login` endpoint with credentials from Bitwarden.
