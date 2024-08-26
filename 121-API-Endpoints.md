@@ -26,13 +26,9 @@
 - `DELETE` Remove the specified resource.
 
 
-### Highlighted 121 API Endpoints
+### Highlighted 121 API Endpoints used by Cash-IM
 
-
-### This part will highlight some API endpoints that have been used as CVA-IM support
-
-Tips:
-- To get the id of the program, go to the program in the portal and check the url, e.g., `https://portal.demo.121.global/program/[id]/payment`
+Important!:- To get the id of the program, go to the program in the portal and check the url, e.g., `https://portal.demo.121.global/program/[id]/payment`
 
 <details>
   <summary>financial-service-providers</summary>
@@ -44,71 +40,71 @@ Tips:
 <details>
   <summary>financial-service-providers/intersolve-voucher</summary>
   
-  - `GET /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Get Intersolve voucher instructions image - used by Twilio to include in Whatsapp message
-  - `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Post Intersolve voucher instructions image
+- `GET/api/financial-service-providers` Retrieve all Financial Service Providers.
+- `GET/api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` Get Intersolve voucher instructions image for use in WhatsApp messages via Twilio.
+- `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` Upload Intersolve voucher instructions image.
 
 </details>
 
 <details>
   <summary>instance</summary>
   
-  - `POST /api/scripts/reset` - Reset instance database
-    - _Explanation of seed scripts and other inputs_
+
+- `POST /api/scripts/reset` Reset the instance database. _Details about seed scripts and other inputs to follow._
 
 </details>
 
 <details>
   <summary>notifications</summary>
-  
-  - `GET /api/notifications/{programId}/message-templates` - Get all message templates per program
-  - `POST /api/notifications/{programId}/message-templates` - Create message template
-  - `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally language
-  - `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template
+
+- `GET/api/notifications/{programId}/message-templates:` Retrieve all message templates for a program.
+- `POST/api/notifications/{programId}/message-templates:` Create a message template.
+- `DELETE/api/notifications/{programId}/message-templates/{type}:` Delete message template(s) by type and optionally by language.
+- `PATCH/api/notifications/{programId}/message-templates/{type}/{language}:` Update message template.
 
 </details>
 
 <details>
   <summary>programs</summary>
   
-  - `POST /api/programs` - Create a program
-    - _Explanation of creation from Kobo_
-  - `GET /api/programs/{programId}` - Get program by id
-  - `DELETE /api/programs/{programId}` - Delete program and all related data
-  - `PATCH /api/programs/{programId}` - Update program
-  - `GET /api/programs/{programId}/fsp-configuration` - Get all ProgramFspConfigurationEntity for a specific program
-  - `POST /api/programs/{programId}/fsp-configuration` - Create ProgramFspConfigurationEntity for a program
-  - `PUT /api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` - Update ProgramFsPConfigurationEntity
-  - `POST /api/programs/{programId}/program-questions` - Create program question
-  - `PATCH /api/programs/{programId}/program-questions/{programQuestionId}` - Update program question
-  - `DELETE /api/programs/{programId}/program-questions/{programQuestionId}` - Delete program question and related answers
+- `POST/api/programs` Create a new program. _Details on Kobo creation to follow._
+- `GET/api/programs/{programId}` Retrieve program details by ID.
+- `DELETE/api/programs/{programId}` Delete a program and all related data.
+- `PATCH/api/programs/{programId}` Update program details.
+- `GET/api/programs/{programId}/fsp-configuration` Retrieve all ProgramFspConfigurationEntity for a specific program.
+- `POST/api/programs/{programId}/fsp-configuration` Create a ProgramFspConfigurationEntity for a program.
+- `PUT/api/programs/{programId}/fsp-configuration/{programFspConfigurationId}` Update ProgramFspConfigurationEntity.
+- `POST/api/programs/{programId}/program-questions` Create program questions.
+- `PATCH/api/programs/{programId}/program-questions/{programQuestionId}` Update a program question.
+- `DELETE/api/programs/{programId}/program-questions/{programQuestionId}` Delete a program question and associated answers.
 
 </details>
 
 <details>
   <summary>programs/registrations</summary>
   
-  - `PATCH /api/programs/{programId}/registrations` - Bulk update registrations using a CSV file
+- `PATCH/api/programs/{programId}/registrations` Bulk update registrations via a CSV file.
 
 </details>
 
 <details>
   <summary>roles</summary>
   
-  - `GET /api/roles` - Get all user roles
-  - `POST /api/roles` - Create new user role
-  - `PUT /api/roles/{userRoleId}` - Update existing user role
-  - `DELETE /api/roles/{userRoleId}` - Delete existing user role
+- `GET/api/roles` Retrieve all user roles.
+- `POST/api/roles` Create a new user role.
+- `PUT/api/roles/{userRoleId}` Update an existing user role.
+- `DELETE/api/roles/{userRoleId}` Delete a user role.
 
 </details>
 
 <details>
   <summary>users</summary>
   
-  - `GET /api/programs/{programId}/users/search` - Search for user based on username
-  - `POST /api/users` - Sign up new user
-  - `DELETE /api/users/{userId}` - Delete user by userId
-  - `POST /api/users/login` - Log in existing user
-  - `PATCH /api/users/password` - Reset user password without current password
+- `GET/api/programs/{programId}/users/search` Search for a user based on their username.
+- `POST/api/users` Register a new user.
+- `DELETE/api/users/{userId}` Delete a user by their user ID.
+- `POST/api/users/login` Log in an existing user.
+- `PATCH/api/users/password` Reset a user password without needing the current password.
 
 </details>
 
