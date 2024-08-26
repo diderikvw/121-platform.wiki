@@ -41,10 +41,10 @@ The 121 product can benefit from support from the CVA-IM team in several key are
   - Log in as an admin before using API endpoints. This can be done via the `POST/api/users/login` endpoint with credentials from Bitwarden.
 
 - **Execution Process:**
-   1- Click on the desired API endpoint.
-   2- Select `Try it out`
-   3- Input required data fields or request body, as indicated.
-   4- Click `Execute` and review the response:
+   1)- Click on the desired API endpoint.
+   2)- Select `Try it out`
+   3)- Input required data fields or request body, as indicated.
+   4)- Click `Execute` and review the response:
     - **Response Codes:** 
     - [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
     - [Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (200 – 299)
