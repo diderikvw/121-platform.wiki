@@ -16,6 +16,7 @@ Translation:
 
 Authentication and authorization:
 - [[Roles and Permissions]]
+- [[Organization admin access]]
 - [[Registration scope]]
 - [[Single Sign-On]]
 
