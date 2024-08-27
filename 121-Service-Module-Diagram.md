@@ -21,14 +21,22 @@ Note that the ActionModule and UserModule are omitted from the diagram, because 
 ```mermaid
 graph LR
   CronjobModule-->ExchangeRateModule
+  ExchangeRateModule-->UserModule
+  UserModule-->EmailsModule
+  MessageTemplateModule-->UserModule
   MessageTemplateModule-->ProgramAttributesModule
   ProgramModule-->ActionsModule
-  ProgramModule-->FspModule
+  ActionsModule-->UserModule
+  ProgramModule-->UserModule
+  ProgramModule-->FinancialServiceProvidersModule
+  FinancialServiceProvidersModule-->UserModule
   ProgramModule-->LookupModule
   ProgramModule-->ProgramAttributesModule
   ProgramModule-->KoboConnectModule
+  OrganizationModule-->UserModule
   MessageModule-->WhatsappModule
   WhatsappModule-->ImageCodeModule
+  WhatsappModule-->UserModule
   WhatsappModule-->MessageTemplateModule
   MessageModule-->SmsModule
   MessageModule-->QueueMessageModule
@@ -36,13 +44,16 @@ graph LR
   QueueMessageModule-->RegistrationDataModule
   MessageModule-->IntersolveVoucherModule
   IntersolveVoucherModule-->ImageCodeModule
+  IntersolveVoucherModule-->UserModule
   IntersolveVoucherModule-->TransactionsModule
+  TransactionsModule-->UserModule
   TransactionsModule-->ActionsModule
   TransactionsModule-->QueueMessageModule
   TransactionsModule-->MessageTemplateModule
   TransactionsModule-->RegistrationUtilsModule
   RegistrationUtilsModule-->RegistrationDataModule
   TransactionsModule-->EventsModule
+  EventsModule-->UserModule
   IntersolveVoucherModule-->QueueMessageModule
   IntersolveVoucherModule-->MessageTemplateModule
   IntersolveVoucherModule-->RegistrationDataModule
@@ -50,13 +61,16 @@ graph LR
   IntersolveVoucherModule-->RedisModule
   MessageModule-->MessageTemplateModule
   MessageModule-->ProgramModule
+  MetricsModule-->UserModule
   MetricsModule-->RegistrationsModule
+  RegistrationsModule-->UserModule
   RegistrationsModule-->LookupModule
   RegistrationsModule-->ActionsModule
   RegistrationsModule-->ProgramModule
-  RegistrationsModule-->FspModule
+  RegistrationsModule-->FinancialServiceProvidersModule
   RegistrationsModule-->QueueMessageModule
   RegistrationsModule-->IntersolveVisaModule
+  IntersolveVisaModule-->UserModule
   IntersolveVisaModule-->TransactionsModule
   IntersolveVisaModule-->QueueMessageModule
   IntersolveVisaModule-->RegistrationDataModule
@@ -67,28 +81,18 @@ graph LR
   RegistrationsModule-->QueueRegistrationUpdateModule
   MetricsModule-->ActionsModule
   MetricsModule-->PaymentsModule
+  PaymentsModule-->UserModule
   PaymentsModule-->ActionsModule
   PaymentsModule-->IntersolveVoucherModule
   PaymentsModule-->IntersolveVisaModule
-  PaymentsModule-->IntersolveJumboModule
-  IntersolveJumboModule-->TransactionsModule
-  IntersolveJumboModule-->RegistrationDataModule
-  PaymentsModule-->AfricasTalkingModule
-  AfricasTalkingModule-->TransactionsModule
-  PaymentsModule-->BelcashModule
-  BelcashModule-->TransactionsModule
   PaymentsModule-->TransactionsModule
-  PaymentsModule-->BobFinanceModule
-  BobFinanceModule-->TransactionsModule
-  BobFinanceModule-->RegistrationDataModule
-  PaymentsModule-->UkrPoshtaModule
-  UkrPoshtaModule-->TransactionsModule
-  UkrPoshtaModule-->RegistrationDataModule
   PaymentsModule-->VodacashModule
+  VodacashModule-->UserModule
   VodacashModule-->TransactionsModule
   VodacashModule-->RegistrationDataModule
   VodacashModule-->RegistrationsModule
   PaymentsModule-->SafaricomModule
+  SafaricomModule-->UserModule
   SafaricomModule-->TransactionsModule
   SafaricomModule-->RedisModule
   PaymentsModule-->ExcelModule
@@ -96,6 +100,7 @@ graph LR
   ExcelModule-->RegistrationsModule
   PaymentsModule-->CommercialBankEthiopiaModule
   CommercialBankEthiopiaModule-->TransactionsModule
+  CommercialBankEthiopiaModule-->UserModule
   CommercialBankEthiopiaModule-->RedisModule
   PaymentsModule-->RegistrationsModule
   PaymentsModule-->ProgramModule
@@ -105,11 +110,14 @@ graph LR
   MetricsModule-->IntersolveVoucherModule
   MetricsModule-->EventsModule
   MessageIncomingModule-->ImageCodeModule
+  MessageIncomingModule-->UserModule
   MessageIncomingModule-->IntersolveVoucherModule
   MessageIncomingModule-->WhatsappModule
   MessageIncomingModule-->QueueMessageModule
   MessageIncomingModule-->MessageTemplateModule
   MessageIncomingModule-->RegistrationDataModule
   NoteModule-->RegistrationsModule
+  NoteModule-->UserModule
+  AuthModule-->UserModule
   AuthModule-->PassportModule
 ```
