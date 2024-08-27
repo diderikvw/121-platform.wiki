@@ -46,7 +46,7 @@ CVA‐IM support:
 - [[Objective]]
 - [[CVA-IM team Way of working]]
 - [[Configuring and Accessing 121]]
-- [[121 API Endpoints]]
+- [[Using 121 API Endpoints]]
 - [[Program Setup]]
 - [[Configuration of Programs]]
 - [[Managing Registrations]]
