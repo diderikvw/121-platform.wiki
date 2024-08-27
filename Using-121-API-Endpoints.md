@@ -104,7 +104,7 @@
 </details>
 
 <details>
-     <summary><strong>users</strong></summary>
+  <summary><strong>users</strong></summary>
   
   - `GET /api/programs/{programId}/users/search` - Search for a user based on their username.
   - `POST /api/users` - Register a new user.
@@ -112,7 +112,7 @@
   - `POST /api/users/login` - Log in an existing user.
   - `PATCH /api/users/password` - Reset a user password without needing the current password.
 
-<details>
+</details>
 
 ## 5. Tips
 
