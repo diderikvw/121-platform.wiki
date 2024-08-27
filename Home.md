@@ -49,6 +49,7 @@ CVA‐IM support:
 - [[Using 121 API Endpoints]]
 - [[Program Setup]]
 - [[Program Setup combined]]
+- [[Program Setup combined2 with more details]]
 - [[Configuration of Programs]]
 - [[Managing Registrations]]
 - [[User Management]]
