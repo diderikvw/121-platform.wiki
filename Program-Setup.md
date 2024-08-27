@@ -1,56 +1,90 @@
-## Instances
-- Is an instance set up per client?
-  - At the moment, there is an instance set up per client, but in the future the idea is to have all clients on one general instance
+# Program Setup Guide
 
-## Set up of program
-- How do I create a new program?
-  - Prepare Kobo form so that it is correctly set up
-    - Make sure all fields that are going to be part of the program have a `label` (thus calculated fields as well! - incl. scope)
-    - Make sure all mandatory questions are in the form, either calculated based on questions or 'static' / default for all registrations. The mandatory fields are: `fspName`, `maxPayments` and `preferredLanguage`. Also make sure the answers to these questions coincide with the options of these fields in 121.
-    - Add "Program configuration" questions, like the attributes in the Overview page, and other meta data
-      - Review the following template to see which program configurations are necessary: [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM/Template%20Create%20Program.xlsx?d=w23114ce186614da59c828753bbf94f7a&csf=1&web=1&e=I1e4my) (Last 21 rows in template)
-      - There are fields that can contain comma separated values, namely: `fullnameNamingConvention`, `language`, `financialServiceProviders` - _This is not working correctly yet, to review!_
-    - Add tags for questions
-      1. that are FSP questions, so that these questions are not created again
-      2. that the program team would like to deduplicate on
-      - How:
-        - If you work with XLS Form you should add a new column called `hxl` and in the rows of the specific questions put the following: `#121+dedupe` (for deduplication) or `#121+fsp` (for FSP question)
-        - If you work with Kobo Builder you should go to the question, click on the `Settings` button and add the HXL tags as follows: ![image](https://github.com/global-121/121-platform/assets/26870656/503393a0-fde7-4653-842b-2023b58d816a)
-      - NB: One field can only contain one of the two tags. If a field is a FSP question AND it should be a field used for deduplication, this can be done currently by updating the FSP question via the API endpoints, which means it's done on an instance level.
-    - FSP questions should have the exact same internal name as in 121, OR the Kobo Connect headers should be changed later to the correct internal name used in 121
-      - Each FSP has a standard set of questions (eg. for Visa we need street, postal code, etc. - for AH voucher we need phone number)
-      - The FSP questions (and its internal names) related to a certain FSP can be obtained by using `GET /api/financial-service-providers`
-    - Phone number should be called `phoneNumber`
-    - Phone number should be including country code
-    - Dropdown type of questions cannot be empty in 121, so make sure that something is being send, also if by skip logic this question would be empty (and make sure that the default answer option is also in 121, eg. "No response")
-    - Tip: Review if the answers of dropdown fields could expand in the future (eg. for location), and define if it should be better to have this field as text in 121 (should be manually configured later) - Problem is that if in 121 a field is dropdown and the answer received is something that is not an option for that field, 121 does not accept it and the sending of the registration from Kobo to 121 fails (eg. the initial form has two options on location: Den Haag and Amsterdam, thus in 121 these two options are created for the location field. During registration, the team adds a new location: Utrecht - this option is not automatically added to 121 and thus the sending of these registrations from Kobo to 121 will fail! If the field is text in stead of dropdown, this is no issue)
-  - Go to "Create program" in the menu
-  - Set the Kobo Token and Kobo Asset ID
-    - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
-    - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary)
-  - If not there already, create a Kobo user for the instance
-    - Use `POST /api/financial-service-providers`
-  - Add the Kobo user to the program team of the program that you just created. The role should be to only create registrations.
-    - Go to the program that you just created through the Home page. Then click on `Team` in the program menu.
-    - eg.
-![image](https://github.com/global-121/121-platform/assets/1260402/1bb45126-b71e-45fc-ad8b-cfb709a46c47)
+## 1. Instances
 
-  - Add the following headers to the REST Service in KOBO - https://kobo.ifrc.org/#/forms/**[assetID]**/settings/rest
-    - `url121` - eg. `https://training.121.global`
-    - `username121` - the email address of the kobo user added above, eg. `kobo-user@training.121.global`
-    - `password121`
-    - and if necessary `programid`
-  - Test if it works :)
-- Creation of program fails, what can I check?
-  - No option of a dropdown question is set to NaN
-    - Could happen when using xlsTo121 (option None -> NaN) - _Interesting to check how this works with the "Create program" functionality_
-  - Admin role should be set up in the instance, although the admin user does not even has to have this role assigned
-- Kobo Connect does not work, what can I check?
-  - select_one / dropdown questions in 121 cannot be empty, make sure they are posted (if necessary with a default answer, eg. No response)
-  - phoneNumber should always be part of the payload
-    - Although can be empty if allowEmptyPhoneNumber is set to true in the program set up
-- What are the distribution frequencies I can use?
-  - _Add answer_
-- Program Questions
-  - answerType must be one of the following values: numeric, dropdown, tel, text, date
-  - questionType must be one of the following values: standard, custom
+### Is an instance set up per client?
+Yes, currently, each client has a dedicated instance. However, the plan is to migrate all clients to a single, general instance in the future.
+
+## 2. Program Setup Process
+
+### 2.1 Creating a New Program
+
+1. **Prepare the Kobo Form:**
+   - Ensure all fields in the program have a `label` (including calculated fields and scope).
+   - Include all mandatory questions, which must be either calculated from other questions or static defaults for all registrations:
+     - `fspName`
+     - `maxPayments`
+     - `preferredLanguage`
+   - The answers to these mandatory questions must align with the options available in 121.
+   - Add "Program configuration" questions for attributes shown on the Overview page and other metadata.
+     - **Refer to this [Template XLS Form](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/Cash%20IM/Template%20Create%20Program.xlsx?d=w23114ce186614da59c828753bbf94f7a&csf=1&web=1&e=I1e4my) (Last 21 rows) to see required program configurations.**
+     - Fields like `fullnameNamingConvention`, `language`, and `financialServiceProviders` can contain comma-separated values—this feature is still under review.
+
+2. **Add Tags for Specific Questions:**
+   - **FSP Questions:** Prevent these questions from being recreated.
+   - **Deduplication Questions:** Mark questions for deduplication.
+   - **How to Tag:**
+     - **Using XLS Form:** Add a `hxl` column and use the following tags:
+       - `#121+dedupe` for deduplication
+       - `#121+fsp` for FSP questions
+     - **Using Kobo Builder:** Go to the question, click `Settings`, and add the HXL tags.
+
+   > **Note:** A field can only have one tag. If a field is both an FSP question and for deduplication, update the FSP question via API endpoints on an instance level.
+
+3. **Configure FSP Questions:**
+   - The internal names of FSP questions must match those in 121, or the Kobo Connect headers must be adjusted.
+   - Each FSP has a standard set of questions. For example:
+     - Visa: street, postal code, etc.
+     - AH voucher: phone number
+   - Obtain related FSP questions and internal names using `GET /api/financial-service-providers`.
+
+4. **Phone Number Formatting:**
+   - The field name should be `phoneNumber`.
+   - Include the country code in the phone number.
+
+5. **Dropdown Questions in 121:**
+   - Dropdown questions cannot be empty, so ensure that a value is provided even if skip logic results in the question being empty.
+   - The default answer option must also be in 121.
+
+   > **Tip:** If dropdown fields might expand in the future (e.g., location options), consider configuring these fields as text in 121. If a field is a dropdown and an unlisted option is selected, the registration will fail.
+
+6. **Setting Up the Program in the Menu:**
+   - Go to "Create program" in the menu.
+   - Set the Kobo Token and Kobo Asset ID:
+     - **Kobo Token:** Obtain it from [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) (requires login with a user that has access to the Kobo form).
+     - **Kobo Asset ID:** Find this in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary).
+
+7. **Create a Kobo User for the Instance (if not already done):**
+   - Use `POST /api/financial-service-providers`.
+   - Add this Kobo user to the program team with a role restricted to creating registrations.
+     - Navigate to the program via the Home page, click `Team` in the program menu.
+     - Example:  
+       ![image](https://github.com/global-121/121-platform/assets/1260402/1bb45126-b71e-45fc-ad8b-cfb709a46c47)
+
+8. **Add Required Headers to the REST Service in KOBO:**
+   - URL: `https://kobo.ifrc.org/#/forms/**[assetID]**/settings/rest`
+   - Headers:
+     - `url121`: e.g., `https://training.121.global`
+     - `username121`: The email of the Kobo user, e.g., `kobo-user@training.121.global`
+     - `password121`
+     - `programid` (if necessary)
+
+9. **Test the Setup:**
+   - Ensure everything is working as expected.
+
+### 2.2 Troubleshooting
+
+- **Program Creation Fails:**
+  - Ensure no dropdown options are set to NaN (especially when using `xlsTo121`).
+  - The admin role must be set up in the instance, though the admin user does not need to have this role assigned.
+
+- **Kobo Connect Issues:**
+  - Dropdown questions in 121 cannot be empty. Ensure a default answer is posted if necessary.
+  - `phoneNumber` must always be included in the payload, though it can be empty if `allowEmptyPhoneNumber` is true.
+
+## 3. Additional Information
+
+- **Distribution Frequencies:** (To be added)
+- **Program Questions:**
+  - `answerType` must be one of the following: numeric, dropdown, tel, text, date.
+  - `questionType` must be one of the following: standard, custom.
