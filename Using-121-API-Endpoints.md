@@ -1,4 +1,3 @@
-# Using 121 API Endpoints
 
 ## 1. Authentication
 
