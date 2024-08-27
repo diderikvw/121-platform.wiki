@@ -2,7 +2,7 @@
 ## 1. Authentication
 
 - **Login:** 
-  - Before using the API endpoints, log in as an admin. This can be done using the `POST /api/users/login` endpoint with credentials from Bitwarden.
+  - Before using the API endpoints, log in as an admin. This can be done using the `POST/api/users/login` endpoint with credentials from Bitwarden.
 
 ## 2. Execution Process
 
