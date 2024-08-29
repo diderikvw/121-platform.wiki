@@ -29,6 +29,7 @@ Yes, currently, each client has a dedicated instance. However, the plan is to mi
        - `#121+fsp` for FSP questions
      - **Using Kobo Builder:** Go to the question, click `Settings`, and add the HXL tags.
 
+      ![image](https://github.com/global-121/121-platform/assets/26870656/503393a0-fde7-4653-842b-2023b58d816a)
    > **Note:** A field can only have one tag. If a field is both an FSP question and for deduplication, update the FSP question via API endpoints on an instance level.
 
 3. **Configure FSP Questions:**
