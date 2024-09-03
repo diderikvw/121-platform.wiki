@@ -303,6 +303,7 @@ Tips:
 - There is the possibility of adding placeholders to a message:
   - General placeholders (of fields in program) can only be used in messages send through status update or custom messages - so NOT in payment messages.
     - This should be done as follows: `{{field}}`, where `field` is the internal name of the field you would like to have as placeholder.
+    - Review which placeholders you can use by starting to send a custom message to a PA and checking which fields can be added, there you can also review the internal name of that field
   - Placeholders of `amount` in payment messages should be done as follows:
     - for visaDebitCardCreated, visaLoad and jumboCardSent: `[[1]]`
     - for whatsappVoucher: `[[amount]]`
