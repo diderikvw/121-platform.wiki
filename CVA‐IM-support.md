@@ -230,6 +230,8 @@ Tips:
         "multiplier": 2
       }
     }`
+- How do I customize the PA table?
+  - Update the question that needs to be shown in the PA table, set `showInPeopleAffectedTable` to `true`
 
 ## User management
 - How do I add a new user?
