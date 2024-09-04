@@ -149,7 +149,8 @@ Tips:
     - Kobo Token: Go to [kobo.ifrc.org/token](https://kobo.ifrc.org/token/) while being logged in as a user with access to the Kobo form (assuming the Kobo form is on the IFRC server)
     - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary)
   - If not there already, create a Kobo user for the instance
-    - Use `POST /api/financial-service-providers`
+    - Use `POST /api/users`
+    - Define `username` and `displayName` however you like, eg: `kobo-user@_instance_.org` and `Kobo User` 
   - Add the Kobo user to the program team of the program that you just created. The role should be to only create registrations.
     - Go to the program that you just created through the Home page. Then click on `Team` in the program menu.
     - eg.
