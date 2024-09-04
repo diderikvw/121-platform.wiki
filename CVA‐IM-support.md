@@ -156,13 +156,13 @@ Tips:
     - eg.
 ![image](https://github.com/global-121/121-platform/assets/1260402/1bb45126-b71e-45fc-ad8b-cfb709a46c47)
 
-  - Add the following headers to the REST Service in KOBO - https://kobo.ifrc.org/#/forms/**[assetID]**/settings/rest
+  - Add the following headers to the REST Service in KOBO - kobo.ifrc.org/#/forms/**[assetID]**/settings/rest
     - `url121` - eg. `https://training.121.global`
     - `username121` - the email address of the kobo user added above, eg. `kobo-user@training.121.global`
     - `password121`
     - and if necessary `programid`
       - `programid` can either be a calculated field within the Kobo form or a static field in the headers. If the programid is not specified in the Kobo form, it should be specified in the headers - If it is both in the headers and in the Kobo form, it will take the programid from the header
-      - `programid` can be found in the URL of the newly created program, eg: https://portal.training.121.global/program/**[programid]**/people-affected
+      - `programid` can be found in the URL of the newly created program, eg: portal.training.121.global/program/**[programid]**/people-affected
   - Test if it works :)
 - Creation of program fails, what can I check?
   - No option of a dropdown question is set to NaN
