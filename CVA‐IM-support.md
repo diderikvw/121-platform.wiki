@@ -150,7 +150,7 @@ Tips:
     - Kobo Asset ID: Can be found in the URL of the Kobo form in the 'back-end' (kobo.ifrc.org/#/forms/**[assetID]**/summary)
   - If not there already, create a Kobo user for the instance
     - Use `POST /api/users`
-    - Define `username` and `displayName` however you like, eg: kobo-user@_instance_.org and Kobo User
+    - Define `username` and `displayName` according to convention: `kobo-user@instance.org` (where "instance" is the name of the instance, eg. "training") and `Kobo User`
   - Add the Kobo user to the program team of the program that you just created. The role should be to only create registrations.
     - Go to the program that you just created through the Home page. Then click on `Team` in the program menu.
     - eg.
