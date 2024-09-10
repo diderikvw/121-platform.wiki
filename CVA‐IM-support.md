@@ -320,7 +320,7 @@ Tips:
   - `label`: The label of the message template, which shows in the list of "templated messages" options when sending a message manually. 
     - NB: If this label should be multiple languages (because the portal can be used in different languages), ALL message templates in the json with that type should have ALL languages in the label, regardless of the actual language of that message.
     - Eg: ![image](https://github.com/global-121/121-platform/assets/26870656/1cc2eef5-3b19-490a-8b5d-05cbd2316ffe)
-  - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved by Twilio.
+  - `isWhatsappTemplate`: If this is set to `true`, the message will be send immediately, without first sending the whatsappGenericMessage. Thus, this can only be done with messages that are actually approved by Twilio. _NB: This is not working yet!_
     - NB: Make sure that all messages with a type for which `isWhatsappTemplate` should be `true` (see table above) are actually approved by Twilio! Take this into account when updating message templates.
   - `isSendMessageTemplate`: If this is set to `true`, the message will show as an option in the list of "templated messages" when sending a message manually. See the picture above. It is possible to set this to true for messages with a type that is linked to a certain action in 121.
 - If a templated message is send to a person with a preferred language for which the template does not exist, the message will be send in English. If English does not exist, an empty message will be send.
