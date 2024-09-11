@@ -40,14 +40,13 @@
 <details>
   <summary><strong>financial-service-providers</strong></summary>
   
-  - `GET /api/financial-service-providers` - Get all Financial Service Providers.
+  - `GET /api/financial-service-providers` - Retrieve all Financial Service Providers.
 
 </details>
 
 <details>
   <summary><strong>financial-service-providers/intersolve-voucher</strong></summary>
   
-  - `GET /api/financial-service-providers` - Retrieve all Financial Service Providers.
   - `GET /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Get Intersolve voucher instructions image for use in WhatsApp messages via Twilio.
   - `POST /api/programs/{programId}/financial-service-providers/intersolve-voucher/instructions` - Upload Intersolve voucher instructions image.
 
