@@ -54,32 +54,20 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
 
 ### D. Order of functions in a class
+1. Functions should be organized in a "step-down" approach, where high-level, more abstract functions appear first, followed by lower-level details. This allows the reader to grasp the overall purpose of the code before diving into its implementation specifics.
 
-### 1. High-Level to Low-Level Order
-Functions should be organized in a "step-down" approach, where high-level, more abstract functions appear first, followed by lower-level details. This allows the reader to grasp the overall purpose of the code before diving into its implementation specifics.
+   - **Top-Level Functions:** Should focus on the "what" (i.e., the high-level functionality or business logic).
+   - **Lower-Level Functions:** Should focus on the "how" (i.e., details of implementation or helper methods).
 
-#### Top-Level Functions
-Should focus on the "what" (i.e., the high-level functionality or business logic).
+   By placing higher-level methods at the top, a reader can understand the module's behavior at a glance, without immediately having to dig into the details.
 
-#### Lower-Level Functions
-Should focus on the "how" (i.e., details of implementation or helper methods).
+2. Martin suggests that functions should appear in the order they are called. This means that if function `A` calls function `B`, function `A` should appear before function `B` in the source file. This makes reading the code more intuitive because it flows naturally from the high-level concept (function `A`) down to the supporting details (function `B`).
 
-By placing higher-level methods at the top, a reader can understand the module's behavior at a glance, without immediately having to dig into the details.
+3. Functions that are closely related should be placed close to each other. This helps reduce the need to scroll or jump around the file, making the code easier to follow. The idea is to minimize the cognitive load on the reader by keeping related operations together.
 
-### 2. Call Order
-Martin suggests that functions should appear in the order they are called. This means that if function `A` calls function `B`, function `A` should appear before function `B` in the source file. This makes reading the code more intuitive because it flows naturally from the high-level concept (function `A`) down to the supporting details (function `B`).
+4. Private or helper functions should be placed near the public functions they support. This proximity reinforces their role as implementation details and keeps them in context with the public interface they assist.
 
-### 3. Proximity Principle
-Functions that are closely related should be placed close to each other. This helps reduce the need to scroll or jump around the file, making the code easier to follow. The idea is to minimize the cognitive load on the reader by keeping related operations together.
-
-### 4. Private Functions
-Private or helper functions should be placed near the public functions they support. This proximity reinforces their role as implementation details and keeps them in context with the public interface they assist.
-
-### 5. Avoid Large Jumps
-Code should be structured in a way that prevents the reader from having to jump back and forth between distant parts of the file. Functions that belong together logically should be grouped together physically, which also ties into the principle of keeping related functions close.
-
-
-
+5. Code should be structured in a way that prevents the reader from having to jump back and forth between distant parts of the file. Functions that belong together logically should be grouped together physically, which also ties into the principle of keeping related functions close.
 ### D. 121 Service API Request and Response Bodies
 
 1. Use classes as required by NestJS. Suffix class name with "Dto".
