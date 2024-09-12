@@ -41,7 +41,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     3. Name the file according to the name of the interface: contact-information-params.interface.ts
     4. Use /interfaces folder.
     5. If there are many interfaces, consider dividing them logically into sub-folders.
-    6. See (function signature example here)[https://github.com/global-121/121-platform/blob/5c85df8ccb845e1b76e7bc6b04e57afbda53d952/services/121-service/src/payments/fsp-integration/intersolve-visa/intersolve-visa.service.ts#L68]. Note: do not add an "input." definition for the object.
+    6. See [function signature example here](https://github.com/global-121/121-platform/blob/5c85df8ccb845e1b76e7bc6b04e57afbda53d952/services/121-service/src/payments/fsp-integration/intersolve-visa/intersolve-visa.service.ts#L68). Note: do not add an "input." definition for the object.
 2. Use interfaces for complex return types of public functions in exported services (=shared between modules).
     1. Use "ReturnType" suffix.
     2. Name the file according to the name of the interface: contact-information-return-type.interface.ts
