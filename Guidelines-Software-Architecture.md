@@ -53,7 +53,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 ). Note: do not add an "input." definition for the object.
     3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
 
-### D. Guidelines for ordering functions in a class (Clean Code)
+### D. Ordering functions in a class (Clean Code)
 1. Functions should be organized in a "step-down" approach, where high-level, more abstract functions appear first, followed by lower-level details. This allows the reader to grasp the overall purpose of the code before diving into its implementation specifics.
 
    - **Top-Level Functions:** Should focus on the "what" (i.e., the high-level functionality or business logic).
