@@ -53,7 +53,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 ). Note: do not add an "input." definition for the object.
     3. Use common sense, sometimes for 2 params an object already makes sense, because that makes naming the parameters explicit for the caller.
 
-### D. Order of functions in a class
+### D. Guidelines for ordering functions in a class (Clean Code)
 1. Functions should be organized in a "step-down" approach, where high-level, more abstract functions appear first, followed by lower-level details. This allows the reader to grasp the overall purpose of the code before diving into its implementation specifics.
 
    - **Top-Level Functions:** Should focus on the "what" (i.e., the high-level functionality or business logic).
@@ -68,7 +68,9 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 4. Private or helper functions should be placed near the public functions they support. This proximity reinforces their role as implementation details and keeps them in context with the public interface they assist.
 
 5. Code should be structured in a way that prevents the reader from having to jump back and forth between distant parts of the file. Functions that belong together logically should be grouped together physically, which also ties into the principle of keeping related functions close.
-### D. 121 Service API Request and Response Bodies
+
+
+### E. 121 Service API Request and Response Bodies
 
 1. Use classes as required by NestJS. Suffix class name with "Dto".
 2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
@@ -83,14 +85,14 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 9. Both for request DTOs and response DTOs: use appropriate decorators.
 
 
-### E. Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
+### F. Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
 1. Use interfaces.
 2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
 3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
 4. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
 
 
-### F. API Design
+### G. API Design
 
 1. Organize API around entities and not use cases
 2. Apply proper HTTP methods:
@@ -107,7 +109,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 6. Use same endpoint with query-parameter for response format options (e.g. export vs json for PA-table)
 
 
-### G. Naming
+### H. Naming
 
 1. Name things with their full name, do not use abbreviations. Let your IDE auto-complete names, so no RSI because of long names.
 2. Class names are plural for Modules, Controllers and Services. For example: ProgramsModule, ProgramsService, ProgramsController. Reflected in the file names as well. For example: programs.module.ts, programs.service.ts, programs.controller.ts.
@@ -115,7 +117,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 4. Base folder names of a Module are plural. For example: src/programs/
 
 
-### H. Data Model and Entities
+### I. Data Model and Entities
 
 1. Use 3NF: 3rd Normal Form. Reference: https://en.wikipedia.org/wiki/Third_normal_form
 2. An Entity is defined in and "belongs to" a NestJS Module.
