@@ -62,7 +62,7 @@ Items with the 🤖 emoji happen automatically when using `ng generate component
   - ie. prefer `@if` and `@for` over `NgIf` and `NgFor`
 - Do not abstract by default
   - ie. only pull out a component into a separate file when you are certain it will be re-used, or when you are trying to re-use it in a different component
-
+- Inline templates (rather than a separate HTML file) can be used for templates no longer than 10 lines
 
 ### Styling
 
