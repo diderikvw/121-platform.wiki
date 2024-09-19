@@ -88,7 +88,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 ### F. Request and Response Bodies when using 3rd party APIs (e.g. Intersolve API)
 1. Use interfaces.
 2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
-3. Notice: do not use a prefix to identify the external API, so do not name a DTO e.g. "IntersolveDoThisDto", but instead "DoThisDto".
+3. Add a "suffix" to identify the external API, for example: TransferRequestSafaricomApiDto.
 4. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
 
 
