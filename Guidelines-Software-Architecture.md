@@ -73,7 +73,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 ### E. 121 Service API Request and Response Bodies
 
 1. Use classes as required by NestJS. Suffix class name with "Dto".
-2. In case the DTO contains complex type properties of itself, then define these in-line, unless they are re-used across multiple DTOs. In that case it becomes a separate class, in its own file. If the class is also used stand-alone, then it gets the "Dto" suffix.
+2. In case the DTO contains complex type properties of itself, then these have be defined as separate class, not in-line, because otherwise you cannot annotate them with Swagger decorators. If the class is also used stand-alone, then put it in a separate file and give it the "Dto" suffix. 
 3. Use /dtos folder.
 4. Every DTO and Partial DTO goes into its own file. Name the file according to the name of the DTO.
 5. If there are many DTOs, consider dividing them logically into sub-folders.
