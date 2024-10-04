@@ -1,14 +1,4 @@
-This page contains two diagrams that visualize the dependencies between the main NestJS modules of the 121 Service:
-
-1. A manually created and updated diagram
-
-2. An automatically generated diagram
-
----
-
-## Manual 121 Service Module Dependency Diagram
-
-[[/images/121-service-as-is-module-diagram.drawio.png|121 Service Module Diagram]]
+This page contains a generated diagram that visualizes the dependencies between the main NestJS modules of the 121 Service.
 
 ---
 
