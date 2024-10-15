@@ -59,6 +59,7 @@ For example, to rebase on main:
 
 This will open the `rebase-editor` so you can decide what to do with the commits that you are "reapplying" on the target branch. Once you have decided what you want to do, press ENTER to initiate the rebase.
 
+> [!TIP]
 > Tip: if you don't know what to do in the rebase-editor, and all of the commits in the list are yours, then it is safe to just press ENTER without touching anything. If you're still not sure, ask!
 
 ## Executing the rebase
@@ -101,7 +102,10 @@ You should never solve a conflict on this file manually. Instead:
 
 To push a rebased branch, you need to "push force" because you have "rewritten git history" and so the git origin (GitHub) will not accept your version of history.
 
-WARNING: This is a destructive operation. Do not do this if you do not understand what you are doing. If in doubt, stop and ask for help. Never do this on a branch that is not your own.
+> [!CAUTION]
+> WARNING: **This is a destructive operation.**
+> Do not do this if you do not understand what you are doing. If in doubt, stop and ask for help.
+> Never do this on a branch that is not your own.
 
     git push --force
 
