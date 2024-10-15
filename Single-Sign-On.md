@@ -1,6 +1,6 @@
 This page contains information about letting users log in via Single Sign-On (SSO).
 
-At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entra ID. (Note: Has Multi-Tenancy been fully implemented, in the sense that a client can use multiple tenants with users that can then log into 121?)
+At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entra ID.
 
 To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registration that was created for a 121 Platform instance.
 
