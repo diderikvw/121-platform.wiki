@@ -21,9 +21,9 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-do-payment-intersolve-visa.drawio.png]]
 
-## Use case: Process Intersolve Visa Transfer Job
+## Use case: Process Intersolve Visa Transaction Job
 
-[[/images/use-case-process-intersolve-visa-transfer-job.drawio.png]]
+[[/images/use-case-process-intersolve-visa-transaction-job.drawio.png]]
 
 ## Use case: Re-issue Card Intersolve Visa
 
