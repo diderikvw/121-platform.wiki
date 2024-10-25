@@ -33,21 +33,24 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     3. This way there is no need to import entities in other modules 
 
 
-### C. Function signatures in Services
+### C. Function signatures
 
-1. Use interfaces for complex input of public functions in exported services (=shared between modules).
+1. Add "OrThrow" as suffix the function name, when a function can throw an 'expected' error. For example, when a Get function should always return an Entity, and it throws an error in case nothing was found in the database, then name the function like getSomethingOrThrow().
+2. Functions that only return data from the 121 Platform itself, start with "get", not with "find". For example, a function in a Custom Repository that gets data from the database, is named like getXByY(). For example, if a function gets data from an external system, it can be named like retrieveZ().
+3. TBD if/how we consistently name functions that save, store, and create things, like Entities. Some research is needed if we want to make a conceptual difference between creating Entities vs. "other things", if that results in different naming conventions for Services, Custom Repositories etc., and if/how we want to align with TypeORM naming conventions.
+4. Use interfaces for complex input of public functions in exported services (=shared between modules).
     1. Use a "Params" suffix.
     2. In case the interface contains complex type properties of itself, then define these in-line, unless they are re-used across multiple interfaces. e.g. ContactInformation. If the partial is also used on its own, then add the "Params" suffix.
     3. Name the file according to the name of the interface: contact-information-params.interface.ts
     4. Use /interfaces folder.
     5. If there are many interfaces, consider dividing them logically into sub-folders.
     6. See [function signature example here](https://github.com/global-121/121-platform/blob/5c85df8ccb845e1b76e7bc6b04e57afbda53d952/services/121-service/src/payments/fsp-integration/intersolve-visa/intersolve-visa.service.ts#L68). Note: do not add an "input." definition for the object.
-2. Use interfaces for complex return types of public functions in exported services (=shared between modules).
+5. Use interfaces for complex return types of public functions in exported services (=shared between modules).
     1. Use "ReturnType" suffix.
     2. Name the file according to the name of the interface: contact-information-return-type.interface.ts
     3. Use /interfaces folder.
     4. If there are many interfaces, consider dividing them logically into sub-folders.
-3. For "module internal" methods and private methods:
+6. For "module internal" methods and private methods:
     1. For 1 or 2 input params, define them in-line
     2. For 3+ params, define them in-line as destructered object. See [function signature example here](https://github.com/global-121/121-platform/blob/5c85df8ccb845e1b76e7bc6b04e57afbda53d952/services/121-service/src/payments/fsp-integration/intersolve-visa/intersolve-visa.api.service.ts#L151
 ). Note: do not add an "input." definition for the object.
