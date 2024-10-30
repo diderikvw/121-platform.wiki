@@ -172,7 +172,7 @@ Below this table, you can find a description per permission
 | FspDebitCardEXPORT                            | v            |      |            |            |           |              | 			  |				  |
 | RegistrationREAD                              | v            | v     |            | v           | v          | v             | v 			  | v			  |
 | RegistrationCREATE                            | v            |      | v           | v           | v          |              | 			  |				  |
-| RegistrationDELETE                            | v            |      |            | v           |           |              | 			  |				  |
+| RegistrationDELETE                            | v            |      |            |            |           |              | 			  |				  |
 | RegistrationAttributeUPDATE                   | v            |     |           | v           | v          |              | 			  |				  |
 | RegistrationAttributeFinancialUPDATE          | v            |     |           | v           |            |              | 			  |				  |
 | RegistrationFspUPDATE                         | v            |      |            |             |           |              | 			  |				  |
