@@ -105,8 +105,8 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
     2. Don't use POST for GET to be able to pass payload/body
 3. Apply proper status codes in response:
     1. Document all specifically relevant status codes per endpoint
-4. A 404 Not Found response is used on a GET call to an resource endpoint (e.g. /api/activities/3).
-5. A 200 OK response with something like an empty array is used on a GET call to a collections endpoint with no resources (e.g. /api/activities when there are no activities available).
+4. A 404 Not Found response is used on a GET call to a resource endpoint (e.g. /api/activities/3) that does not exist.
+5. A 200 OK response with an empty array as body is used on a GET call to a collections endpoint with no resources under it (e.g. /api/activities when there are no activities available).
 4. Naming:
     1. Don't use verbs, only nouns; there can be exceptions, for example for tasks that go beyond simple manipulation of a resource, like retrying or approving a payment. In that case use /retry or /approve at the end.
     2. Use plural/singular per best practice
