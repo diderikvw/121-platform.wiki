@@ -15,7 +15,7 @@ To configure cover letter code use the API call `POST /api/programs/{programId}/
 
 ```
 {
-  "fspId": 3,
+  "fspId": 4,
   "name": "coverLetterCode",
   "value": "RC01"
 }
