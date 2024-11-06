@@ -131,14 +131,15 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 2. An Entity is defined in and "belongs to" a NestJS Module.
 3. Only this NestJS Module and NestJS Modules that depend on this NestJS Module use (import) the Entity class. In other words: Entity dependency follows (/is same as) NestJS Module dependency.
 4. All data access is done via (Custom) Repositories, which also is defined in and belongs to this NestJS Module.
-5. An Entity can only be created, updated and deleted within this NestJS Module.
-6. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
-7. Create fewer more generic functions that are called from many places in Custom Repositories over creating many specific functions that are called only from one place. Refactor if needed. There is no hard rule to this, it is more art than science. But we do not want to end up with Custom Repositories that have dozens of "get" functions with very specific function signatures that each are called only from one place.
-7. Properties in entities and DTOs should
+5. Data access functionality is encapsulated in Custom Repositories, so that no TypeORM-specific code lives outside of these. Exception: simple TypeORM clauses related to .find and .count functions can be used in Services code. See [count example here](https://github.com/global-121/121-platform/pull/5860#discussion_r1818511100).
+6. An Entity can only be created, updated and deleted within this NestJS Module.
+7. When getting data of Entities with related Entities: the functionality goes in the repository of the "base" Entity. For example, when retrieving Program data with all of its Registrations, there would be a function in the ProgramsRepository. But when only retrieving all Registrations of a Program (so without Program data itself), there would be a function in the RegistrationsRepository. Reason: this is a "weird" consequence of using 3NF together with NestJS Module Hierarchy: in the database the FK goes into the "lower" table.
+8. Create fewer more generic functions that are called from many places in Custom Repositories over creating many specific functions that are called only from one place. Refactor if needed. There is no hard rule to this, it is more art than science. But we do not want to end up with Custom Repositories that have dozens of "get" functions with very specific function signatures that each are called only from one place.
+9. Properties in entities and DTOs should
     1. not use `JSON` as their TS type
     2. include `| null` as part of their TS type when they are `nullable: true`
-8. In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
-9. Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
+10. In Entity definition: if a column must contain a value, then do not add the "nullable: true" property (I have seen this in various places)
+11. Entities: for FK object properties, use the full name of the foreign entity. For example, IntersolveVisaCustomer.intersolveVisaParentWallet and not IntersolveVisaCustomer.parentWallet.
 
 
 
