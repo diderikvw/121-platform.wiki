@@ -1,20 +1,16 @@
-
 ## 1. Authentication
 
-- **Login:** 
+- **Login:**
   - Before using the API endpoints, log in as an admin. This can be done using the `POST/api/users/login` endpoint with credentials from Bitwarden.
 
 ## 2. Execution Process
 
 1. **Select the API Endpoint:**
    - Click on the desired API endpoint.
-   
 2. **Try It Out:**
    - Select the `Try it out` option.
-   
 3. **Input Data:**
    - Enter the required data fields. You may use the default input in the request body as an example.
-   
 4. **Execute and Review:**
    - Click `Execute` to run the request.
    - **Response Codes:**
@@ -62,10 +58,10 @@
 <details>
   <summary><strong>notifications</strong></summary>
 
-  - `GET /api/notifications/{programId}/message-templates` - Retrieve all message templates for a program.
-  - `POST /api/notifications/{programId}/message-templates` - Create a message template.
-  - `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally by language.
-  - `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template.
+- `GET /api/notifications/{programId}/message-templates` - Retrieve all message templates for a program.
+- `POST /api/notifications/{programId}/message-templates` - Create a message template.
+- `DELETE /api/notifications/{programId}/message-templates/{type}` - Delete message template(s) by type and optionally by language.
+- `PATCH /api/notifications/{programId}/message-templates/{type}/{language}` - Update message template.
 
 </details>
 

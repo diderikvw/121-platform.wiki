@@ -2,5 +2,5 @@ This page contains a list of the functionalities that are currently in the 121 P
 
 Not maintained functionality until further notice:
 
-- **Multi select program questions**  
-  No programs use this question type.
+- **Multi select program registration attributes**  
+  No programs use this attribute type.
