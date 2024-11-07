@@ -34,9 +34,7 @@ Using the 121 Platform:
   - [[Mapping of Message Statuses]]
 - Integration with Financial Service Providers:
   - [[FSP Intersolve Visa]]
-  - [[FSP Safaricom]]
   - [[Excel Payment Instructions FSP]]
-  - [[Configure FSP Display Name]]
 
 Maintaining this documentation:
 - [[How to update diagrams in this wiki]]
