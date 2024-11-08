@@ -107,7 +107,13 @@ To push a rebased branch, you need to "push force" because you have "rewritten g
 > Do not do this if you do not understand what you are doing. If in doubt, stop and ask for help.
 > Never do this on a branch that is not your own.
 
-    git push --force
+    git push --force-with-lease --force-if-includes
+
+
+If you see an error, it might be because the HEAD of your target branch has changed since you started rebasing. In this case, you need to update your local branch, and then run the rebase again:
+
+    git pull --rebase
+    git rebase -i TARGET_BRANCH
 
 ## Troubleshooting
 
@@ -119,7 +125,7 @@ Do you just have pending changes? Then just push:
 
 Did you do a rebase already and forget to push? Then "push force":
 
-    git push --force
+    git push --force-with-lease --force-if-includes
 
 Did you rebase via GitHub UI? Then you need to "pull with rebase":
 
