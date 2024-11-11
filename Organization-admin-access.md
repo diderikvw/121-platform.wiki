@@ -1,6 +1,6 @@
 This page contains a description of Organization admin access.
 
-121 endpoints used to be protected by permissions on the one hand, which are program-specific (see [[Roles and permissions]]), and an "isAdmin" user attribute on the other hand, which is valid across programs and protects endpoints that only admins should call. 
+121 endpoints are protected by permissions on one hand, which are program-specific (see [Roles and permissions in the 121 Platform User Manual](https://manual.121.global/users/description-roles/)), and an "isAdmin" user attribute on the other hand, which is valid across programs and protects endpoints that only admins should call. 
 
 Additionally, 121 now has the "isOrganizationalAdmin" user attribute, which also runs across programs, but has limited access compared to "isAdmin". It is meant for an account manager user. Specifically, it protects:
 - POST /users (so the account manager can create additional users her/himself)
