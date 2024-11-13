@@ -15,7 +15,6 @@ Translation:
 - [[Translation process]]
 
 Authentication and authorization:
-- [[Roles and Permissions]]
 - [Roles and Permissions page in 121 Platform User Manual](https://manual.121.global/users/description-roles/)
 - [[Organization admin access]]
 - [[Registration scope]]
