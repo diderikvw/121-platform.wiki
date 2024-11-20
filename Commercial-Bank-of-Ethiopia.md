@@ -50,5 +50,4 @@ To configure the password use the API call `POST /api/programs/{programId}/fsp-c
 Replace [password] with the password that the client provided.
 
 
-
-* If there is no configured username and password for the program then the payment is going to fail for PAs and it will display an error message about this on the screen. *
+If there is no configured username and password for the program then the payment is going to fail for PAs and it will display an error message about this on the screen.
