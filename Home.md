@@ -34,6 +34,7 @@ Using the 121 Platform:
   - [[Mapping of Message Statuses]]
 - Integration with Financial Service Providers:
   - [[FSP Intersolve Visa]]
+  - [[Commercial Bank of Ethiopia]]
   - [[Excel Payment Instructions FSP]]
 
 Maintaining this documentation:
