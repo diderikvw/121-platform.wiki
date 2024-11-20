@@ -12,7 +12,7 @@ To configure the username use the API call `POST /api/programs/{programId}/fsp-c
 
 ```
 {
-  "fspId": 4,
+  "fspId": 14,
   "name": "username",
   "value": "[username]"
 }
@@ -25,7 +25,7 @@ To configure the password use the API call `POST /api/programs/{programId}/fsp-c
 
 ```
 {
-  "fspId": 4,
+  "fspId": 14,
   "name": "password",
   "value": "[password]"
 }
