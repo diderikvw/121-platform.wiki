@@ -8,6 +8,7 @@ Software Architecture:
 Testing:
 - [[Unit tests]]
 - [[End-to-end tests]]
+- [[Creating and maintaining E2E tests]]
 - [[Integration tests]]
 - [[Performance tests]]
 
