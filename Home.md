@@ -5,26 +5,26 @@ This Wiki gives more background information on a range of topics that cannot be 
 - [[Integrations with external systems]]
 - [[Portalicious Guidelines]]
 
-Testing:
+## Testing
 - [[Unit tests]]
 - [[End-to-end tests]]
 - [[Creating and maintaining E2E tests]]
 - [[Integration tests]]
 - [[Performance tests]]
 
-Translation:
+## Translation
 - [[Translation process]]
 
-Authentication and authorization:
+## Authentication and authorization
 - [Roles and Permissions page in 121 Platform User Manual](https://manual.121.global/users/description-roles/)
 - [[Organization admin access]]
 - [[Registration scope]]
 - [[Single Sign-On]]
 
-Setting up the 121 Platform:
+## Setting up the 121 Platform
 - [[Configuring an Instance and creating a Program]]
 
-Using the 121 Platform:
+## Using the 121 Platform
 - [[Importing data]]
 - [[Integrating with Twilio Flex]]
 - [[Integrating with EspoCRM]]
@@ -38,13 +38,13 @@ Using the 121 Platform:
   - [[Commercial Bank of Ethiopia]]
   - [[Excel Payment Instructions FSP]]
 
-Maintaining this documentation:
+## Maintaining this documentation
 - [[How to update diagrams in this wiki]]
 
-Development guides:
+## Development guides
 - [[Git rebase]]
 
-CVA‐IM support:
+## CVA‐IM support
 - [[Objective]]
 - [[CVA-IM team Way of working]]
 - [[Configuring and Accessing 121]]
