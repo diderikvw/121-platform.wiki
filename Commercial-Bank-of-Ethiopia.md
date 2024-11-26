@@ -24,11 +24,10 @@ The client will have received authentication credentials (a username and passwor
 
 ### Configure username
 
-To configure the username use the API call `POST /api/programs/{programId}/fsp-configuration` with following payload as body to configure it for specific program:
+To configure the username use the API call `POST /api/programs/{programId}/financial-service-provider-configurations` with following payload as body to configure it for specific program:
 
 ```
 {
-  "fspId": 14,
   "name": "username",
   "value": "[username]"
 }
@@ -37,11 +36,10 @@ To configure the username use the API call `POST /api/programs/{programId}/fsp-c
 Replace [username] with the username that the client provided.
 
 ### Configure password
-To configure the password use the API call `POST /api/programs/{programId}/fsp-configuration` with following payload as body to configure it for specific program:
+To configure the password use the API call `POST api/programs/{programId}/financial-service-provider-configurations` with following payload as body to configure it for specific program:
 
 ```
 {
-  "fspId": 14,
   "name": "password",
   "value": "[password]"
 }
