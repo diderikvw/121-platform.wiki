@@ -1,5 +1,3 @@
-# Creating and Maintaining E2E Tests
-
 This page is designed to explain and guide testers and developers on how to approach writing and maintaining E2E tests effectively.
 
 ---
@@ -47,11 +45,13 @@ Before you start adding tests in Azure Test Plan, ensure that the relevant test 
 1. Clicking the three dots next to the relevant suite (if it already exists).  
 2. Selecting **“New Suite” > “Static Suite”**.  
 3. Giving it an appropriate name.  
+![Add new test suite](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/121%20Development/E2E%20test%20documentation%20screenshots/Add%20new%20test%20suite.png?csf=1&web=1&e=ac5EWa)
 
 ### Modes of Adding Tests
 There are two modes for adding tests in Azure Test Plan:  
 1. **“Grid” Mode**: Best for adding multiple tests at once.  
 2. **“New Test Case” Mode**: Ideal for adding individual tests one at a time.
+
 
 ### Rules for Adding New Test Cases
 When adding test cases, ensure the following:  
@@ -84,12 +84,22 @@ This helps testers understand which tests to work on during feature implementati
 
 ## Writing E2E Tests
 
-Most readers of this guide are likely familiar with writing automated tests. However, one crucial point to emphasize is adding relevant **Test IDs** to test titles.  
+Most readers of this guide are likely familiar with writing automated tests. You can find more information [here](https://github.com/global-121/121-platform/blob/main/e2e/README.md). However, one crucial point to emphasize is adding relevant **Test IDs** to test titles.  
 
 **Why Add Test IDs?**
 - Makes it easier to locate and edit tests.  
 - Simplifies validation of scenarios in case of test failures.  
 - Facilitates generating test reports in Azure Test Plan.
+
+```ts
+test('[27493] Navigate to programme', async ({ page }) => {
+  const homePage = new HomePage(page);
+
+  await test.step('Should open PAs for registration', async () => {
+    await homePage.navigateToProgramme(NLRCProgram.titlePortal.en);
+  });
+});
+```
 
 ---
 
