@@ -67,7 +67,7 @@ When adding test cases, ensure the following:
 - **Titles**: Keep the title relevant and self-explanatory.  
 - **Language**: Write test scenarios in **Gherkin language**. This makes them more translatable to code and easier for testers to execute manually.  
 - **State**: Mark the test case as **“Draft”** when work is in progress and **“Ready”** when finalized for execution or automation.  
-- **Tags**: Always add relevant tags related to the feature or project.  
+- **Tags**: When possible add relevant tags related to the feature or project.  
 
 ### Tag Examples
 - General Tags: `to be automated`, `automated`, `api`, `k6`, `manual`.  
