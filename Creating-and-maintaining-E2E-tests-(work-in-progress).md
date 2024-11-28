@@ -45,12 +45,21 @@ Before you start adding tests in Azure Test Plan, ensure that the relevant test 
 1. Clicking the three dots next to the relevant suite (if it already exists).  
 2. Selecting **“New Suite” > “Static Suite”**.  
 3. Giving it an appropriate name.  
-![Add new test suite](https://rodekruis.sharepoint.com/sites/FCBAVK-510/Gedeelde%20%20documenten/121%20Development/E2E%20test%20documentation%20screenshots/Add%20new%20test%20suite.png?csf=1&web=1&e=ac5EWa)
+<img width="1508" alt="Add new test suite" src="https://github.com/user-attachments/assets/35d3f533-d7d2-40fa-912b-84c6df1029dd">
+
 
 ### Modes of Adding Tests
 There are two modes for adding tests in Azure Test Plan:  
 1. **“Grid” Mode**: Best for adding multiple tests at once.  
+<img width="1508" alt="Screenshot 2024-11-28 at 5 52 13 PM" src="https://github.com/user-attachments/assets/e36e51a1-a23b-421d-be7f-eb308a967f7a">
+
+---
+
+<img width="1507" alt="Screenshot 2024-11-28 at 5 53 55 PM" src="https://github.com/user-attachments/assets/8fc7e6b4-e7fa-4bed-a088-c8a5ff955636">
+
 2. **“New Test Case” Mode**: Ideal for adding individual tests one at a time.
+<img width="1508" alt="Screenshot 2024-11-28 at 5 55 37 PM" src="https://github.com/user-attachments/assets/3bc02108-9ebe-42bb-83ce-d98c3f16f55b">
+
 
 
 ### Rules for Adding New Test Cases
@@ -66,6 +75,13 @@ When adding test cases, ensure the following:
 
 If an E2E test is going to be automated and relates to Portalicious, use tags like `to be automated` and `Portalicious`. Once automated, update the tag to `automated`.
 
+<img width="629" alt="Screenshot 2024-11-28 at 6 07 28 PM" src="https://github.com/user-attachments/assets/682d93d3-c691-4d9a-be8a-eddef2e72a6b">
+
+Example of tagging for k6 test:
+
+<img width="629" alt="Screenshot 2024-11-28 at 6 08 19 PM" src="https://github.com/user-attachments/assets/1109c58a-8ae5-4960-841c-6a6c4501b6ca">
+
+
 ### Formatting Tips
 - If adding test cases directly in Azure Test Plan, formatting issues are rare.  
 - If copying from external sources, such as a document with a dark background:  
@@ -75,8 +91,16 @@ If an E2E test is going to be automated and relates to Portalicious, use tags li
 
 ### Linking Test Cases
 Always link test cases to relevant PBIs, Tasks, or Bugs:  
-- From the test case: Attach the PBI under the **“Tests”** field.  
+
+- From the test case: Attach the PBI under the **“Tests”** field. 
+ 
+<img width="474" alt="Screenshot 2024-11-28 at 6 16 25 PM" src="https://github.com/user-attachments/assets/fdbcf7d4-9f41-450b-9492-49453c5093f5">
+
+
 - From the PBI: Attach the test case under **“Tested by”**.  
+
+<img width="474" alt="Screenshot 2024-11-28 at 6 17 12 PM" src="https://github.com/user-attachments/assets/10996433-2a8f-4c85-b0cf-a9acb6d41ef0">
+
 
 This helps testers understand which tests to work on during feature implementation.
 
