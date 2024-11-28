@@ -67,7 +67,7 @@ When adding test cases, ensure the following:
 - **Titles**: Keep the title relevant and self-explanatory.  
 - **Language**: Write test scenarios in **Gherkin language**. This makes them more translatable to code and easier for testers to execute manually.  
 - **State**: Mark the test case as **“Draft”** when work is in progress and **“Ready”** when finalized for execution or automation.  
-- **Tags**: When possible add relevant tags related to the feature or project.  
+- **Tags**: Always add relevant tags related to the feature or project.  
 
 ### Tag Examples
 - General Tags: `to be automated`, `automated`, `api`, `k6`, `manual`.  
@@ -90,7 +90,7 @@ Example of tagging for k6 test:
   3. Adjust the text color for readability on both light and dark backgrounds (e.g., use blue like `#1175FF`).  
 
 ### Linking Test Cases
-Always link test cases to relevant PBIs, Tasks, or Bugs:  
+When possible link test cases to relevant PBIs, Tasks, or Bugs:  
 
 - From the test case: Attach the PBI under the **“Tests”** field. 
  
