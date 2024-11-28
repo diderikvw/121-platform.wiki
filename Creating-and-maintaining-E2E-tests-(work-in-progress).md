@@ -141,4 +141,12 @@ Keeping tests up-to-date is essential for a well-functioning testing process.
   - Delete it from the test suite.  
   - If automated, create a PR to remove the corresponding E2E test script.
 
+### To search for specific test cases or suites:
+1. Select queries
+2. Work item type **"Test Case"** or **"Test suite"**
+3. Add additional clauses
+4. **"Run query"**
+
+<img width="1509" alt="Screenshot 2024-11-28 at 6 40 58 PM" src="https://github.com/user-attachments/assets/a7f585ad-6d04-4283-aefb-436f87067ac4">
+
 ---
