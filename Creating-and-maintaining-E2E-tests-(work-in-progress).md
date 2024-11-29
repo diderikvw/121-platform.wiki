@@ -90,14 +90,16 @@ Example of tagging for k6 test:
   3. Adjust the text color for readability on both light and dark backgrounds (e.g., use blue like `#1175FF`).  
 
 ### Linking Test Cases
-When possible link test cases to relevant PBIs, Tasks, or Bugs:  
+When possible link test cases to relevant PBIs, Tasks, or Bugs.
 
-- From the test case: Attach the PBI under the **“Tests”** field. 
+You can do so in two different ways:
+
+1. From the test case: Attach the PBI under the **“Tests”** field. 
  
 <img width="474" alt="Screenshot 2024-11-28 at 6 16 25 PM" src="https://github.com/user-attachments/assets/fdbcf7d4-9f41-450b-9492-49453c5093f5">
 
 
-- From the PBI: Attach the test case under **“Tested by”**.  
+2. From the PBI: Attach the test case under **“Tested by”**.  
 
 <img width="474" alt="Screenshot 2024-11-28 at 6 17 12 PM" src="https://github.com/user-attachments/assets/10996433-2a8f-4c85-b0cf-a9acb6d41ef0">
 
