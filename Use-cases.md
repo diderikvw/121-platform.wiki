@@ -5,6 +5,10 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-log-in-via-sso.drawio.png]]
 
+## Use case: Log in via multi-tenant SSO
+
+[[/images/use-case-log-in-via-sso-against-multi-tenant-app.drawio.png]]
+
 ## Use case: Do a Payment Intersolve Voucher
 
 [[/images/use-case-send-payment-instructions-intersolve-voucher.drawio.png]]
