@@ -8,6 +8,7 @@ This graph is automatically generated in development-mode in services/121-servic
 
 Note that the ActionModule and UserModule are omitted from the diagram, because they are imported in almost all other modules, which would negatively affect readability of the diagram, while their functionality is quite straight-forward.
 
+
 ```mermaid
 graph LR
   CronjobModule-->ExchangeRateModule
@@ -24,6 +25,18 @@ graph LR
   ProgramModule-->ProgramAttributesModule
   ProgramModule-->KoboConnectModule
   ProgramModule-->ProgramFinancialServiceProviderConfigurationsModule
+  ProgramFinancialServiceProviderConfigurationsModule-->TransactionsModule
+  TransactionsModule-->UserModule
+  TransactionsModule-->ActionsModule
+  TransactionsModule-->MessageQueuesModule
+  MessageQueuesModule-->ProgramAttributesModule
+  MessageQueuesModule-->RegistrationDataModule
+  MessageQueuesModule-->QueueRegistryModule
+  TransactionsModule-->MessageTemplateModule
+  TransactionsModule-->RegistrationUtilsModule
+  RegistrationUtilsModule-->RegistrationDataModule
+  TransactionsModule-->EventsModule
+  EventsModule-->UserModule
   ProgramModule-->IntersolveVisaModule
   IntersolveVisaModule-->UserModule
   OrganizationModule-->UserModule
@@ -33,25 +46,16 @@ graph LR
   WhatsappModule-->MessageTemplateModule
   MessageModule-->SmsModule
   MessageModule-->MessageQueuesModule
-  MessageQueuesModule-->ProgramAttributesModule
-  MessageQueuesModule-->RegistrationDataModule
   MessageModule-->IntersolveVoucherModule
   IntersolveVoucherModule-->ImageCodeModule
   IntersolveVoucherModule-->UserModule
   IntersolveVoucherModule-->TransactionsModule
-  TransactionsModule-->UserModule
-  TransactionsModule-->ActionsModule
-  TransactionsModule-->MessageQueuesModule
-  TransactionsModule-->MessageTemplateModule
-  TransactionsModule-->RegistrationUtilsModule
-  RegistrationUtilsModule-->RegistrationDataModule
-  TransactionsModule-->EventsModule
-  EventsModule-->UserModule
   IntersolveVoucherModule-->MessageQueuesModule
   IntersolveVoucherModule-->MessageTemplateModule
   IntersolveVoucherModule-->RegistrationDataModule
   IntersolveVoucherModule-->RegistrationUtilsModule
   IntersolveVoucherModule-->RedisModule
+  IntersolveVoucherModule-->QueueRegistryModule
   MessageModule-->MessageTemplateModule
   MessageModule-->ProgramModule
   MetricsModule-->UserModule
@@ -67,6 +71,7 @@ graph LR
   RegistrationsModule-->RegistrationUtilsModule
   RegistrationsModule-->EventsModule
   RegistrationsModule-->QueueRegistrationUpdateModule
+  QueueRegistrationUpdateModule-->QueueRegistryModule
   RegistrationsModule-->ProgramFinancialServiceProviderConfigurationsModule
   MetricsModule-->ActionsModule
   MetricsModule-->PaymentsModule
@@ -75,13 +80,9 @@ graph LR
   PaymentsModule-->IntersolveVoucherModule
   PaymentsModule-->IntersolveVisaModule
   PaymentsModule-->TransactionsModule
-  PaymentsModule-->VodacashModule
-  VodacashModule-->UserModule
-  VodacashModule-->TransactionsModule
-  VodacashModule-->RegistrationDataModule
-  VodacashModule-->RegistrationsModule
   PaymentsModule-->SafaricomModule
   SafaricomModule-->RedisModule
+  SafaricomModule-->QueueRegistryModule
   PaymentsModule-->ExcelModule
   ExcelModule-->TransactionsModule
   ExcelModule-->RegistrationsModule
@@ -89,12 +90,14 @@ graph LR
   CommercialBankEthiopiaModule-->TransactionsModule
   CommercialBankEthiopiaModule-->UserModule
   CommercialBankEthiopiaModule-->RedisModule
+  CommercialBankEthiopiaModule-->QueueRegistryModule
   PaymentsModule-->RegistrationsModule
   PaymentsModule-->ProgramModule
   PaymentsModule-->RegistrationUtilsModule
   PaymentsModule-->RegistrationDataModule
   PaymentsModule-->TransactionQueuesModule
   TransactionQueuesModule-->RedisModule
+  TransactionQueuesModule-->QueueRegistryModule
   PaymentsModule-->FinancialServiceProvidersModule
   PaymentsModule-->ProgramFinancialServiceProviderConfigurationsModule
   PaymentsModule-->RedisModule
@@ -102,7 +105,6 @@ graph LR
   MetricsModule-->IntersolveVoucherModule
   MetricsModule-->EventsModule
   MetricsModule-->RegistrationDataModule
-  MigrateVisaModule-->UserModule
   MessageIncomingModule-->ImageCodeModule
   MessageIncomingModule-->UserModule
   MessageIncomingModule-->IntersolveVoucherModule
@@ -110,8 +112,14 @@ graph LR
   MessageIncomingModule-->MessageQueuesModule
   MessageIncomingModule-->MessageTemplateModule
   MessageIncomingModule-->RegistrationDataModule
+  MessageIncomingModule-->QueueRegistryModule
   NoteModule-->RegistrationsModule
   NoteModule-->UserModule
+  ActivitiesModule-->NoteModule
+  ActivitiesModule-->TransactionsModule
+  ActivitiesModule-->MessageModule
+  ActivitiesModule-->EventsModule
+  ActivitiesModule-->UserModule
   TransactionJobProcessorsModule-->RedisModule
   TransactionJobProcessorsModule-->IntersolveVisaModule
   TransactionJobProcessorsModule-->SafaricomModule
