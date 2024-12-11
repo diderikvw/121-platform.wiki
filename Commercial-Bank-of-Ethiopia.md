@@ -20,7 +20,7 @@ COMMERCIAL_BANK_ETHIOPIA_URL
 The value is the base URL of CBE's API. The 121 Development Team knows the correct value.
 
 
-## Configure Credentials via Program FSP Configurations
+## Configure CBE Credentials via Program FSP Configurations
 
 The client will have received authentication credentials (a username and password) for production use, to be configured for a program, or to be used for all their programs. This username and password needs to be configured for every program that uses the CBE FSP integration.
 
