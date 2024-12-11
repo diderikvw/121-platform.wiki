@@ -26,7 +26,8 @@ The client will have received authentication credentials (a username and passwor
 
 ### Configure username/password
 
-To configure the username and password for a specific program use the API call: `POST /api/programs/{programId}/financial-service-provider-configurations` with the payload:
+To configure the username and password for a specific program use the API call:  
+`POST /api/programs/{programId}/financial-service-provider-configurations` with the payload:
 
 ```
 {
@@ -37,7 +38,7 @@ To configure the username and password for a specific program use the API call: 
 
 Replace `[username]` with the username that the client provided.
 
-To configure the password use:
+To configure the password use the same API call with:
 
 ```
 {
