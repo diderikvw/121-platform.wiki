@@ -45,6 +45,10 @@ This page contains documentation for a selection of Use Cases of an [[Elementary
 
 [[/images/use-case-process-nedbank-transaction-job.drawio.png]]
 
+## Create new Transaction and update related entities
+
+[[/images/use-case-create-new-transaction-and-update-related-entities.drawio.png]]
+
 ## Use case: Send message to PA
 
 [[/images/use-case-send-message-to-pa.drawio.png]]
