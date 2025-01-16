@@ -94,6 +94,7 @@ This page contains the guidelines we have for 121 Service and 121 Portal develop
 1. Use interfaces.
 2. Name the interfaces like we name DTOs for our 121 Service API. Including the Dto suffix.
 3. Add a "suffix" to identify the external API, for example: TransferRequestSafaricomApiDto. Also for partials.
+4. Put all DTOs for one 3rd party API into its own sub folder under the /dtos folder. For example: /dtos/safaricom-api/
 4. Do not share (partial) DTOs for communication with a 3rd party API and for the 121 Service API, for clear separation of concerns. 
 
 
