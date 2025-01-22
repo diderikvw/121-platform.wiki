@@ -66,11 +66,3 @@ This table maps the `NedbankVoucherStatus` to the corresponding `TransactionStat
 | REDEEMED               | success                  | -                                                                                                       |
 | REFUNDED               | error                    | Voucher has been refunded by Nedbank. If you retry this transfer, the person will receive a new voucher. |
 | FAILED                 | error                    | Nedbank voucher was not found, something went wrong when creating the voucher. Please retry the transfer.|
-
-## Do Payout
-
-To create a 'waiting' transaction, go to `/api/financial-service-providers/nedbank` in Swagger and press it.
-
-This is a nightly cronjob, but you can also trigger it manually. The goal of this cronjob is to call the Nedbank API and get the latest status of all vouchers. Based on this, our transactions also update.
-
-Now the waiting transaction should have moved to success. You can export the payment data to also see the `nedbankVoucherStatus`.
