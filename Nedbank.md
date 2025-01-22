@@ -58,11 +58,11 @@ Nedbank voucher statuses can be exported with the 'payment export'.
 
 This table maps the `NedbankVoucherStatus` to the corresponding `TransactionStatusEnum` in the system.
 
-| Nedbank Voucher Status | Transaction Status       | Error Message                                                                                           |
-|------------------------|--------------------------|---------------------------------------------------------------------------------------------------------|
-| PENDING                | waiting                  | -                                                                                                       |
-| PROCESSING             | waiting                  | -                                                                                                       |
-| REDEEMABLE             | waiting                  | -                                                                                                       |
-| REDEEMED               | success                  | -                                                                                                       |
-| REFUNDED               | error                    | Voucher has been refunded by Nedbank. If you retry this transfer, the person will receive a new voucher. |
-| FAILED                 | error                    | Nedbank voucher was not found, something went wrong when creating the voucher. Please retry the transfer.|
+| Nedbank Voucher Status | Transaction Status       |
+|------------------------|--------------------------|
+| PENDING                | waiting                  |
+| PROCESSING             | waiting                  |
+| REDEEMABLE             | waiting                  |
+| REDEEMED               | success                  |
+| REFUNDED               | error                    |
+| FAILED                 | error                    |
