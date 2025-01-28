@@ -14,7 +14,7 @@ See the [Twilio Flex Integration Wiki page](https://github.com/global-121/121-pl
 
 At the moment, SSO has been implemented for use with Multi-Tenant Microsoft Entra ID.
 
-To use SSO, you need to have a Client-ID from the Microsoft Entra ID App-Registration that was created for a specific 121 Platform instance.
+To use SSO, you need to have a Client-ID from the Microsoft Entra ID [App-Registration](./Entra-App-registration.md) that was created for a specific 121 Platform instance.
 
 ### Important: Admin User Setup
 
