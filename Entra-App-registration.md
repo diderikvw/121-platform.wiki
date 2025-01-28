@@ -1,4 +1,4 @@
-This page contains information for IT to set up an App Registration in microsoft Azure, configure it and give certain users access. This is a prerequisite for [Single Sign On](./Single-Sign-On.md) to work.
+This page contains information for IT to set up an App Registration in microsoft Azure, configure it and give certain users access. This is a prerequisite for [Single Sign On](https://github.com/global-121/121-platform/wiki/Single-Sign-On) to work.
 
 ## Setting up the app registration
 
