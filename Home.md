@@ -37,6 +37,7 @@ This Wiki gives more background information on a range of topics that cannot be 
   - [[FSP Intersolve Visa]]
   - [[Commercial Bank of Ethiopia]]
   - [[Excel Payment Instructions FSP]]
+  - [[Nedbank]]
 
 ## Maintaining this documentation
 - [[How to update diagrams in this wiki]]
