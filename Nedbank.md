@@ -66,3 +66,5 @@ This table maps the `NedbankVoucherStatus` to the corresponding `TransactionStat
 | REDEEMED               | success                  |
 | REFUNDED               | error                    |
 | FAILED                 | error                    |
+
+For more information about Nedbank's API used, see the [Nedbank CashOut API documentation](https://apim.nedbank.co.za/static/docs/cashout-postman) on Nedbank's website.
