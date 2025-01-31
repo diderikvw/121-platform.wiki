@@ -33,3 +33,5 @@ This page lists some considerations when deciding which Unit Test and Integratio
     2. Integration tests focus on real interactions with the API and are typically reserved for key paths and real-world conditions. 
 
     3. The combination of both approaches gives you confidence in both your code's behavior and the real-world integration, while avoiding unnecessary duplication and redundancy. 
+
+6. It is alright to not always follow the Testing Pyramid. See [this article about the Test Trophy](https://kentcdodds.com/blog/write-tests) for background information.
