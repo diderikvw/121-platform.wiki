@@ -34,4 +34,6 @@ This page lists some considerations when deciding which Unit Test and Integratio
 
     3. The combination of both approaches gives you confidence in both your code's behavior and the real-world integration, while avoiding unnecessary duplication and redundancy. 
 
-6. It is alright to not always follow the Testing Pyramid. See [this article about the Test Trophy](https://kentcdodds.com/blog/write-tests) for background information.
+7. Unit Tests do not always add value, so take the Testing Pyramid lightly. See [this article about the Test Trophy](https://kentcdodds.com/blog/write-tests) for background information. Situations where Unit Tests can have value: (a) when it makes sense to test a lot of "edge cases" of a function, like "weird input", (b) when functions have internal "business logic" (let's simply say: "ifs", or "several paths").
+
+8. 
