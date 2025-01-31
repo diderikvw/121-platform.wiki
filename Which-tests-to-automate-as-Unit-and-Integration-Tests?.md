@@ -36,5 +36,11 @@ This page lists some considerations when deciding which Unit Test and Integratio
 
 7. It is not always valuable to write Unit Tests, so take the Testing Pyramid lightly. See [this article about the Test Trophy](https://kentcdodds.com/blog/write-tests) for background information. Situations where Unit Tests can have value: (a) when it makes sense to test a lot of "edge cases" of a function, like "weird input", (b) when functions have internal "business logic" (let's simply say: "ifs", or "several paths").
 
-8. When writing Unit Tests turns out to be a complex undertaking, this is a "code smell". The unit is probably too big or complex. Try to refactor the unit into smaller units, which each can be unit tested easier: 
+8. When writing Unit Tests turns out to be a complex undertaking, this is a "code smell". The unit is probably too big or complex. Try to refactor the unit into smaller units, then each unit can be tested easier: 
+
+    1. Refactor (relatively) independent blocks of business logic into their own (private) functions: abstract, encapsulate and adhere to the SRP (Single Responsibility Principle).
+
+    2. Refactor independent stand-alone private functions into a separate "Helper" Service. These functions then become public and can be tested in their own unit test file. The Helper Service is typically not exported from the Module, so does not cause added complexity for users of the Module. The functions in the Helper Service should in principle only do something with the input paramters, and return something, and not have any external dependencies.
+
+    3. 
 
