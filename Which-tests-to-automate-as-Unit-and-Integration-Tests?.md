@@ -42,5 +42,5 @@ This page lists some considerations when deciding which Unit Test and Integratio
 
     2. Refactor independent stand-alone private functions into a separate "Helper" Service. These functions then become public and can be tested in their own unit test file. The Helper Service is typically not exported from the Module, so does not cause added complexity for users of the Module. The functions in the Helper Service should in principle only do something with the input paramters, and return something, and not have any external dependencies.
 
-    3. 
+    3. See if any of these stand-alone independent functions are concern more generic functionality that may be valuable to other Modules as well. If so, refactor to a helper service or method with then its own unit test file.
 
