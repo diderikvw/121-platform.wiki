@@ -1,6 +1,6 @@
 This page lists some considerations when deciding which Unit Test and Integration Tests to create for automatically testing newly added or updated functionality. These considerations focus on the 121 Service.
 
-1. Deciding which automated tests to create is more of an art than a science. Hence, these considerations should not be see as hard rules.
+1. Deciding which automated tests to create is more of an art than a science. Hence, these considerations should not be seen as hard rules.
 
 2. Write automated tests that are valuable. In that: the value of an automated test should outweigh the costs of writing and maintaining them.
 
