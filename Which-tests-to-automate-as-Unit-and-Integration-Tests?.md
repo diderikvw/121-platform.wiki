@@ -2,10 +2,34 @@ This page lists some considerations when deciding which Unit Test and Integratio
 
 1. Deciding which automated tests to create is more of an art than a science. Hence, these considerations should not be see as hard rules.
 
-1. Write automated tests that are valuable. In that: the value of an automated test should outweigh the costs of writing and maintaining them.
+2. Write automated tests that are valuable. In that: the value of an automated test should outweigh the costs of writing and maintaining them.
 
     1. The idea is that automated tests will catch defects early, as to lower the costs of reporting, finding and fixing these defects, and to mitigate the negative consequences a late defect can have in production.
 
-    1. The costs of writing and maintaining an automated test should be lower than the risk of not having this automated test. The risk being: the chance of defects going undetected times the impact of these defects.
+    2. The costs of writing and maintaining an automated test should be lower than the risk of not having this automated test. The risk being: the chance of defects going undetected times the impact of these defects.
 
-    1. We are not going to take the effort into calculating monetary numbers with the value and costs, as that effort will be too high. Another reason why this is more an art than a science.
+    3. We are not going to take the effort into calculating monetary numbers with the value and costs, as that effort will be too high. Another reason why this is more an art than a science.
+
+3. Unit Tests: provide breadth by covering a wide range of possible responses (both normal and edge cases) in isolation using mocks. These tests are fast and ensure that your function handles responses correctly.
+
+    1. Goal: Focus on how your function behaves when it receives different types of responses from the API. You are testing the logic inside your function in a controlled, isolated environment. 
+
+    2. Focus: Response handling, business logic, and edge case scenarios.
+    
+    3. Benefit: Fast and reliable since you're mocking external dependencies.
+
+4. Integration Test: Provide depth by testing real-world behavior with actual API calls. These tests ensure that your application can successfully integrate and handle real-life conditions, but they should be more selective and focused on core functionality and key error scenarios. 
+    
+    1. Goal: Verify that your application can actually communicate with the real API and handle its responses correctly in a real environment.
+
+    2. Focus: Actual API calls, request formatting, response structure, and overall interaction with the external service. 
+
+    3. Benefit: High confidence that the integration works in real-world conditions, but can be slower and more brittle.
+
+5. There will be some overlap in the scenarios tested by unit and integration tests, but the goals differ. 
+
+    1. Unit tests (with mocks) focus on isolated response handling and can cover a wide range of scenarios, including edge cases. 
+ 
+    2. Integration tests focus on real interactions with the API and are typically reserved for key paths and real-world conditions. 
+
+    3. The combination of both approaches gives you confidence in both your code's behavior and the real-world integration, while avoiding unnecessary duplication and redundancy. 
