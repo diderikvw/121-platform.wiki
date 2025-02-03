@@ -1,46 +1,54 @@
-This page contains information for IT to set up an App Registration in microsoft Azure, configure it and give certain users access. This is a prerequisite for [Single Sign On](https://github.com/global-121/121-platform/wiki/Single-Sign-On) to work.
+This page contains information for IT to set up an App Registration in Microsoft Azure, configure it and give certain users access. This is a prerequisite for [Single Sign On](https://github.com/global-121/121-platform/wiki/Single-Sign-On) to work.
 
-## Setting up the app registration
+## Required permissions
 
-- Go to your [Azure Portal](https://portal.azure.com/)
+By default, all member accounts within an Entra ID tenant are allowed to create application registrations and consent to them. It is common practice however to restrict this within a tenant.
+
+If you're not the tenant administrator, contact the administrator to obtain the appropriate permissions, or ask the administrator to follow the steps below.
+
+## Setting up the application registration (App registration)
+
+- Go to your [Azure Portal](https://portal.azure.com/) and sign in with your account
 - Navigate to [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade)
 - Click on 'New registration'
-- Give the App a name, e.g. *'121-platform'* and select option *Integrate any other application you don't find in the gallery (Non-gallery)*
-- Under 'Supported account types', select the option that fits your scenario. Select the 'Accounts in this organizational directory only' option if you only want to allow for access from your organization or "Accounts in any organizational directory" option if you want to allow for logging from external accounts. For security purposes, we recommend to use "Accounts in this organizational directory only"
-- Under redirect URL, put: 
+- Give the application registration a name, e.g. *'121-platform'*
+- Under 'Supported account types', select 'Accounts in this organizational directory only'
+- Under redirect URL, put:
   - Under 'platform', select *'Single-page Application (SPA)'*
-  - For the URL put: https://*yourSubDomain*.121.global/en-GB/auth-callback. Your subdomain is the text in your url between *portal.* and *.121.global*
+  - For the redirect URL put: `https://portal.*yourSubDomain*.121.global/en-GB/auth-callback`. Your subdomain is the text in your url between *portal.* and *.121.global*
 - Click 'Register'
-- Once done, get the 'Application (client) ID' and share with the 121 team.
+- Navigate to the 'Branding & properties' blade in the 'Manage' category.
+- For the Home page URL, put: `https://portal.*yourSubDomain*.121.global/login`. Your subdomain is the text in your url between *portal.* and *.121.global*
+- Navigate to the 'Overview' blade.
+- Copy and store the value of the field 'Application (client) ID' and share this with the 121 team.
 
-## Set up API permissions
+## Giving consent for the application
 
-- Once the app registration has been set up, we need to configure API permissions
-- Go to 'API Permissions' under manage
-- Click on 'Add a permission'
-  - Click 'Microsoft Graph'
-  - Click 'Delegated permissions'
-  - Select 'offline_access' and 'openid' under section 'OpenId permissions'
-  - Click 'Add permissions'
-- When done, click on 'Grant admin consent'
+To configure and consent to the appropiate application permissions, make sure your account has the appropiate permissions, and follow these steps:
 
-## Expose an API
+- Navigate in your browser to `https://portal.*yourSubDomain*.121.global/login` and sign in with your Entra account. Your subdomain is the text in your url between *portal.* and *.121.global*
+- Review the required permissions for the application
+- Check the box for 'Consent on behalf of your organization'
+- Click 'Accept'.
 
-- click on 'Expose an API' under manage
-- Click 'add' after Application ID URI, and save the default Application ID URI
-- Above 'Scopes', click 'Add a scope'
-  - Under Scope name, type *User.read*
-  - Under Who can consent?, Select *Admins and users*
-  - Under Admin consent display name and under Admin consent description, type *User read*
-  - Click 'Add scope'
+> It is not a problem if you cannot sign in in 121 itself at this point. The aim here is to configure and consent to the application permissions. You can check these permissions in the app registration, under Manage > API permissions.
 
-## Give access to users
-Once the app registration is configured, a corresponding 'Enterprise application' is also created
+## Restrict access to users or groups
 
-- go to [Enterprise applications](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview) in the azure portal
-- Select the Enterprise application with the name that corresponds with the App registration that you created earlier
-- Under 'Manage', click on 'Users and groups'
+Once the app registration is configured, a corresponding 'Enterprise application' is also created. Here access to the application may be restricted to a subset of users within you're organization, and users and security groups may be assigned to the application here as well.
+
+> Assigning an Entra security group requires at least a P1 Entra license for your tenant. Nesting for groups does not work, only direct assignments.
+
+- Navigate to the [Enterprise applications](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview) blade in the Entra ID portal, under 'Manage'.
+- Search for the name of your application registration, e.g. *'121-platform'*, and open it.
+- Navigate to the 'Properties' blade under 'Manage'
+- Set 'Assignment required' to 'Yes'
+- Navigate to the 'Users and groups' blade
 - Click on 'Add user/group'
-- Add the users (or group, if you have that configured) that you want to give access to 121
+- Select the users or group that you want to give access to 121
+- Click 'Assign'
+- Repeat these steps for any other users or groups that you wish to assign.
 
-**Note:** These users also need to be added with the same email address to 121 separately, see [here](https://manual.121.global/users/add-users/) on how to do that.
+> The account you have used to set up the application registration is automatically assigned. You may remove this assignment at this point if it is not required.
+
+**Note:** These users also need to be added with the same user principal name to 121 separately before they can sign in, see [here](https://manual.121.global/users/add-users/) on how to do that.
