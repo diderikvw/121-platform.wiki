@@ -98,5 +98,5 @@ With the payload:
 Replace [paymentReferencePrefix] with the value provided by the client.
 
 Key Considerations:
-	•	The prefix must contain only letters, numbers, and hyphens (-); other characters are removed.
-	•	The final payment reference is a combination of the sanitized prefix (max 18 characters) and the recipient’s phone number.
+* The prefix must contain only letters, numbers, and hyphens (-); other characters are removed.
+* The final payment reference is a combination of the sanitized prefix (max 18 characters) and the recipient’s phone number.
