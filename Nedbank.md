@@ -83,7 +83,7 @@ The client must provide a `paymentReferencePrefix`, which needs to be configured
 To configure the `paymentReferencePrefix` for a specific program, use the following API call:  
 
 ```http
-POST /api/programs/{programId}/financial-service-provider-configurations
+POST api/programs/{programId}/financial-service-provider-configurations/{configuration-name}/properties
 ```
 
 With the payload:
