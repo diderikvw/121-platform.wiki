@@ -70,3 +70,33 @@ This table maps the `NedbankVoucherStatus` to the corresponding `TransactionStat
 ## Nedbank API documentation
 
 For more information about Nedbank's API used, see the [Nedbank CashOut API documentation](https://apim.nedbank.co.za/static/docs/cashout-postman) on Nedbank's website.
+
+
+## Payment Reference Prefix Configuration  
+
+For payments made through Nedbank, a `paymentReferencePrefix` must be configured via **Program FSP Configurations**. This prefix appears on bank statements and must meet Nedbank’s requirements.  
+
+### Configure `paymentReferencePrefix` via Program FSP Configurations
+
+The client must provide a `paymentReferencePrefix`, which needs to be configured for every program that uses the Nedbank FSP integration.  
+
+To configure the `paymentReferencePrefix` for a specific program, use the following API call:  
+
+```http
+POST /api/programs/{programId}/financial-service-provider-configurations
+```
+
+With the payload:
+
+```json
+{
+  "name": "paymentReferencePrefix",
+  "value": "[paymentReferencePrefix]"
+}
+```
+
+Replace [paymentReferencePrefix] with the value provided by the client.
+
+Key Considerations:
+	•	The prefix must contain only letters, numbers, and hyphens (-); other characters are removed.
+	•	The final payment reference is a combination of the sanitized prefix (max 18 characters) and the recipient’s phone number.
