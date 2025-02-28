@@ -98,7 +98,10 @@ A Program Registration Attribute can have the following parameters:
 - Program ID: the ID of the program this attribute belongs to.
 - Export: a collection of export types for which this answer will be exported. This only works if the answer is Persistent.
 - Pattern: a regex pattern that the answer must match.
-- Duplicate Check: a boolean flag that determines whether the entered data is included in duplicate detection. It works by *exact string matching*, with duplicates appearing in the *Duplicate Status* column and as a *banner* on the registration page. Good candidates for duplicate checking include *phone numbers* and *bank account numbers*, while *full names* (due to case sensitivity and spelling variations) is less suitable. It should not be used on attributes like house number.  
+- Duplicate Check: a boolean flag that determines whether the given field should be used for duplicate detection. 
+  - Duplicates will appear in the *Duplicate Status* column on the registrations table, and as a *banner* on the registration details page.
+  - The duplicate detection uses *case sensitive exact string matching*. For this reason, good candidates for duplicate checking include *phone numbers* and *bank account numbers*, whilst *full names* (due to case sensitivity and spelling variations) are less suitable.
+  - This should not be used on attributes that are likely to give false positive, such as *house number* or *number of children*.  
 - Show In People Affected Table: a boolean indicating if the attribute should be displayed in the People Affected table.
 - Editable In Portal: a boolean indicating if the attribute should be editable in the edit pop-up/page.
 
