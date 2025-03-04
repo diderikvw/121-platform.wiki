@@ -32,22 +32,22 @@ To configure the username and password for a specific program use the API call:
 ```
 {
   "name": "username",
-  "value": "[username]"
+  "value": "MY-CLIENT-USERNAME"
 }
 ```
 
-Replace `[username]` with the username that the client provided.
+Replace `MY-CLIENT-USERNAME` with the username that the client provided.
 
 To configure the password use the same API call with:
 
 ```
 {
   "name": "password",
-  "value": "[password]"
+  "value": "MY-CLIENT-PASSWORD"
 }
 ```
 
-Replace `[password]` with the password that the client provided.
+Replace `MY-CLIENT-PASSWORD` with the password that the client provided.
 
 
 If there is no configured username and password for the program then the payment is going to fail for PAs and it will display an error message about this on the screen.
