@@ -118,6 +118,13 @@ Tips:
 ## Instances
 - Is an instance set up per client?
   - At the moment, there is an instance set up per client, but in the future the idea is to have all clients on one general instance
+- What features on an instance require 'manual' configuration by the dev-team?  
+  To enable these, let the development-team know!
+  - Setting the available(or _default_) languages (or adding new ones)
+  - Showing PowerBI-dashboard(s) in the Portal
+  - Using the Portal inside Redline
+  - Using SSO for user-accounts
+  - Using Matomo to measure usage of the Portal
 
 ## Set up of program
 - How do I create a new program?
