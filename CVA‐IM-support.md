@@ -183,7 +183,18 @@ Tips:
 - Program Questions
   - answerType must be one of the following values: numeric, dropdown, tel, text, date
   - questionType must be one of the following values: standard, custom
+- How can I ensure the correct currency settings in the program?
+  -Use the ISO 4217 standard for currency codes. You can find the list of correct codes here:
+  -[🔗 ISO 4217 Currency Codes](https://en.wikipedia.org/wiki/ISO_4217)
 
+- How can I verify if the currency configuration is correct?
+  -You can verify currency configurations using this API:
+  -[🔗 Exchange Rates API](https://benin.121.global/docs/#/exchange-rates/ExchangeRatesController_retrieveAndStoreAllExchangeRates)
+
+
+
+A 20x status code indicates success.
+A 500 error means the currency is unsupported.
 ## Configuration of program
 - _Explanation of difference between FSP and program questions (and custom attributes? But will be removed?)_
 - How do I add a field after set up of the program?
