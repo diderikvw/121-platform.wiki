@@ -3,7 +3,7 @@ Date: 7 April 2025
 
 ### 121 Portal(icious) copy
 
-- Translations are managed through the [Lokalise TMS-service](https://lokalise.com).
+- Translations are managed through the [Lokalise TMS-service](https://app.lokalise.com/project/2752907966967f6224c849.79140940/).
 - The "latest translations" are downloaded at every build of every release/deployment for every instance.
 - Which languages are enabled and/or set-as-default is managed per-instance (via the variables in its GitHub-environment)
 
