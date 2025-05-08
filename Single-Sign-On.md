@@ -45,8 +45,6 @@ SSO is configured per instance using the ENV-variables of both the 121 Portal an
 - `AZURE_ENTRA_TENANT_ID`: `<the specific Tenant-ID>`
 - `AZURE_ENTRA_URL`: `<authority Azure AD URL>`
 
-For the (old) Portal only, some additional configuration is necessary to set the correct `Content-Security-Policy' values, see: [interfaces/READMEmd#content-security-policy-csp](https://github.com/global-121/121-platform/blob/main/interfaces/README.md#content-security-policy-csp). (Portalicious has this built-into its build-script(s))
-
 ---
 
 For more information of the software architecture, see:
